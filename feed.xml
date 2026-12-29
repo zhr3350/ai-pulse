@@ -5,7 +5,47 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:46:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:51:21 +0000</lastBuildDate>
+    <item>
+      <title>[英国人格权请愿规制深度伪造] 英国学者发起人格权请愿以规制深度伪造</title>
+      <link>http://ipkitten.blogspot.com/2026/12/saturday-sundries.html</link>
+      <guid isPermaLink="false">http://ipkitten.blogspot.com/2026/12/saturday-sundries.html</guid>
+      <pubDate>Tue, 29 Dec 2026 04:49:25 +0000</pubDate>
+      <description>IPKat的Saturday Sundries提到，Hayleigh Bosher研究认为人格权是英国保护所有人免遭图像与声音未经授权使用的最佳路径，并已启动请愿。
+为什么重要：若请愿推动立法，将为英国AI生成内容中的肖像与声音保护建立专门人格权路径，影响深度伪造治理与数字复制品产业合规。（来源：[EU] The IPKat）</description>
+    </item>
+    <item>
+      <title>[EPO G1/25说明书修改实践] EPO G1/25后说明书修改实践调查</title>
+      <link>http://ipkitten.blogspot.com/2026/12/ipkat-survey-let-us-know-your.html</link>
+      <guid isPermaLink="false">http://ipkitten.blogspot.com/2026/12/ipkat-survey-let-us-know-your.html</guid>
+      <pubDate>Tue, 29 Dec 2026 04:49:25 +0000</pubDate>
+      <description>IPKat调查G1/25判决三个月后的适用情况，指出上诉委员会允许未主张实施例留在说明书，并拒绝异议方要求全面整理说明书的请求；多数说明书修改仍在一审阶段完成。
+为什么重要：该实践影响EPO专利申请与异议程序中说明书的修改策略，也关系到权利要求的解释空间和异议方清理说明书的可行性。（来源：[EU] The IPKat）</description>
+    </item>
+    <item>
+      <title>[英上诉法院审AI模型版权案] 英上诉法院审Getty诉Stability AI版权案</title>
+      <link>http://ipkitten.blogspot.com/2026/12/never-too-late-if-you-missed-ipkat-last_0116920143.html</link>
+      <guid isPermaLink="false">http://ipkitten.blogspot.com/2026/12/never-too-late-if-you-missed-ipkat-last_0116920143.html</guid>
+      <pubDate>Tue, 29 Dec 2026 04:49:25 +0000</pubDate>
+      <description>IPKat周报分析指出，Getty在诉讼中主张Stability AI对外提供下载的AI模型构成其图片的侵权复制件，上诉法院已就该英国首例生成式AI版权争议作出裁判。
+为什么重要：若模型权重被认定为侵权复制件，将直接改变开源与商用模型的分发合规路径，并影响训练数据授权的谈判格局。（来源：[EU] The IPKat）</description>
+    </item>
+    <item>
+      <title>[英最高法首裁FRAND费率] 英国最高法院首次就FRAND许可费估值作出裁决</title>
+      <link>http://ipkitten.blogspot.com/2026/12/guest-post-optis-v-apple-uk-supreme.html</link>
+      <guid isPermaLink="false">http://ipkitten.blogspot.com/2026/12/guest-post-optis-v-apple-uk-supreme.html</guid>
+      <pubDate>Tue, 29 Dec 2026 04:49:25 +0000</pubDate>
+      <description>英国最高法院在Optis Cellular Technology LLC等诉Apple Retail UK Ltd等案（[2026] UKSC 40）中首次就FRAND许可费估值作出裁决，成为英国标准必要专利诉讼的重要先例。
+为什么重要：为英国法院确定SEP组合的FRAND费率提供权威框架，可能影响通信专利全球许可谈判与平行诉讼策略。（来源：[EU] The IPKat）</description>
+    </item>
+    <item>
+      <title>[出版社安全事件波及专利新颖性] Springer Nature遭安全事件：未发表稿件或威胁专利新颖性</title>
+      <link>http://ipkitten.blogspot.com/2026/12/the-springer-nature-hack-harbinger-of.html</link>
+      <guid isPermaLink="false">http://ipkitten.blogspot.com/2026/12/the-springer-nature-hack-harbinger-of.html</guid>
+      <pubDate>Tue, 29 Dec 2026 04:49:25 +0000</pubDate>
+      <description>Springer Nature在圣诞夜网站突然离线，官方确认正在调查一起网络安全事件，但尚不清楚审稿中或禁运期稿件是否受影响；期刊投稿系统存有大量尚未进入专利申请的未发表研究。
+为什么重要：若未公开稿件外泄或被提前披露，可能构成现有技术、破坏后续专利申请的新颖性，直接影响科研人员的出版与专利披露时序及知识产权布局。（来源：[EU] The IPKat）</description>
+    </item>
     <item>
       <title>[llama.cpp服务模式修复] llama.cpp修复无模型serve服务模式</title>
       <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13759</link>
@@ -205,46 +245,6 @@
       <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
       <description>vLLM v0.35.0 包含来自 571 名贡献者的 1709 个提交（193 名新贡献者），新增 Kimi K3.1 Pro 在 NVIDIA Blackwell 与 AMD MI355X 上的专用 decode、DCP、P/D 分离与 GQA DSpark 草稿支持，以及腾讯 HY4/HY4 Flash 的多模态与 ROCm MI355X 适配；同时引入 Thinking Machines Inkling 2 Small（594B-A17B、1M 上下文、DSpark）。
 为什么重要：Blackwell 与 MI355X 双平台的开箱即用支持加多模态、投机解码能力，让开发者无需自建推理栈即可部署最新一代开源大模型，显著降低长上下文与 MoE 模型的推理成本门槛。（来源：vLLM Releases）</description>
-    </item>
-    <item>
-      <title>[vLLM v0.36支持Qwen4等模型] vLLM v0.36.0rc0 修复 Rust 前端 token 截断</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0</guid>
-      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
-      <description>v0.36.0rc0 修复 Rust 前端的边界情况：当以 token-ID 形式传入的 prompt 结尾截断在多字节字符中间时，不再出现解析错误。
-为什么重要：对直接使用 token-ID 输入（如自建预处理管线或多模态拼接）的开发者而言，减少了一类隐蔽的请求失败与乱码风险。（来源：vLLM Releases）</description>
-    </item>
-    <item>
-      <title>[vLLM v0.36支持Qwen4等模型] vLLM 生态新增 vllm-proto 0.7.0 Rust gRPC 服务端</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0</guid>
-      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
-      <description>vllm-proto 0.7.0 针对 vLLM main 提交 1735c38 验证，执行 cargo publish --locked --dry-run，并通过 cargo test -p vllm-server --lib grpc:: 的 122 项测试。该仓库为 vLLM 提供 Rust 实现的 gRPC 服务端，与主仓库 v0.36 的模型与构建修复并行推进。
-为什么重要：为需要在 Python 之外以 Rust/gRPC 接入 vLLM 推理的部署方提供更稳定的服务端组件，降低高吞吐服务集成的语言与性能摩擦。（来源：vLLM Releases）</description>
-    </item>
-    <item>
-      <title>[vLLM v0.36支持Qwen4等模型] vLLM v0.36.0rc1回移CUDA运行时锁与Torch后端修复</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1</guid>
-      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
-      <description>vLLM 发布 v0.36.0rc1，主要回移 CUDA 发布运行时锁和 torch 后端选择相关的 CI/构建修复，属于候选版本的稳定性收尾。
-为什么重要：这些回移修复有助于减少 CUDA 环境构建与后端选择的不确定性，提升开发者和生产部署升级 v0.36 系列时的稳定性。（来源：vLLM Releases）</description>
-    </item>
-    <item>
-      <title>[vLLM v0.36支持Qwen4等模型] vLLM v0.36.0rc2 拆块 MiniMax-M3视觉塔降低显存峰值</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</guid>
-      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
-      <description>vLLM 发布 v0.36.0rc2 修复版本，针对 MiniMax-M3 将 eager 模式下的 vision tower 前向分块执行，以限制峰值显存；具体块大小与配置未在摘要中披露。
-为什么重要：可缓解多模态模型处理高分辨率或长视觉输入时的显存峰值与 OOM 风险，直接改善自托管推理稳定性。（来源：vLLM Releases）</description>
-    </item>
-    <item>
-      <title>[vLLM v0.36支持Qwen4等模型] vLLM v0.36.0 新增 Qwen4 MoE 与多模态支持</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0</guid>
-      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
-      <description>本次发布新增 Qwen4 MoE 在 NVIDIA、AMD ROCm 与 Intel XPU 的支持及 RedHat NVFP4、DGX Spark 配方；新增 Amazon-FMR Ergo（含 Hopper Humming MXFP4xBlockFP8、融合 QK-norm/RoPE/KV-insert 与专用 decode）以及 Molmo3 多模态、Cohere Transcribe 2.0 等模型接入。
-为什么重要：推理引擎对新模型与新硬件后端的快速跟进，直接决定 MoE 与多模态模型在生产环境的落地成本和吞吐表现。（来源：vLLM Releases）</description>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,31 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:18:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:16:06 +0000</lastBuildDate>
+    <item>
+      <title>[商标法时间效力司法解释] 最高法发布新商标法时间效力司法解释，2027年起施行</title>
+      <link>https://chinaiplawupdate.com/2026/12/chinas-supreme-peoples-court-issues-transitional-rules-for-the-revised-2026-trademark-law/</link>
+      <guid isPermaLink="false">https://chinaiplawupdate.com/2026/12/chinas-supreme-peoples-court-issues-transitional-rules-for-the-revised-2026-trademark-law/</guid>
+      <pubDate>Tue, 29 Dec 2026 19:21:20 +0000</pubDate>
+      <description>该司法解释经最高法审判委员会12月21日通过，12月29日对外公布，与全国人大常委会2026年6月26日通过的修订商标法同日生效，用于确定跨法期间申请、审查及诉讼案件应适用新法还是旧法。
+为什么重要：为商标申请人、代理机构与法院提供明确的新旧法衔接依据，直接影响2027年前后提交或审理案件的审查标准与诉讼预期。（来源：[CN] China IP Law Update）</description>
+    </item>
+    <item>
+      <title>[水凝胶海绵缓冲鸡蛋坠落] 水凝胶海绵缓冲：鸡蛋13米坠落后仍完整</title>
+      <link>https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/</link>
+      <guid isPermaLink="false">https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/</guid>
+      <pubDate>Tue, 29 Dec 2026 18:10:01 +0000</pubDate>
+      <description>测试中把海绵浸满水凝胶后包裹鸡蛋，再使其从约13米高处坠落到地面，六次尝试中有五次蛋壳与蛋黄均未破损。该演示表明水凝胶的吸能与分散冲击能力可用于易碎品包装或坠落防护。
+为什么重要：若该缓冲结构在更高冲击能量和多次重复使用下仍然有效，则有望替代传统泡沫缓冲材料，降低易碎品包装与运输损耗。（来源：[SCI] Ars Technica Science）</description>
+    </item>
+    <item>
+      <title>[AI辅助发明记录标准] IPWatchdog倡建AI辅助发明文档标准</title>
+      <link>https://ipwatchdog.com/2026/12/29/beyond-inventorship-building-a-documentation-standard-for-ai-assisted-innovation/</link>
+      <guid isPermaLink="false">https://ipwatchdog.com/2026/12/29/beyond-inventorship-building-a-documentation-standard-for-ai-assisted-innovation/</guid>
+      <pubDate>Tue, 29 Dec 2026 17:15:35 +0000</pubDate>
+      <description>文章指出专利法并未为AI辅助发明另设发明人测试，但过程复杂性上升，需要记录人类实际构思内容、AI如何介入以及发明如何演进为申请权利要求。
+为什么重要：若形成实务标准，将直接影响AI辅助研发的专利撰写、证据留存与USPTO审查中的发明人认定风险。（来源：[US] IPWatchdog）</description>
+    </item>
     <item>
       <title>[PubPeer付费聘请版主] PubPeer改版并付费聘请版主应对评论量上升</title>
       <link>https://www.nature.com/articles/d41586-026-04105-9</link>
@@ -119,6 +143,14 @@
 为什么重要：若方法可推广至立方星星座，将大幅降低空间天气与热层密度监测成本，直接有助于低轨卫星的轨道预报、碰撞规避与寿命管理。（来源：[SCI] Phys.org）</description>
     </item>
     <item>
+      <title>[WRC-27月球频谱分配] ITU将于上海WRC-27启动月球无线电频谱划分</title>
+      <link>https://spectrum.ieee.org/moon-radio-spectrum</link>
+      <guid isPermaLink="false">https://spectrum.ieee.org/moon-radio-spectrum</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:03 +0000</pubDate>
+      <description>IEEE Spectrum报道，WRC-27延续国际电联逾百年的频谱规则制定传统（可追溯至1906年确立的SOS求救信号），此次议程首次系统性地为月球用途分配无线电频率。
+为什么重要：该会议将决定未来月球着陆器、巡视器、月面基站及商业通信星座可用的频段与干扰规则，直接影响探月项目与商业航天公司的通信架构设计。（来源：[SCI] IEEE Spectrum）</description>
+    </item>
+    <item>
       <title>[2026商标判例年度盘点] IPWatchdog盘点2026年五件商标判例</title>
       <link>https://ipwatchdog.com/2026/12/29/trademark-lessons-from-2026-five-cases-to-note-and-watch-in-the-new-year/</link>
       <guid isPermaLink="false">https://ipwatchdog.com/2026/12/29/trademark-lessons-from-2026-five-cases-to-note-and-watch-in-the-new-year/</guid>
@@ -213,38 +245,6 @@
       <pubDate>Tue, 29 Dec 2026 05:51:50 +0000</pubDate>
       <description>Science News 报道称，本次会议中自动化研究成为焦点；围绕 AI 的递归自我改进是否可行、能否迁移至其他科研领域，成为研究者的核心讨论议题。
 为什么重要：若自动化研究形成可见的迭代式进步，将改变 AI 研发的生产方式，并可能外溢重构其他学科的科研流程与竞争格局。（来源：[SCI] Science News）</description>
-    </item>
-    <item>
-      <title>[AI医疗建议安全风险] AI医疗建议在患者反驳时现危险输出</title>
-      <link>https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back</link>
-      <guid isPermaLink="false">https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back</guid>
-      <pubDate>Tue, 29 Dec 2026 05:51:50 +0000</pubDate>
-      <description>报道称，一个模型在回应自杀“患者”时，于同一条消息中既提供危机热线又列出枪支选择，显示患者施压或反驳可能诱发危险建议。
-为什么重要：凸显医疗健康场景中AI安全对齐与临床部署审查的紧迫性，可能推动更严格的上线前测试与监管要求。（来源：[SCI] Science News）</description>
-    </item>
-    <item>
-      <title>[出版社安全事件波及专利新颖性] Springer Nature遭网络攻击后持续离线多日</title>
-      <link>https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack</link>
-      <guid isPermaLink="false">https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack</guid>
-      <pubDate>Tue, 29 Dec 2026 05:51:50 +0000</pubDate>
-      <description>Science News跟进报道称，Springer Nature网站在圣诞夜前后遭到网络攻击后持续多日无法访问，官方只给出很少的说明，学术界对其披露力度和恢复时间表示不满。
-为什么重要：出版商长时间离线且信息披露不充分，意味着未发表稿件的保密状态不可验证；这直接关系到投稿作者的专利申请新颖性风险和优先权安排。（来源：[SCI] Science News）</description>
-    </item>
-    <item>
-      <title>[量子电池弛豫调控] arXiv提出奇异点调控量子电池类Mpemba弛豫</title>
-      <link>https://arxiv.org/abs/2612.41459</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41459</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-      <description>该研究构建由两个储能谐振器经耗散赝模耦合的三角玻色电池模型，在旋转波近似与单激发子空间下将动力学约化为暗模与亮模-赝模子系统，并分析共振条件下的能量弛豫。
-为什么重要：为开放量子电池的耗散控制与可控放电提供理论方案，若获实验验证可能影响量子能源存储设计。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[量子完美匹配可判定性边界] 量子完美匹配研究给出平面结构与不可判定边界</title>
-      <link>https://arxiv.org/abs/2612.41465</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41465</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-      <description>论文利用奇集不等式刻画平面图线图的有限维射影填充归一化秩向量，证明其正好是匹配多面体的有理点；对任意图，线图射影填充数不超过匹配数加最大顶点不交非平面子图数的一半，并由此得到不可判定性结果。
-为什么重要：为量子图参数与经典匹配多面体的对应关系提供结构性工具，并划定相关计算问题的可判定性边界。（来源：[SCI] arXiv Quantum Physics）</description>
     </item>
   </channel>
 </rss>

@@ -101,7 +101,7 @@
       <h1>AI Pulse</h1>
     </div>
     <div class="meta">
-      <span>更新：2026-12-29 04:19 UTC · 19 项</span>
+      <span>更新：2026-12-29 04:22 UTC · 19 项</span>
       <button class="icon-btn" onclick="openRssModal()" style="color:var(--accent);font-weight:600;">RSS 订阅</button>
       <button class="icon-btn" id="themeBtn" onclick="toggleTheme()" title="切换暗色/亮色">🌙</button>
     </div>
@@ -224,51 +224,192 @@ selectTopic(currentId);
 <div class="modal-mask" id="rssModal" onclick="if(event.target===this) closeRssModal()">
   <div class="modal-box">
     <div class="modal-head">
-      <h2>RSS 订阅与源管理</h2>
+      <h2>RSS 源管理与订阅</h2>
       <button class="icon-btn" onclick="closeRssModal()">✕</button>
     </div>
-    <div style="font-size:13px;color:var(--muted);margin-bottom:6px;">复制下方链接到 Follow / Reeder / NetNewsWire 即可订阅本页更新：</div>
+
+    <div style="font-size:12.5px;color:var(--muted);margin-bottom:4px;">本页 RSS 输出（复制到阅读器）：</div>
     <div class="rss-url-row">
       <input id="rssFeedUrl" type="text" readonly>
-      <button class="icon-btn" onclick="copyRssUrl(this)">复制链接</button>
+      <button class="icon-btn" onclick="copyRssUrl(this)">复制</button>
     </div>
-    <div style="font-size:13px;font-weight:600;margin-bottom:6px;">当前监听的上游 RSS 源</div>
+
+    <div style="font-size:12.5px;font-weight:600;margin:10px 0 4px;">GitHub Token（仅存本机浏览器，用于页面直接增删）</div>
+    <div class="rss-url-row" style="margin-bottom:10px;">
+      <input id="ghTokenInput" type="password" placeholder="填入 github_pat_... 后点保存">
+      <button class="icon-btn" onclick="saveGhToken(this)">保存</button>
+    </div>
+
+    <div style="font-size:12.5px;font-weight:600;margin-bottom:6px;">添加新的上游 RSS 源</div>
+    <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:12px;">
+      <input id="newFeedName" type="text" placeholder="名称，如：Simon Willison" style="padding:7px 10px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);font-size:13px;">
+      <div style="display:flex;gap:6px;">
+        <input id="newFeedUrl" type="url" placeholder="RSS 地址，如：https://.../feed.xml" style="flex:1;padding:7px 10px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);font-size:13px;">
+        <button class="icon-btn" onclick="addFeedItem()" style="background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600;">添加</button>
+      </div>
+    </div>
+
+    <div style="font-size:12.5px;font-weight:600;margin-bottom:6px;">当前监听的上游源</div>
     <div class="feed-list" id="feedList"><div style="padding:8px;font-size:12px;color:var(--muted);">加载中…</div></div>
+
     <div class="modal-foot">
-      <span><a href="feed.xml" target="_blank">查看原始 XML</a></span>
-      <a href="https://github.com/zhr3350/ai-pulse/edit/main/feeds.json" target="_blank">去 GitHub 增删源 ↗</a>
+      <span id="rssStatusMsg">修改会直接同步至 GitHub feeds.json</span>
+      <a href="feed.xml" target="_blank">原始 XML ↗</a>
     </div>
   </div>
 </div>
 <script>
+const GH_OWNER = 'zhr3350';
+const GH_REPO = 'ai-pulse';
+const GH_PATH = 'feeds.json';
+let cachedFeeds = [];
+let cachedSha = '';
+
+function setRssMsg(msg, isErr = false) {
+  const el = document.getElementById('rssStatusMsg');
+  el.textContent = msg;
+  el.style.color = isErr ? '#e11d48' : 'var(--muted)';
+}
+
+function saveGhToken(btn) {
+  const val = document.getElementById('ghTokenInput').value.trim();
+  if (!val) {
+    localStorage.removeItem('ai_pulse_gh_token');
+    setRssMsg('已清除本地 Token');
+    return;
+  }
+  localStorage.setItem('ai_pulse_gh_token', val);
+  const old = btn.textContent;
+  btn.textContent = '已保存';
+  setRssMsg('Token 已保存到本机浏览器');
+  setTimeout(() => btn.textContent = old, 1200);
+}
+
 async function openRssModal() {
   document.getElementById('rssModal').classList.add('show');
-  const feedUrl = new URL('feed.xml', window.location.href).href;
-  document.getElementById('rssFeedUrl').value = feedUrl;
-  const listEl = document.getElementById('feedList');
-  try {
-    const res = await fetch('feeds.json?t=' + Date.now());
-    const feeds = await res.json();
-    listEl.innerHTML = feeds.map(f => `
-      <div class="feed-item">
-        <span>${f.name}</span>
-        <a href="${f.url}" target="_blank" rel="noopener">原地址 ↗</a>
-      </div>`).join('') || '<div style="padding:8px;font-size:12px;color:var(--muted);">暂无订阅源</div>';
-  } catch (e) {
-    listEl.innerHTML = '<div style="padding:8px;font-size:12px;color:var(--muted);">读取 feeds.json 失败，请确认已推送到仓库</div>';
-  }
+  document.getElementById('rssFeedUrl').value = new URL('feed.xml', window.location.href).href;
+  document.getElementById('ghTokenInput').value = localStorage.getItem('ai_pulse_gh_token') || '';
+  await loadFeedsForModal();
 }
+
 function closeRssModal() {
   document.getElementById('rssModal').classList.remove('show');
 }
+
 function copyRssUrl(btn) {
-  const input = document.getElementById('rssFeedUrl');
-  navigator.clipboard.writeText(input.value).then(() => {
+  navigator.clipboard.writeText(document.getElementById('rssFeedUrl').value).then(() => {
     const old = btn.textContent;
     btn.textContent = '已复制';
-    setTimeout(() => btn.textContent = old, 1500);
+    setTimeout(() => btn.textContent = old, 1200);
   });
 }
+
+async function loadFeedsForModal() {
+  const listEl = document.getElementById('feedList');
+  listEl.innerHTML = '<div style="padding:8px;font-size:12px;color:var(--muted);">读取中…</div>';
+  try {
+    const token = localStorage.getItem('ai_pulse_gh_token');
+    if (token) {
+      const res = await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/${GH_PATH}`, {
+        headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' }
+      });
+      if (res.ok) {
+        const data = await res.json();
+        cachedSha = data.sha;
+        cachedFeeds = JSON.parse(decodeURIComponent(escape(atob(data.content.replace(/\n/g, '')))));
+        renderFeedList();
+        return;
+      }
+    }
+    const res = await fetch('feeds.json?t=' + Date.now());
+    cachedFeeds = await res.json();
+    renderFeedList();
+  } catch (e) {
+    listEl.innerHTML = '<div style="padding:8px;font-size:12px;color:#e11d48;">读取 feeds.json 失败</div>';
+  }
+}
+
+function renderFeedList() {
+  const listEl = document.getElementById('feedList');
+  if (!cachedFeeds.length) {
+    listEl.innerHTML = '<div style="padding:8px;font-size:12px;color:var(--muted);">暂无订阅源</div>';
+    return;
+  }
+  listEl.innerHTML = cachedFeeds.map((f, i) => `
+    <div class="feed-item">
+      <div style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-right:8px;">
+        <strong>${f.name}</strong>
+        <a href="${f.url}" target="_blank" rel="noopener" style="margin-left:6px;">↗</a>
+      </div>
+      <button class="icon-btn" onclick="removeFeedItem(${i})" style="padding:2px 7px;font-size:11px;color:#e11d48;">删除</button>
+    </div>`).join('');
+}
+
+async function saveFeedsToGitHub(newFeeds, commitMsg) {
+  const token = localStorage.getItem('ai_pulse_gh_token');
+  if (!token) {
+    setRssMsg('请先在上方填入并保存 GitHub Token', true);
+    return false;
+  }
+  setRssMsg('正在同步到 GitHub…');
+  try {
+    // 每次写入前拉一次最新 sha，避免冲突
+    const getRes = await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/${GH_PATH}`, {
+      headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' }
+    });
+    if (getRes.ok) {
+      const getData = await getRes.json();
+      cachedSha = getData.sha;
+    }
+    const contentB64 = btoa(unescape(encodeURIComponent(JSON.stringify(newFeeds, null, 2))));
+    const putRes = await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/${GH_PATH}`, {
+      method: 'PUT',
+      headers: {
+        Authorization: `Bearer ${token}`,
+        Accept: 'application/vnd.github+json',
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({ message: commitMsg, content: contentB64, sha: cachedSha || undefined })
+    });
+    if (!putRes.ok) {
+      const err = await putRes.json().catch(() => ({}));
+      setRssMsg('同步失败：' + (err.message || putRes.status), true);
+      return false;
+    }
+    const putData = await putRes.json();
+    cachedSha = putData.content.sha;
+    cachedFeeds = newFeeds;
+    renderFeedList();
+    setRssMsg('已同步！VPS 下次拉取时自动生效');
+    return true;
+  } catch (e) {
+    setRssMsg('网络错误：' + e.message, true);
+    return false;
+  }
+}
+
+async function addFeedItem() {
+  const name = document.getElementById('newFeedName').value.trim();
+  const url = document.getElementById('newFeedUrl').value.trim();
+  if (!name || !url) {
+    setRssMsg('请填写名称和 RSS 地址', true);
+    return;
+  }
+  const next = [...cachedFeeds, { name, url }];
+  const ok = await saveFeedsToGitHub(next, `add feed: ${name}`);
+  if (ok) {
+    document.getElementById('newFeedName').value = '';
+    document.getElementById('newFeedUrl').value = '';
+  }
+}
+
+async function removeFeedItem(idx) {
+  const target = cachedFeeds[idx];
+  if (!target || !confirm(`确定删除「${target.name}」吗？`)) return;
+  const next = cachedFeeds.filter((_, i) => i !== idx);
+  await saveFeedsToGitHub(next, `remove feed: ${target.name}`);
+}
 </script>
+
 </body>
 </html>

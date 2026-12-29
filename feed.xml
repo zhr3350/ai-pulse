@@ -5,7 +5,135 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:19:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:18:02 +0000</lastBuildDate>
+    <item>
+      <title>[PubPeer付费聘请版主] PubPeer改版并付费聘请版主应对评论量上升</title>
+      <link>https://www.nature.com/articles/d41586-026-04105-9</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/d41586-026-04105-9</guid>
+      <pubDate>Tue, 29 Dec 2026 17:15:32 +0000</pubDate>
+      <description>Nature News报道，PubPeer在评论数量不断增加的背景下进行全面改版，开始为版主提供报酬，并上线频繁发言用户的个人资料页与新的通知系统。
+为什么重要：科研诚信讨论的基础设施首次以付费方式维持人工管理，可能影响论文质疑的响应速度与评论质量，并牵动期刊与作者对公开质疑的态度。（来源：[SCI] Nature News）</description>
+    </item>
+    <item>
+      <title>[智能手表AI测高血压] AI借智能手表传感器识别高血压</title>
+      <link>https://www.nature.com/articles/d41586-026-03871-w</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03871-w</guid>
+      <pubDate>Tue, 29 Dec 2026 17:15:32 +0000</pubDate>
+      <description>研究人员开发出基于智能手表光和加速度传感器的AI高血压检测系统，可在日常使用中完成筛查；报道称其识别高血压的准确度与诊室袖带式血压测量相当。
+为什么重要：若经独立验证并获监管认可，可把高血压筛查从偶发诊室测量扩展为日常无感监测，降低慢病早筛门槛。（来源：[SCI] Nature News）</description>
+    </item>
+    <item>
+      <title>[最大AI会议聚焦自动化研究] 谷歌研究负责人：AI加速发现，学界需重构评价体系</title>
+      <link>https://www.nature.com/articles/d41586-026-04157-x</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/d41586-026-04157-x</guid>
+      <pubDate>Tue, 29 Dec 2026 17:15:32 +0000</pubDate>
+      <description>Nature News于12月23日刊出对谷歌研究负责人Yossi Matias的访谈，他表示AI正在加速科学发现，并称未来“人人都可能成为PI”，学术界需适应这一变化。该访谈与近期AI会议关于自动化科研的讨论形成呼应。
+为什么重要：显示头部AI实验室正把“AI作为科研生产力工具”作为推动议程的叙事，可能影响高校与资助机构对课题负责人制度、成果归属与研究评价的调整方向。（来源：[SCI] Nature News）</description>
+    </item>
+    <item>
+      <title>[夜间高云变暖反馈机制] Nature：热带夜间高云增多或放大全球变暖</title>
+      <link>https://www.nature.com/articles/d41586-026-04180-y</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/d41586-026-04180-y</guid>
+      <pubDate>Tue, 29 Dec 2026 17:15:32 +0000</pubDate>
+      <description>Nature News指出，热带夜间高云增多可能形成新的气候变暖反馈，使云层在夜间更强烈地阻止地表热量散失。
+为什么重要：若该反馈被后续观测与模式证实，将提高气候敏感度估计，并影响减排与适应政策的评估。（来源：[SCI] Nature News）</description>
+    </item>
+    <item>
+      <title>[洲际远程机器人手术验证] 美国远程操控机器人在安哥拉完成十例前列腺手术</title>
+      <link>https://www.nature.com/articles/d41586-026-03946-8</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03946-8</guid>
+      <pubDate>Tue, 29 Dec 2026 17:15:32 +0000</pubDate>
+      <description>该前瞻性临床试验由美国FDA监督，十例前列腺手术在安哥拉实施，主控端位于美国，跨洲操控机器人完成操作，未出现术中或术后并发症。
+为什么重要：若可复现，远程手术有望把稀缺的外科专家能力跨洲输送，缓解专科医疗资源分布不均，并为跨境医疗与手术机器人产业打开新场景。（来源：[SCI] Nature News）</description>
+    </item>
+    <item>
+      <title>[华南古人类牙齿新谱系] 华南古老牙齿或属未定古人类谱系</title>
+      <link>https://www.nature.com/articles/d41586-026-03609-8</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03609-8</guid>
+      <pubDate>Tue, 29 Dec 2026 17:15:32 +0000</pubDate>
+      <description>Nature报道，华南亚热带地区发现的两颗牙齿可追溯至10.08万年前以上，可能来自此前未确认的古人类谱系；另有丹尼索瓦人牙齿化石年代至少为10.45万至4.26万年前。
+为什么重要：为东亚中晚更新世多支古人类并存与演化关系提供直接化石证据，可能影响现代人起源与扩散的讨论。（来源：[SCI] Nature News）</description>
+    </item>
+    <item>
+      <title>[HOX缺失致人胚体节缺陷] Nature发表无HOX基因人类体节发育缺陷研究</title>
+      <link>https://www.nature.com/articles/s41586-026-11564-7</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11564-7</guid>
+      <pubDate>Tue, 29 Dec 2026 17:15:32 +0000</pubDate>
+      <description>该研究报道，在缺乏HOX基因的情况下，人类体节发生出现缺陷，提示HOX基因对人类胚胎体轴分节具有重要作用。
+为什么重要：为先天性体节与脊柱畸形的发育机制研究提供直接的人类遗传学线索，并可能推动相关发育疾病模型建立。（来源：[SCI] Nature News）</description>
+    </item>
+    <item>
+      <title>[碱式酚盐稳定低功函数] Nature：碱式酚盐稳定有机光伏低功函数界面</title>
+      <link>https://www.nature.com/articles/s41586-026-11569-2</link>
+      <guid isPermaLink="false">https://www.nature.com/articles/s41586-026-11569-2</guid>
+      <pubDate>Tue, 29 Dec 2026 17:15:32 +0000</pubDate>
+      <description>研究显示，碱性酚盐可抑制低功函数界面的退化，为有机光伏的阴极或界面层提供更稳定的低功函数调控方案。目前只有在线发表的摘要信息，具体的效率、寿命数据以及老化测试条件仍待查看全文。
+为什么重要：低功函数的长期稳定性是制约有机光伏寿命和规模化应用的瓶颈之一。若该方案可兼顾空气稳定性与器件效率，将有助于推动有机光伏从实验室走向实际应用。（来源：[SCI] Nature News）</description>
+    </item>
+    <item>
+      <title>[4D偏振全息成像评估纳米塑料] 港大开发4D偏振全息成像，重定义纳米塑料生态风险评估</title>
+      <link>https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html</guid>
+      <pubDate>Tue, 29 Dec 2026 17:00:03 +0000</pubDate>
+      <description>香港大学电机电子工程系Edmund Lam团队开发偏振全息成像显微平台（PHIM），可对纳米塑料进行四维（4D）偏振成像，从而以更高信息维度的光学表征评估其生态风险；成果发表于Advanced Science。
+为什么重要：为纳米塑料这一难以用常规显微手段表征的污染物提供新的高维光学检测工具，有望提升环境与生物安全风险评估的分辨率与效率。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[航空排放平流层硫累积] 十年航测揭示航空硫排放在平流层累积超五倍</title>
+      <link>https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html</guid>
+      <pubDate>Tue, 29 Dec 2026 16:20:04 +0000</pubDate>
+      <description>研究利用十年机载测量数据发现，飞机排放的二氧化硫在北半球下平流层持续累积，浓度超过平流层其他区域常见水平的五倍。
+为什么重要：该观测为评估商业航空对下平流层化学、臭氧层及辐射强迫的长期影响提供了关键证据，可能影响航空排放与气候政策讨论。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[光脉冲无磁场操控电子自旋] 光脉冲在皮秒内无磁场翻转电子自旋取向</title>
+      <link>https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:10 +0000</pubDate>
+      <description>Phys.org报道，雷根斯堡大学团队在一种本征非磁性材料中，用光脉冲在不到万亿分之一秒的时间尺度上选择性开启或关闭磁学性质，并控制电子自旋的排列方向，全程无需外加磁场。
+为什么重要：如果该机制能在更广材料和实际条件下复现，将有助于超快低功耗自旋电子学、光控存储和量子信息器件的材料与操控方案设计。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[AI识别玉米病虫害] 单一AI模型PlantDefender同时识别玉米病害与虫害</title>
+      <link>https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:01 +0000</pubDate>
+      <description>研究团队用同一套AI设计（PlantDefender）同时处理玉米叶部病害与害虫识别两类任务，针对田间照片中病斑形态相似、害虫与植株背景反差低的难点。
+为什么重要：若能以单一架构覆盖多类作物胁迫识别，可降低农业AI应用的模型维护与边缘部署成本，但尚需在真实田间与多品种、多地域条件下验证泛化能力。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[镍催化尿素氧化电子重分布] 镍催化尿素氧化隐藏电子再分布机制获解析</title>
+      <link>https://phys.org/news/2026-12-revealing-hidden-electronic-redistribution-nickel.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-revealing-hidden-electronic-redistribution-nickel.html</guid>
+      <pubDate>Tue, 29 Dec 2026 15:40:04 +0000</pubDate>
+      <description>研究聚焦尿素氧化反应（UOR）中镍基催化剂的电子结构如何影响反应性，揭示EGER（尿素氧化反应）过程中此前未被观察到的电子重分布，与催化转化路径的关联。
+为什么重要：为设计更高效的尿素电氧化催化剂提供机理解释，有望利降低电解制氢成本，并推动利用含尿素废水进行能量转换。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[立方星GNSS监测热层响应] 立方星GNSS数据揭示热层对太阳EUV与磁暴的差异化响应</title>
+      <link>https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:06 +0000</pubDate>
+      <description>研究者分析NinjaSat立方星采集的GNSS测量数据，成功分离出太阳极端紫外线辐射与极端地磁暴两类驱动下热层的不同响应特征，验证了用现成导航信号监测高层大气的可行性。
+为什么重要：若方法可推广至立方星星座，将大幅降低空间天气与热层密度监测成本，直接有助于低轨卫星的轨道预报、碰撞规避与寿命管理。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[2026商标判例年度盘点] IPWatchdog盘点2026年五件商标判例</title>
+      <link>https://ipwatchdog.com/2026/12/29/trademark-lessons-from-2026-five-cases-to-note-and-watch-in-the-new-year/</link>
+      <guid isPermaLink="false">https://ipwatchdog.com/2026/12/29/trademark-lessons-from-2026-five-cases-to-note-and-watch-in-the-new-year/</guid>
+      <pubDate>Tue, 29 Dec 2026 14:15:06 +0000</pubDate>
+      <description>文章汇总2026年四项值得关注的商标判决及一项待审最高法院案件，议题涉及线上假货追查、商标贬损和混淆可能性认定。
+为什么重要：为品牌方与实务人员梳理商标执法与诉讼风险，提示2027年最高法院裁判可能改变商标侵权审理标准。（来源：[US] IPWatchdog）</description>
+    </item>
+    <item>
+      <title>[USPTO年度专利授权震荡回升] USPTO 2026年授权33.3万件实用新型专利</title>
+      <link>https://patentlyo.com/patent/2026/12/333000-utility-patents-54400-design-patents-and-a-record-year-end-surge.html</link>
+      <guid isPermaLink="false">https://patentlyo.com/patent/2026/12/333000-utility-patents-54400-design-patents-and-a-record-year-end-surge.html</guid>
+      <pubDate>Tue, 29 Dec 2026 14:14:09 +0000</pubDate>
+      <description>Patently-O汇总数据显示，USPTO 2026年实用新型专利授权量约33.3万件，创2020年以来新高，外观设计专利约5.44万件，授权率维持在约80%，且年末出现创纪录的授权高峰。
+为什么重要：授权量与年末冲高反映审查产能和积压消化节奏，对申请人排期、授权预期与专利组合布局有直接参考意义，也需关注授权率与质量审查是否同步。（来源：[US] Patently-O）</description>
+    </item>
     <item>
       <title>[系外行星环或亮于行星] HWO拟借系外行星环搜寻生命迹象</title>
       <link>https://phys.org/news/2026-12-alien-brighter-planets.html</link>
@@ -21,6 +149,14 @@
       <pubDate>Tue, 29 Dec 2026 12:40:04 +0000</pubDate>
       <description>针对麻风树营养生长过旺、花序少和雌花比例低等产量限制，研究解析了JcmiR156对株型与种子产量的调控功能；miR156此前已在小麦、棉花等植物中被证明是年龄依赖的关键调控因子。
 为什么重要：为麻风树作为生物柴油能源作物的株型优化和种子产量提升提供分子育种线索。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[地震断层曲线滑移首次成像] 缅甸地震影像首证断层沿曲线滑移</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261221234750.htm</link>
+      <guid isPermaLink="false">https://www.sciencedaily.com/releases/2026/12/261221234750.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 12:31:37 +0000</pubDate>
+      <description>研究人员在缅甸2025年强震的观测画面中识别出断层沿弯曲轨迹破裂的证据，这是该现象首次被可视化捕捉，此前仅停留在理论推测阶段。
+为什么重要：为断层破裂几何学提供了实地观测支撑，有望改进地震动力学模拟与未来强震风险评估方法。（来源：[SCI] ScienceDaily Top Science）</description>
     </item>
     <item>
       <title>[体内CRISPR疗法将获批] 首个体内CRISPR基因编辑疗法临近获批</title>
@@ -109,142 +245,6 @@
       <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
       <description>论文利用奇集不等式刻画平面图线图的有限维射影填充归一化秩向量，证明其正好是匹配多面体的有理点；对任意图，线图射影填充数不超过匹配数加最大顶点不交非平面子图数的一半，并由此得到不可判定性结果。
 为什么重要：为量子图参数与经典匹配多面体的对应关系提供结构性工具，并划定相关计算问题的可判定性边界。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[Clifford层级高阶门构造] arXiv论文用逐次平方根扩展Clifford层级高阶门构造</title>
-      <link>https://arxiv.org/abs/2612.41496</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41496</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-      <description>论文以Hermitian门U的sq_m(U)=exp(iπU/2^{m+1})为基本构造，系统考察逐次平方根与受控操作如何在Clifford层级更高层生成门，显著扩展了既有框架。
-为什么重要：Clifford层级直接决定容错量子计算中魔态蒸馏与非Clifford资源的成本，若能给出更高层的显式构造，将为降低通用量子计算开销提供理论工具。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[弹性板弯曲波隐身衣] arXiv提出理想变换弯曲波隐身衣，屏蔽区内外解耦</title>
-      <link>https://arxiv.org/abs/2612.41503</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41503</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-      <description>该工作构造了理想化的变换弯曲波储层，其格林算符可动态地把内部与外部解耦：位于隐身区域之外的两个发射体之间的相互作用，与没有隐身衣的均匀板完全相同，因此一对对跖发射体可以跨越被隐藏区域的几何阴影、如同隐身衣不存在一样相互通信；当一圈物理上分离的发射体靠近内边界时，同一变换保持。
-为什么重要：为弯曲波（结构振动）的精确隐身与内部隔离提供了理想化理论框架；若能工程化实现，将影响隔振降噪和声学/弹性超材料设计，但离器件实现仍有距离。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[双处理器分布式量子对角化] 双处理器切分LUCJ实现分布式SQD电子结构计算</title>
-      <link>https://arxiv.org/abs/2612.41531</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41531</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-      <description>研究通过在两台量子处理器之间切分局部酉耦合簇Jastrow（LUCJ）拟设的α/β自旋轨道，实现单个线路的分布式执行，并将两个自旋扇区的采样结果重新合并用于经典哈密顿量对角化，面向电子结构计算场景。
-为什么重要：为受限于单芯片比特规模与噪声的SQD路线提供可扩展路径，若验证有效可推动量子-经典混合电子结构模拟向多处理器集群化发展。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[局域形变晶格低能模型] 微局部分析推导形变六角晶格低能有效模型</title>
-      <link>https://arxiv.org/abs/2612.41552</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41552</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-      <description>论文针对受局域面内和面外形变的二维六角材料紧束缚算符，建立从离散空间变化哈密顿量到微分算符的系统框架，不假设全局周期性。
-为什么重要：为应变工程下二维材料的低能狄拉克模型提供更严格的数学基础，可能影响后续理论建模与器件仿真。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[CV-QKD导频量化噪声整形] 宽带误差反馈噪声整形提升低分辨率DAC导频CV-QKD性能</title>
-      <link>https://arxiv.org/abs/2612.41695</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41695</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-      <description>论文针对高速 CV-QKD 中导频与量子信号在同一低分辨率 DAC 上复用导致量化噪声抬升的问题，引入宽带误差反馈噪声整形，将量化噪声推向对接收端 DSP 影响更小的频段。
-为什么重要：有望降低 CV-QKD 发射端对高位数 DAC 的依赖，从而压缩硬件成本与功耗，推动城域/接入级量子密钥分发设备的工程化。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[双156比特量子特征映射迁移] 两台156比特处理器验证量子特征映射跨设备迁移</title>
-      <link>https://arxiv.org/abs/2612.41727</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41727</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-      <description>研究在两台156量子比特处理器上，用20个无序踢动Ising电路处理全部7万张MNIST图像；线性分类器在输入像素上反而更准，而基于自旋测量的非线性分类器可识别约90%的留出数字。
-为什么重要：展示了含噪中等规模量子设备上量子特征映射的可迁移性，为量子机器学习跨硬件部署提供实验参考。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[囚禁离子博戈留波夫模探测] 囚禁离子实现Bogoliubov模边带谱学与间接运动测温</title>
-      <link>https://arxiv.org/abs/2612.41758</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41758</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-      <description>论文用失谐单模压缩驱动在单囚禁离子上生成Bogoliubov模，分辨信号与闲频运动边带，发现闲频跃迁满足与信号相反的选则定则，并演示二者间的相位依赖量子干涉，进一步将该方案推广至双模压缩。
-为什么重要：为囚禁离子量子计算与精密测量提供无需直接测量运动的间接温度标定与模谱工具，有助于评估压缩态制备质量与热噪声水平。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[局部监测破坏动态局域化] 局部监测可破坏驱动晶格动态局域化</title>
-      <link>https://arxiv.org/abs/2612.41761</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41761</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-      <description>研究显示，动态局域化原本依靠驱动周期内跃迁振幅的相干抵消冻结粒子；即使只持续监测一个格点，也会引发无界但亚对数的扩散，密度分布呈现特征性平顶与前沿推进。
-为什么重要：该结果揭示测量反作用可显著改变周期驱动体系的局域化与输运，为量子模拟、量子控制及开放量子系统理论提供新的判据。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[英国人格权请愿规制深度伪造] 英国学者发起人格权请愿以规制深度伪造</title>
-      <link>http://ipkitten.blogspot.com/2026/12/saturday-sundries.html</link>
-      <guid isPermaLink="false">http://ipkitten.blogspot.com/2026/12/saturday-sundries.html</guid>
-      <pubDate>Tue, 29 Dec 2026 04:49:25 +0000</pubDate>
-      <description>IPKat的Saturday Sundries提到，Hayleigh Bosher研究认为人格权是英国保护所有人免遭图像与声音未经授权使用的最佳路径，并已启动请愿。
-为什么重要：若请愿推动立法，将为英国AI生成内容中的肖像与声音保护建立专门人格权路径，影响深度伪造治理与数字复制品产业合规。（来源：[EU] The IPKat）</description>
-    </item>
-    <item>
-      <title>[EPO G1/25说明书修改实践] EPO G1/25后说明书修改实践调查</title>
-      <link>http://ipkitten.blogspot.com/2026/12/ipkat-survey-let-us-know-your.html</link>
-      <guid isPermaLink="false">http://ipkitten.blogspot.com/2026/12/ipkat-survey-let-us-know-your.html</guid>
-      <pubDate>Tue, 29 Dec 2026 04:49:25 +0000</pubDate>
-      <description>IPKat调查G1/25判决三个月后的适用情况，指出上诉委员会允许未主张实施例留在说明书，并拒绝异议方要求全面整理说明书的请求；多数说明书修改仍在一审阶段完成。
-为什么重要：该实践影响EPO专利申请与异议程序中说明书的修改策略，也关系到权利要求的解释空间和异议方清理说明书的可行性。（来源：[EU] The IPKat）</description>
-    </item>
-    <item>
-      <title>[英上诉法院审AI模型版权案] 英上诉法院审Getty诉Stability AI版权案</title>
-      <link>http://ipkitten.blogspot.com/2026/12/never-too-late-if-you-missed-ipkat-last_0116920143.html</link>
-      <guid isPermaLink="false">http://ipkitten.blogspot.com/2026/12/never-too-late-if-you-missed-ipkat-last_0116920143.html</guid>
-      <pubDate>Tue, 29 Dec 2026 04:49:25 +0000</pubDate>
-      <description>IPKat周报分析指出，Getty在诉讼中主张Stability AI对外提供下载的AI模型构成其图片的侵权复制件，上诉法院已就该英国首例生成式AI版权争议作出裁判。
-为什么重要：若模型权重被认定为侵权复制件，将直接改变开源与商用模型的分发合规路径，并影响训练数据授权的谈判格局。（来源：[EU] The IPKat）</description>
-    </item>
-    <item>
-      <title>[英最高法首裁FRAND费率] 英国最高法院首次就FRAND许可费估值作出裁决</title>
-      <link>http://ipkitten.blogspot.com/2026/12/guest-post-optis-v-apple-uk-supreme.html</link>
-      <guid isPermaLink="false">http://ipkitten.blogspot.com/2026/12/guest-post-optis-v-apple-uk-supreme.html</guid>
-      <pubDate>Tue, 29 Dec 2026 04:49:25 +0000</pubDate>
-      <description>英国最高法院在Optis Cellular Technology LLC等诉Apple Retail UK Ltd等案（[2026] UKSC 40）中首次就FRAND许可费估值作出裁决，成为英国标准必要专利诉讼的重要先例。
-为什么重要：为英国法院确定SEP组合的FRAND费率提供权威框架，可能影响通信专利全球许可谈判与平行诉讼策略。（来源：[EU] The IPKat）</description>
-    </item>
-    <item>
-      <title>[出版社安全事件波及专利新颖性] Springer Nature遭安全事件：未发表稿件或威胁专利新颖性</title>
-      <link>http://ipkitten.blogspot.com/2026/12/the-springer-nature-hack-harbinger-of.html</link>
-      <guid isPermaLink="false">http://ipkitten.blogspot.com/2026/12/the-springer-nature-hack-harbinger-of.html</guid>
-      <pubDate>Tue, 29 Dec 2026 04:49:25 +0000</pubDate>
-      <description>Springer Nature在圣诞夜网站突然离线，官方确认正在调查一起网络安全事件，但尚不清楚审稿中或禁运期稿件是否受影响；期刊投稿系统存有大量尚未进入专利申请的未发表研究。
-为什么重要：若未公开稿件外泄或被提前披露，可能构成现有技术、破坏后续专利申请的新颖性，直接影响科研人员的出版与专利披露时序及知识产权布局。（来源：[EU] The IPKat）</description>
-    </item>
-    <item>
-      <title>[llama.cpp服务模式修复] llama.cpp修复无模型serve服务模式</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13759</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13759</guid>
-      <pubDate>Tue, 29 Dec 2026 04:38:44 +0000</pubDate>
-      <description>b13759 将不带模型的 llama serve（配合 --models-preset 或 -hf 指定预设仓库）从独立前台路由器改为直接在前台运行服务，使其与 llama service 及另一终端的 llama serve -hf 共享同一实例并修复端口占用；测试同时精简为仅保留服务检查。
-为什么重要：修复多终端协作时服务不可见与端口冲突，提升 llama.cpp 本地服务与模型加载工作流的可用性。（来源：llama.cpp Releases）</description>
-    </item>
-    <item>
-      <title>[llama.cpp注意力修复] llama.cpp CUDA 量化 MoE MMQ 引入流水线</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13760</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13760</guid>
-      <pubDate>Tue, 29 Dec 2026 04:38:44 +0000</pubDate>
-      <description>提交 b13760 通过 PR #34310 为 CUDA 后端的量化 MoE MMQ 增加流水线化处理，并在评审中反复修订；作者为 Nvidia 的 ynankani，其中张量分块布局改造被拆分至独立 PR。
-为什么重要：量化 MoE 模型的矩阵乘流水线化有望减少小行数场景的等待开销、提升本地推理的量化专家计算效率，对消费级 GPU 与多专家模型部署有实际收益。（来源：llama.cpp Releases）</description>
-    </item>
-    <item>
-      <title>[llama.cpp注意力修复] llama.cpp为F8_E4M3新增少行MMQ CUDA路径</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13761</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13761</guid>
-      <pubDate>Tue, 29 Dec 2026 04:38:44 +0000</pubDate>
-      <description>llama.cpp b13761 为 CUDA 的 F8_E4M3 MUL_MAT_ID 增加少行 MMQ 实现，并处理评审反馈；由 Gemini 4 Neon 辅助完成。
-为什么重要：针对少行矩阵乘场景优化 FP8 推理路径，可能降低低批量场景下的 CUDA 推理开销。（来源：llama.cpp Releases）</description>
-    </item>
-    <item>
-      <title>[llama.cpp支持MiniCPM-o 5.5] llama.cpp b13762新增MiniCPM-o 5.5文本与视觉支持</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13762</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13762</guid>
-      <pubDate>Tue, 29 Dec 2026 04:38:44 +0000</pubDate>
-      <description>本次提交在 gguf-py 中登记 MiniCPM-o 5.5 的张量名与 projector 类型，conversion 侧加入文本与视觉转换器，mtmd 侧开启视觉支持并补充多模态指南，模型以 MiniCPMO 架构名完成注册。
-为什么重要：主流本地推理框架正式支持 MiniCPM-o 5.5，开发者可在自有硬件上离线运行该模型的文本与视觉多模态能力，降低端侧多模态模型的部署门槛。（来源：llama.cpp Releases）</description>
     </item>
   </channel>
 </rss>

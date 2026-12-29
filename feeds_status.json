@@ -55,9 +55,9 @@
     "error": ""
   },
   "https://www.nature.com/nature.rss": {
-    "ok": false,
-    "count": 0,
-    "error": "无条目或解析失败"
+    "ok": true,
+    "count": 75,
+    "error": ""
   },
   "https://www.science.org/rss/news_current.xml": {
     "ok": true,

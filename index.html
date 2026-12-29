@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Pulse — 极简杂志双栏版</title>
+<style>
+  :root {
+    --bg: #fafaf9; --card: #ffffff; --text: #1c1917; --muted: #78716c;
+    --border: #e7e5e4; --accent: #2563eb;
+    --badge-on: #dbeafe; --badge-on-t: #1e40af;
+    --badge-done: #dcfce7; --badge-done-t: #166534;
+    --container-w: 780px; --sidebar-w: 240px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding: 32px 16px; }
+  .wrap { max-width: var(--container-w); margin: 0 auto; }
+  header { border-bottom: 2px solid var(--text); padding-bottom: 14px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .head-left { display: flex; align-items: center; gap: 12px; }
+  .toggle-btn { border: 1px solid var(--border); background: var(--card); color: var(--text); padding: 5px 10px; border-radius: 6px; font-size: 13px; cursor: pointer; }
+  .toggle-btn:hover { background: #f5f5f4; }
+  header h1 { font-size: 24px; letter-spacing: -0.5px; }
+  header .meta { font-size: 13px; color: var(--muted); }
+  .layout { display: grid; grid-template-columns: var(--sidebar-w) 1fr; gap: 20px; align-items: start; transition: grid-template-columns 0.2s ease; }
+  .layout.collapsed { grid-template-columns: 0 1fr; gap: 0; }
+  aside { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+  .layout.collapsed aside { border: none; opacity: 0; pointer-events: none; height: 0; overflow: hidden; }
+  .side-search { padding: 10px; border-bottom: 1px solid var(--border); }
+  .side-search input { width: 100%; padding: 6px 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 13px; background: var(--bg); color: var(--text); outline: none; }
+  .side-list { max-height: calc(100vh - 180px); overflow-y: auto; }
+  .item { padding: 12px 14px; border-bottom: 1px solid var(--border); cursor: pointer; }
+  .item:last-child { border-bottom: none; }
+  .item:hover { background: #f5f5f4; }
+  .item.active { background: #eff6ff; border-left: 3px solid var(--accent); padding-left: 11px; }
+  .item-title { font-size: 13.5px; font-weight: 600; line-height: 1.4; margin-bottom: 4px; }
+  .item-meta { font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; }
+  .topic-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
+  .topic-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+  .topic-title { font-size: 20px; font-weight: 700; line-height: 1.35; }
+  .badge { font-size: 12px; padding: 3px 10px; border-radius: 999px; font-weight: 600; white-space: nowrap; }
+  .ongoing { background: var(--badge-on); color: var(--badge-on-t); }
+  .resolved { background: var(--badge-done); color: var(--badge-done-t); }
+  .summary { color: #44403c; font-size: 14.5px; background: #f5f5f4; padding: 12px 14px; border-radius: 8px; border-left: 3px solid var(--accent); margin-bottom: 20px; }
+  .timeline { border-left: 2px solid var(--border); margin-left: 6px; padding-left: 18px; }
+  .event { position: relative; margin-bottom: 18px; }
+  .event:last-child { margin-bottom: 0; }
+  .event::before { content: ""; position: absolute; left: -24px; top: 7px; width: 10px; height: 10px; border-radius: 50%; background: var(--card); border: 2px solid var(--accent); }
+  .event-time { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .event-head { font-weight: 600; font-size: 15px; margin: 2px 0; }
+  .event-detail { font-size: 14px; color: #57534e; }
+  .event a { color: var(--accent); text-decoration: none; font-size: 12px; margin-left: 4px; }
+  @media (max-width: 680px) { .layout { grid-template-columns: 1fr; } .layout.collapsed aside { display: none; } .side-list { max-height: 220px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="head-left">
+      <button class="toggle-btn" id="toggleBtn" onclick="toggleSidebar()">☰ 收起列表</button>
+      <h1>AI Pulse</h1>
+    </div>
+    <div class="meta">最近更新：2026-12-29 03:13 UTC · 追踪 10 项</div>
+  </header>
+  <div class="layout" id="layout">
+    <aside>
+      <div class="side-search"><input type="text" placeholder="筛选事件标题…" oninput="filterList(this.value)"></div>
+      <div class="side-list" id="sideList"></div>
+    </aside>
+    <main class="reader" id="reader"></main>
+  </div>
+</div>
+<script>
+const TOPICS = [{"id": 10, "title": "Mistral AI安全事件", "status": "ongoing", "summary": "Mistral AI披露Vibe Sandbox用户遭遇安全入侵，并要求相关用户轮换凭证，事件仍在处置中。", "updated_short": "12-28", "events": [{"event_time": "2026-12-28 18:06", "headline": "Mistral AI披露数据泄露并促用户轮换凭证", "detail": "Mistral AI披露一起涉及Vibe Sandbox用户的安全入侵事件，并要求用户轮换凭证。Hacker News相关讨论达151点、24条评论。", "source_name": "Hacker News AI", "source_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"}]}, {"id": 1, "title": "OpenAI预览AI动画编辑能力", "status": "ongoing", "summary": "OpenAI发布「Animating worlds」深度预览，展示艺术家借助AI创作并精修完全可编辑动画的工作流。", "updated_short": "12-23", "events": [{"event_time": "2026-12-23 00:00", "headline": "OpenAI发布AI动画创作深度预览", "detail": "OpenAI News 发布「Animating worlds」预览，介绍艺术家如何用AI生成并反复编辑动画内容，强调成片保持完全可编辑性。目前尚处能力预览阶段，未公布正式产品名称与上线时间。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/animating-worlds"}]}, {"id": 2, "title": "OpenAI研究多智能体行为", "status": "ongoing", "summary": "OpenAI研究AI智能体团队中意想不到的创造性与社交行为，并探讨其对对齐与控制的影响。", "updated_short": "12-23", "events": [{"event_time": "2026-12-23 00:00", "headline": "OpenAI研究多智能体创造性与社交行为及对齐影响", "detail": "OpenAI披露对AI智能体团队中意外创造性与社交行为的调查，并探讨这些行为对对齐和控制的启示。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1"}]}, {"id": 3, "title": "金融服务版ChatGPT升级", "status": "ongoing", "summary": "OpenAI推出搭载GPT-6.3 Astra的金融服务版ChatGPT，强化金融推理与搜索、公司筛选工具及金融数据覆盖。", "updated_short": "12-22", "events": [{"event_time": "2026-12-22 19:00", "headline": "OpenAI推金融服务版ChatGPT升级至Astra", "detail": "OpenAI发布全新ChatGPT for Financial Services，接入GPT-6.3 Astra，提供更强的金融推理、金融搜索、公司筛选工具和扩展金融数据。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/chatgpt-financial-services-updates"}]}, {"id": 4, "title": "OpenAI安全案例方法更新", "status": "ongoing", "summary": "OpenAI发布安全案例方法更新，说明如何通过评估对齐、遏制与监控来决定启动或暂停训练。", "updated_short": "12-22", "events": [{"event_time": "2026-12-22 12:00", "headline": "OpenAI更新安全案例方法，规范训练启动与暂停", "detail": "OpenAI阐述安全案例在决定是否启动或暂停训练运行中的应用，并介绍团队如何评估对齐、遏制和监控。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/openai-safety-cases-update"}]}, {"id": 5, "title": "OpenAI Voyager计划", "status": "ongoing", "summary": "OpenAI启动Voyager计划，向企业与研究者开放下一代前沿AI能力，用于攻克长期难题并实现此前不可能的结果。", "updated_short": "12-21", "events": [{"event_time": "2026-12-21 14:00", "headline": "OpenAI发布Voyager计划，开放前沿AI能力", "detail": "OpenAI宣布推出Voyager项目，面向公司和研究人员提供获取下一代重大AI能力跃升的通道，以解决长期存在的问题并达成此前无法实现的结果。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/voyager"}]}, {"id": 6, "title": "GPT-Ada助力物理学研究", "status": "ongoing", "summary": "OpenAI的GPT-Ada在物理学研究中取得进展，帮助学者推进宇宙加速膨胀建模与标准模型实时模拟。", "updated_short": "12-21", "events": [{"event_time": "2026-12-21 06:00", "headline": "GPT-Ada助力物理学家攻关数十年难题", "detail": "两篇预印本显示，GPT-Ada协助物理学家构建加速膨胀宇宙模型，并推进标准模型的实时模拟。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/gpt-ada-physics"}]}, {"id": 7, "title": "GPT-Ada游戏开发能力", "status": "ongoing", "summary": "OpenAI利用GPT-Ada在两周内完成两款游戏：与电影制作人合作改编《CRITTERZ》，并从零打造《Bite Size Town》。", "updated_short": "12-21", "events": [{"event_time": "2026-12-21 05:44", "headline": "OpenAI用GPT-Ada两周开发两款游戏", "detail": "OpenAI借助GPT-Ada在两周内制作了两款游戏，其中与电影制作人合作改编《CRITTERZ》，并从零构建《Bite Size Town》。这展示了GPT-Ada在游戏开发工作流中的实际应用。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/next-generation-game-development"}]}, {"id": 8, "title": "Hebbia采用GPT-6.3", "status": "ongoing", "summary": "Hebbia基于GPT-6.3 Astra帮助交易团队减少数据拼接，将得出正确答案所需步骤降低40%。", "updated_short": "12-21", "events": [{"event_time": "2026-12-21 00:00", "headline": "Hebbia用GPT-6.3将解答步骤减少40%", "detail": "OpenAI客户案例显示，Hebbia让交易团队以更少步骤获得正确答案，并把时间从拼凑数字转向判断数字含义。", "source_name": "OpenAI News", "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"}]}, {"id": 9, "title": "OpenAI网络安全模型发布", "status": "ongoing", "summary": "OpenAI发布新型网络安全模型GPT-6.2 Cyber，面向漏洞研究与二进制逆向工程，并通过Daybreak Red提供早期访问。", "updated_short": "12-21", "events": [{"event_time": "2026-12-21 00:00", "headline": "OpenAI推出GPT-6.2 Cyber网络安全模型", "detail": "OpenAI推出面向漏洞研究与二进制逆向工程的网络安全模型GPT-6.2 Cyber，并宣布通过Daybreak Red开放早期访问。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber"}]}];
+let currentId = TOPICS.length ? TOPICS[0].id : null;
+function toggleSidebar() {
+  const collapsed = document.getElementById('layout').classList.toggle('collapsed');
+  document.getElementById('toggleBtn').textContent = collapsed ? '☰ 展开列表' : '☰ 收起列表';
+}
+function filterList(q = '') {
+  const box = document.getElementById('sideList');
+  const kw = q.trim().toLowerCase();
+  const list = TOPICS.filter(t => t.title.toLowerCase().includes(kw));
+  if (!list.length) { box.innerHTML = '<div style="padding:14px;font-size:13px;color:#78716c;">暂无匹配事件</div>'; return; }
+  box.innerHTML = list.map(t => `
+    <div class="item ${t.id === currentId ? 'active' : ''}" onclick="selectTopic(${t.id})">
+      <div class="item-title">${t.title}</div>
+      <div class="item-meta"><span>${t.status === 'resolved' ? '已落地' : '进行中'} · ${t.events.length} 条</span><span>${t.updated_short}</span></div>
+    </div>`).join('');
+}
+function selectTopic(id) {
+  currentId = id;
+  filterList(document.querySelector('.side-search input').value);
+  const t = TOPICS.find(x => x.id === id);
+  const reader = document.getElementById('reader');
+  if (!t) { reader.innerHTML = '<div class="topic-card">暂无追踪事件，等待首次拉取。</div>'; return; }
+  reader.innerHTML = `
+    <article class="topic-card">
+      <div class="topic-head">
+        <div class="topic-title">${t.title}</div>
+        <span class="badge ${t.status === 'resolved' ? 'resolved' : 'ongoing'}">${t.status === 'resolved' ? '已阶段性完结' : '持续演化中'}</span>
+      </div>
+      <div class="summary"><strong>最新状态：</strong>${t.summary}</div>
+      <div class="timeline">
+        ${t.events.map(e => `
+          <div class="event">
+            <div class="event-time">${e.event_time}</div>
+            <div class="event-head">${e.headline}</div>
+            <div class="event-detail">${e.detail}${e.source_url ? `<a href="${e.source_url}" target="_blank" rel="noopener">${e.source_name || '来源'} ↗</a>` : ''}</div>
+          </div>`).join('')}
+      </div>
+    </article>`;
+}
+selectTopic(currentId);
+</script>
+</body>
+</html>

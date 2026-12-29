@@ -283,7 +283,7 @@
       </div>
     </div>
     <div class="head-right">
-      <span class="meta-text" id="metaStats">2026-12-29 13:32 北京时间</span>
+      <span class="meta-text" id="metaStats">2026-12-29 13:35 北京时间</span>
       <button class="btn btn-ghost" onclick="markAllRead()">全部已读</button>
       <button class="btn" onclick="openRssModal()" style="color:var(--accent);font-weight:500;">RSS 管理</button>
       <button class="btn" id="themeBtn" onclick="toggleTheme()">暗色</button>
@@ -442,7 +442,7 @@ function markAllRead() {
 function updateUnreadCount() {
   const n = TOPICS.filter(t => !isTopicRead(t)).length;
   document.getElementById('unreadTab').textContent = n > 0 ? `未读 (${n})` : '未读';
-  document.getElementById('metaStats').textContent = `2026-12-29 13:32 北京时间 · 共 ${TOPICS.length} 项 · ${n} 未读`;
+  document.getElementById('metaStats').textContent = `2026-12-29 13:35 北京时间 · 共 ${TOPICS.length} 项 · ${n} 未读`;
 }
 
 function renderWeekly() {

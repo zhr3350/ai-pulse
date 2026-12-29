@@ -1,0 +1,57 @@
+{
+  "https://www.wipo.int/pressroom/en/rss.xml": {
+    "ok": true,
+    "count": 10,
+    "error": ""
+  },
+  "https://patentlyo.com/feed": {
+    "ok": true,
+    "count": 10,
+    "error": ""
+  },
+  "https://feeds.feedburner.com/Ipwatchdog": {
+    "ok": true,
+    "count": 15,
+    "error": ""
+  },
+  "https://www.epo.org/en/news-events/news/feed": {
+    "ok": true,
+    "count": 1043,
+    "error": ""
+  },
+  "https://feeds.feedburner.com/theipkat": {
+    "ok": true,
+    "count": 20,
+    "error": ""
+  },
+  "https://www.juve-patent.com/feed": {
+    "ok": true,
+    "count": 10,
+    "error": ""
+  },
+  "https://eplaw.org/feed": {
+    "ok": false,
+    "count": 0,
+    "error": "无条目或解析失败"
+  },
+  "https://chinaiplawupdate.com/feed/": {
+    "ok": true,
+    "count": 4,
+    "error": ""
+  },
+  "https://news.google.com/rss/search?q=CNIPA+OR+%22China+National+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en": {
+    "ok": true,
+    "count": 58,
+    "error": ""
+  },
+  "https://news.google.com/rss/search?q=JPO+OR+%22Japan+Patent+Office%22+patent&hl=en-US&gl=US&ceid=US:en": {
+    "ok": true,
+    "count": 95,
+    "error": ""
+  },
+  "https://news.google.com/rss/search?q=KIPO+OR+MOIP+%22Korean+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en": {
+    "ok": true,
+    "count": 28,
+    "error": ""
+  }
+}

@@ -41,7 +41,7 @@
   },
   "https://news.google.com/rss/search?q=CNIPA+OR+%22China+National+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en": {
     "ok": true,
-    "count": 59,
+    "count": 58,
     "error": ""
   },
   "https://news.google.com/rss/search?q=JPO+OR+%22Japan+Patent+Office%22+patent&hl=en-US&gl=US&ceid=US:en": {
@@ -52,6 +52,66 @@
   "https://news.google.com/rss/search?q=KIPO+OR+MOIP+%22Korean+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en": {
     "ok": true,
     "count": 28,
+    "error": ""
+  },
+  "https://www.nature.com/nature.rss": {
+    "ok": false,
+    "count": 0,
+    "error": "无条目或解析失败"
+  },
+  "https://www.science.org/rss/news_current.xml": {
+    "ok": true,
+    "count": 10,
+    "error": ""
+  },
+  "https://www.quantamagazine.org/feed/": {
+    "ok": true,
+    "count": 5,
+    "error": ""
+  },
+  "https://phys.org/rss-feed/": {
+    "ok": true,
+    "count": 30,
+    "error": ""
+  },
+  "https://www.newscientist.com/feed/home/": {
+    "ok": true,
+    "count": 10,
+    "error": ""
+  },
+  "https://spectrum.ieee.org/feeds/feed.rss": {
+    "ok": true,
+    "count": 30,
+    "error": ""
+  },
+  "https://arstechnica.com/science/feed/": {
+    "ok": true,
+    "count": 20,
+    "error": ""
+  },
+  "https://news.mit.edu/rss/topic/technology": {
+    "ok": true,
+    "count": 25,
+    "error": ""
+  },
+  "https://www.sciencedaily.com/rss/top/science.xml": {
+    "ok": true,
+    "count": 60,
+    "error": ""
+  },
+  "https://rss.arxiv.org/rss/quant-ph": {
+    "ok": false,
+    "count": 0,
+    "error": "无条目或解析失败"
+  },
+  "https://www.statnews.com/feed/": {
+    "ok": true,
+    "count": 20,
+    "error": ""
+  },
+  "https://spacenews.com/feed/": {
+    "ok": true,
+    "count": 9,
     "error": ""
   }
 }

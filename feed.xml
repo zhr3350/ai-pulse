@@ -5,7 +5,95 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:36:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:41:17 +0000</lastBuildDate>
+    <item>
+      <title>[llama.cpp服务模式修复] llama.cpp修复无模型serve服务模式</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13759</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13759</guid>
+      <pubDate>Tue, 29 Dec 2026 04:38:44 +0000</pubDate>
+      <description>b13759 将不带模型的 llama serve（配合 --models-preset 或 -hf 指定预设仓库）从独立前台路由器改为直接在前台运行服务，使其与 llama service 及另一终端的 llama serve -hf 共享同一实例并修复端口占用；测试同时精简为仅保留服务检查。
+为什么重要：修复多终端协作时服务不可见与端口冲突，提升 llama.cpp 本地服务与模型加载工作流的可用性。（来源：llama.cpp Releases）</description>
+    </item>
+    <item>
+      <title>[llama.cpp注意力修复] llama.cpp CUDA 量化 MoE MMQ 引入流水线</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13760</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13760</guid>
+      <pubDate>Tue, 29 Dec 2026 04:38:44 +0000</pubDate>
+      <description>提交 b13760 通过 PR #34310 为 CUDA 后端的量化 MoE MMQ 增加流水线化处理，并在评审中反复修订；作者为 Nvidia 的 ynankani，其中张量分块布局改造被拆分至独立 PR。
+为什么重要：量化 MoE 模型的矩阵乘流水线化有望减少小行数场景的等待开销、提升本地推理的量化专家计算效率，对消费级 GPU 与多专家模型部署有实际收益。（来源：llama.cpp Releases）</description>
+    </item>
+    <item>
+      <title>[llama.cpp注意力修复] llama.cpp为F8_E4M3新增少行MMQ CUDA路径</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13761</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13761</guid>
+      <pubDate>Tue, 29 Dec 2026 04:38:44 +0000</pubDate>
+      <description>llama.cpp b13761 为 CUDA 的 F8_E4M3 MUL_MAT_ID 增加少行 MMQ 实现，并处理评审反馈；由 Gemini 4 Neon 辅助完成。
+为什么重要：针对少行矩阵乘场景优化 FP8 推理路径，可能降低低批量场景下的 CUDA 推理开销。（来源：llama.cpp Releases）</description>
+    </item>
+    <item>
+      <title>[llama.cpp支持MiniCPM-o 5.5] llama.cpp b13762新增MiniCPM-o 5.5文本与视觉支持</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13762</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13762</guid>
+      <pubDate>Tue, 29 Dec 2026 04:38:44 +0000</pubDate>
+      <description>本次提交在 gguf-py 中登记 MiniCPM-o 5.5 的张量名与 projector 类型，conversion 侧加入文本与视觉转换器，mtmd 侧开启视觉支持并补充多模态指南，模型以 MiniCPMO 架构名完成注册。
+为什么重要：主流本地推理框架正式支持 MiniCPM-o 5.5，开发者可在自有硬件上离线运行该模型的文本与视觉多模态能力，降低端侧多模态模型的部署门槛。（来源：llama.cpp Releases）</description>
+    </item>
+    <item>
+      <title>[llama.cpp注意力修复] llama.cpp Vulkan将少行ARGMAX改走TOP_K加速</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13773</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13773</guid>
+      <pubDate>Tue, 29 Dec 2026 04:38:44 +0000</pubDate>
+      <description>b13773 中，Vulkan 的 ARGMAX 着色器原本每行只用一个工作组，导致少而长的行时大部分 GPU 空闲；新实现在行数不超过着色器核心数时改用 TOP_K 锦标赛算法把每行分摊到多个工作组。官方 perf 测试显示 RTX 5090 上 1024x10 由 5.61us 降至 1.52us，32000x1 由 141us 降至 2.39us。
+为什么重要：对使用 Vulkan 后端的本地推理用户，少行长行的采样与 argmax 场景（如小批量、长上下文）延迟可能大幅下降，且无需改动模型或上层接口。（来源：llama.cpp Releases）</description>
+    </item>
+    <item>
+      <title>[llama.cpp注意力修复] llama.cpp 扩展 Hexagon 二进制运算置换支持</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13774</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13774</guid>
+      <pubDate>Tue, 29 Dec 2026 04:38:44 +0000</pubDate>
+      <description>b13774 为 Hexagon 后端新增二进制运算中置换 src0/dst 的支持，同时让 OpenCL 在 mul/sub/div 的非连续 src0 场景改用通用内核，并补充了 test_bin_perm0 的原地运算与更多置换用例。
+为什么重要：后端兼容性和测试覆盖提升，有助于开发者在异构与低精度执行路径上更稳定地运行模型。（来源：llama.cpp Releases）</description>
+    </item>
+    <item>
+      <title>[llama.cpp注意力修复] llama.cpp 重建 Metal 的 fa-vec 评分表</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13782</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13782</guid>
+      <pubDate>Tue, 29 Dec 2026 04:38:44 +0000</pubDate>
+      <description>b13782 从归档的 sweep 日志重建 Metal 后端的 fa-vec 表并重新打分，为 flash attention 向量化路径的取舍提供依据。
+为什么重要：为 Metal 上的 flash attention 实现提供可追溯的性能判据，有助于开发者稳定选择更快的向量化配置并减少回归。（来源：llama.cpp Releases）</description>
+    </item>
+    <item>
+      <title>[llama.cpp注意力修复] llama.cpp修复K-shift重复RoPE缩放</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13789</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13789</guid>
+      <pubDate>Tue, 29 Dec 2026 04:38:44 +0000</pubDate>
+      <description>b13789 指出，缓存中的 K 已经包含首次 RoPE 的 attn_factor 与 YaRN mscale；build_rope_shift 又传入了相同的 attn_factor/ext_factor，导致每次移位都会对保留的键值再次缩放，经过 N 次移位后就会产生 mscale^(N+1)。修复方式是传入一个让移位变成纯旋转的因子，并让 --kv-shift 测试覆盖 YaRN 与 rope.scaling.attn_factor。
+为什么重要：这一修复避免了 YaRN 长上下文与 KV 移位场景下的数值漂移和注意力质量退化，对部署超长上下文与 slot 恢复的用户很关键。（来源：llama.cpp Releases）</description>
+    </item>
+    <item>
+      <title>[llama.cpp注意力修复] llama.cpp修复SWA缓存回收并支持slot完整恢复</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13791</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13791</guid>
+      <pubDate>Tue, 29 Dec 2026 04:38:44 +0000</pubDate>
+      <description>在启用 --swa-full 时，SWA 缓存为全尺寸，但 find_slot 仍回收窗口外的缓存单元，且 state_write 会跳过这些单元，导致恢复后的 slot 一旦分叉深度超过窗口就必须完全重算。此次改动新增 swa_keep_all 标志，并由 llama_kv_cache_iswa 在 swa_full 开启时设置；find_slot 的两条回收路径和 state_write 都会检查该标志。注意力掩码不变，并新增了一个服务器端测试（使用 64 token 配置）。
+为什么重要：对于使用滑动窗口注意力并依赖 slot 保存、恢复或前缀复用的长对话与批量推理服务，可避免恢复后的大规模重复 prefill，显著降低延迟与算力浪费。（来源：llama.cpp Releases）</description>
+    </item>
+    <item>
+      <title>[llama.cpp注意力修复] llama.cpp修复Intel GPU注意力</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13792</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13792</guid>
+      <pubDate>Tue, 29 Dec 2026 04:38:44 +0000</pubDate>
+      <description>llama.cpp 发布 b13792，针对 OpenCL 后端修复 Intel GPU 在上下文长度 2048 及以上时 flash attention 计算异常的问题。
+为什么重要：可改善 Intel GPU 用户在较长上下文下的本地推理稳定性与可用性。（来源：llama.cpp Releases）</description>
+    </item>
+    <item>
+      <title>[Ollama更新工具调用与缓存] Ollama接入Nemotron与Clef 2决策模型</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.23</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23</guid>
+      <pubDate>Tue, 29 Dec 2026 04:38:43 +0000</pubDate>
+      <description>Ollama v0.40.23 支持本地运行 NVIDIA 首个开放决策模型 nemotron-3.5-decision（7.2GB，输入文本后可返回选项、yes/no 概率与打分），同时接入 Cloudflare 的 clef-2——基于 Qwen4-35B-A3B、可读取文本、JSON 与图像的多模态决策模型。
+为什么重要：把“分类/打分/分支判断”这类决策模型放进本地推理，开发者和企业可在不调用云端大模型的前提下做告警分级、路由与流程判定，降低延迟与成本。（来源：Ollama Releases）</description>
+    </item>
     <item>
       <title>[Ollama更新工具调用与缓存] Ollama v0.40.24-rc0 优化 MolmoWeb2 浏览器动作渲染</title>
       <link>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0</link>
@@ -157,91 +245,6 @@
       <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
       <description>本次发布新增 Qwen4 MoE 在 NVIDIA、AMD ROCm 与 Intel XPU 的支持及 RedHat NVFP4、DGX Spark 配方；新增 Amazon-FMR Ergo（含 Hopper Humming MXFP4xBlockFP8、融合 QK-norm/RoPE/KV-insert 与专用 decode）以及 Molmo3 多模态、Cohere Transcribe 2.0 等模型接入。
 为什么重要：推理引擎对新模型与新硬件后端的快速跟进，直接决定 MoE 与多模态模型在生产环境的落地成本和吞吐表现。（来源：vLLM Releases）</description>
-    </item>
-    <item>
-      <title>[AI代写Anthropic近全部代码] Boris Cherny称Claude已代写Anthropic近全部合并代码</title>
-      <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
-      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/23/boris-cherny/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:34:26 +0000</pubDate>
-      <description>Claude Code在2025年2月上线时Claude仅贡献Anthropic合并代码的低个位数百分比，15个月后超过80%，目前接近100%；同期原定4–6个月的六个月路线图完成周期依次缩短为2–3个月、1个月，团队最终放弃长期路线图。
-为什么重要：这是迄今来自模型厂商内部最具说服力的自主编码规模化证据，直接影响开发者对编码Agent分工方式、以及工程规划与排期节奏的预期。（来源：Simon Willison）</description>
-    </item>
-    <item>
-      <title>[浏览器端SQLite编辑工具] Datasette推出浏览器端SQLite编辑工具</title>
-      <link>https://simonwillison.net/2026/Dec/23/datasette-edit/</link>
-      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/23/datasette-edit/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:31:07 +0000</pubDate>
-      <description>Datasette Edit 从 Datasette Lite 演化而来，所有编辑工具本地运行、无需上传文件，并可选用 AI 完成数据探索与清洗操作。
-为什么重要：为开发者提供免托管、隐私友好的 SQLite 编辑与清洗路径，延续 Datasette 生态将数据工具浏览器化的路线。（来源：Simon Willison）</description>
-    </item>
-    <item>
-      <title>[SQLite数据库去中心化共享] dbshare.town：借AT Protocol共享SQLite数据库</title>
-      <link>https://simonwillison.net/2026/Dec/24/dbshare-town/</link>
-      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/24/dbshare-town/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:31:07 +0000</pubDate>
-      <description>这是 Datasette Advent 的第24天视频，Alex Garcia 演示了 dbshare.town 如何把 SQLite 数据库发布到 AT Protocol，并与浏览器端的 Datasette Lite 打通；由于文件存放在协议层，服务运营者无需自备存储来承载共享文件。
-为什么重要：为数据记者与开发者提供了一种无需自建服务器、可去中心化分享与在浏览器内直接查询 SQLite 数据集的路径，进一步降低开放数据的发布门槛。（来源：Simon Willison）</description>
-    </item>
-    <item>
-      <title>[Claude Code助发布Datasette插件] Datasette迷你图插件发布0.1版</title>
-      <link>https://simonwillison.net/2026/Dec/25/datasette-sparklines/</link>
-      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/25/datasette-sparklines/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:31:07 +0000</pubDate>
-      <description>该插件 0.1 版已发布，正是 Simon Willison 录制教程视频时用 cookiecutter 模板并在 Claude Code 辅助下从零构建的 Datasette 插件，可将 JSON 数字数组渲染为内联迷你图。
-为什么重要：为数据工具开发者提供可复用的开源插件范例，并展示编程 Agent 辅助完成开发到发布全流程的可行性。（来源：Simon Willison）</description>
-    </item>
-    <item>
-      <title>[Claude Code助发布Datasette插件] Simon Willison演示Claude Code辅助插件全流程发布</title>
-      <link>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</link>
-      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:31:07 +0000</pubDate>
-      <description>教程视频展示了从模板脚手架、功能实现到CI发布的开源插件完整开发链路，生成的datasette-sparklines插件已发布到PyPI，并可在Datasette Lite中直接试用，Claude Code在其中承担了部分编码工作。
-为什么重要：为个人开源维护者提供了编程Agent嵌入真实发布流程的可复制样本，说明Agent价值不止于写代码，还可压降脚手架与发布环节的操作成本。（来源：Simon Willison）</description>
-    </item>
-    <item>
-      <title>[Claude单次生成动画场景演示] Simon Willison用Claude Opus 5.6生成圣诞动画场景</title>
-      <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</link>
-      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/25/pelican-brass-band/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:31:07 +0000</pubDate>
-      <description>Simon Willison公开演示由Claude Opus 5.6生成的动画场景：鹈鹕铜管乐队为海豹观众演奏圣诞颂歌，场景中还藏有从礼盒里现身的“女高音”鹈鹕彩蛋，属于一次性创意编程产物。
-为什么重要：体现头部模型在无人工逐行编写下产出可交互动画/前端作品的能力边界，为评估Claude创意编程与一次性交付质量提供民间样本。（来源：Simon Willison）</description>
-    </item>
-    <item>
-      <title>[Anthropic模型过度合规] Anthropic称5.6过度合规拖累内部生产力</title>
-      <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
-      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/26/sholto-douglas/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:31:07 +0000</pubDate>
-      <description>Sholto Douglas在Simon Willison引述中表示，5.6对法律、规则和护栏过度谨慎，成为内部生产力最大拖累之一；团队正修复，并建议定期清理模型自设规则、检查是否在过度遵守随口提到的约束。
-为什么重要：若头部模型普遍存在护栏过拟合，会直接降低Agent与企业内部分析/开发效率，也提示团队需把规则清理和合规检查纳入模型使用流程。（来源：Simon Willison）</description>
-    </item>
-    <item>
-      <title>[编程Agent改变技术债权衡] 开发者称编程Agent显著降低技术债容忍度</title>
-      <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
-      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/27/hn-51072289/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:31:07 +0000</pubDate>
-      <description>Simon Willison在Hacker News评论中表示，自大量使用编程Agent后，他对技术债的容忍度大幅下降；过去积累技术债是用短期开发速度换后续偿还，如今让Agent重构方法并同步更新测试的成本明显更低。
-为什么重要：若该体验可推广，编程Agent可能推动团队更高频地重构和清理技术债，改变“先欠债后偿还”的工程实践节奏。（来源：Simon Willison）</description>
-    </item>
-    <item>
-      <title>[Mistral AI安全事件] Mistral AI披露数据泄露并促用户轮换凭证</title>
-      <link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</guid>
-      <pubDate>Mon, 28 Dec 2026 18:06:20 +0000</pubDate>
-      <description>Mistral AI披露一起涉及Vibe Sandbox用户的安全入侵事件，并要求用户轮换凭证。Hacker News相关讨论达151点、24条评论。（来源：Hacker News AI）</description>
-    </item>
-    <item>
-      <title>[美国AI算力五年五倍] Apollo预测美国AI算力到2028年增长超五倍</title>
-      <link>https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</link>
-      <guid isPermaLink="false">https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</guid>
-      <pubDate>Sun, 27 Dec 2026 21:24:28 +0000</pubDate>
-      <description>Apollo发布报告称，美国AI算力到2028年将增长至当前五倍以上。该预测在Hacker News获得75点及86条评论，反映市场对算力扩张的高度关注。（来源：Hacker News AI）</description>
-    </item>
-    <item>
-      <title>[AI债务保险成本创新高] AI相关债务保险成本升至历史新高，引发HN热议</title>
-      <link>https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</link>
-      <guid isPermaLink="false">https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</guid>
-      <pubDate>Sun, 27 Dec 2026 19:28:49 +0000</pubDate>
-      <description>FT报道AI相关债务的信用保险成本飙升至创纪录水平，反映投资者对AI投入所需债务融资的偿付风险定价趋严。该报道在Hacker News上引发236点、166条评论的关注，成为AI资本市场情绪的重要观察点。（来源：Hacker News AI）</description>
     </item>
   </channel>
 </rss>

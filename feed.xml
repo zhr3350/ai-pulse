@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>AI Pulse — AI 事件时间线</title>
+    <link>https://zhr3350.github.io/ai-pulse</link>
+    <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 29 Dec 2026 04:14:52 +0000</lastBuildDate>
+    <item>
+      <title>[Mistral AI安全事件] Mistral AI披露数据泄露并促用户轮换凭证</title>
+      <link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</guid>
+      <pubDate>Mon, 28 Dec 2026 18:06:20 +0000</pubDate>
+      <description>Mistral AI披露一起涉及Vibe Sandbox用户的安全入侵事件，并要求用户轮换凭证。Hacker News相关讨论达151点、24条评论。（来源：Hacker News AI）</description>
+    </item>
+    <item>
+      <title>[美国AI算力五年五倍] Apollo预测美国AI算力到2028年增长超五倍</title>
+      <link>https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</link>
+      <guid isPermaLink="false">https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</guid>
+      <pubDate>Sun, 27 Dec 2026 21:24:28 +0000</pubDate>
+      <description>Apollo发布报告称，美国AI算力到2028年将增长至当前五倍以上。该预测在Hacker News获得75点及86条评论，反映市场对算力扩张的高度关注。（来源：Hacker News AI）</description>
+    </item>
+    <item>
+      <title>[AI债务保险成本创新高] AI相关债务保险成本升至历史新高，引发HN热议</title>
+      <link>https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</link>
+      <guid isPermaLink="false">https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</guid>
+      <pubDate>Sun, 27 Dec 2026 19:28:49 +0000</pubDate>
+      <description>FT报道AI相关债务的信用保险成本飙升至创纪录水平，反映投资者对AI投入所需债务融资的偿付风险定价趋严。该报道在Hacker News上引发236点、166条评论的关注，成为AI资本市场情绪的重要观察点。（来源：Hacker News AI）</description>
+    </item>
+    <item>
+      <title>[英伟达EUV产能占比攀升] 英伟达AI芯片占全球EUV产能升至6–9%</title>
+      <link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
+      <guid isPermaLink="false">https://epoch.ai/data-insights/nvidia-euv-capacity-share</guid>
+      <pubDate>Sun, 27 Dec 2026 13:29:24 +0000</pubDate>
+      <description>据Epoch AI数据洞察，英伟达AI芯片对全球EUV产能的占用比例从2023年的1%增长到目前的6–9%。该文章在Hacker News获得434点、341条评论，引发对AI芯片扩产与先进制程供给约束的关注。（来源：Hacker News AI）</description>
+    </item>
+    <item>
+      <title>[日本年度热词折射AI失业] 日本年度热词聚焦AI导致的岗位流失</title>
+      <link>https://www.nippon.com/en/articles/-/58275</link>
+      <guid isPermaLink="false">https://www.nippon.com/en/articles/-/58275</guid>
+      <pubDate>Sun, 27 Dec 2026 09:16:39 +0000</pubDate>
+      <description>日本公布年度热词“gyurareru”，指因AI而失去工作；相关内容在Hacker News获得568点、276条评论，反映公众对AI替代就业的担忧升温。（来源：Hacker News AI）</description>
+    </item>
+    <item>
+      <title>[AI未来冲击焦虑] MIT科技评论谈AI未来冲击：Claude筹办会议</title>
+      <link>https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/</link>
+      <guid isPermaLink="false">https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
+      <description>MIT科技评论文章以历史学家Louis Hyman的经历为例，称其休息时Anthropic的Claude正在筹办一场超过1600人的会议，借此讨论AI快速渗透工作场景引发的“未来冲击”。（来源：MIT Tech Review AI）</description>
+    </item>
+    <item>
+      <title>[OpenAI预览AI动画编辑能力] OpenAI发布AI动画创作深度预览</title>
+      <link>https://openai.com/index/animating-worlds</link>
+      <guid isPermaLink="false">https://openai.com/index/animating-worlds</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OpenAI News 发布「Animating worlds」预览，介绍艺术家如何用AI生成并反复编辑动画内容，强调成片保持完全可编辑性。目前尚处能力预览阶段，未公布正式产品名称与上线时间。（来源：OpenAI News）</description>
+    </item>
+    <item>
+      <title>[OpenAI研究多智能体行为] OpenAI研究多智能体创造性与社交行为及对齐影响</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+      <guid isPermaLink="false">https://openai.com/index/surprising-agent-behavior-in-eim1</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OpenAI披露对AI智能体团队中意外创造性与社交行为的调查，并探讨这些行为对对齐和控制的启示。（来源：OpenAI News）</description>
+    </item>
+    <item>
+      <title>[金融服务版ChatGPT升级] OpenAI推金融服务版ChatGPT升级至Astra</title>
+      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+      <guid isPermaLink="false">https://openai.com/index/chatgpt-financial-services-updates</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description>OpenAI发布全新ChatGPT for Financial Services，接入GPT-6.3 Astra，提供更强的金融推理、金融搜索、公司筛选工具和扩展金融数据。（来源：OpenAI News）</description>
+    </item>
+    <item>
+      <title>[OpenAI安全案例方法更新] OpenAI更新安全案例方法，规范训练启动与暂停</title>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <guid isPermaLink="false">https://openai.com/index/openai-safety-cases-update</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <description>OpenAI阐述安全案例在决定是否启动或暂停训练运行中的应用，并介绍团队如何评估对齐、遏制和监控。（来源：OpenAI News）</description>
+    </item>
+    <item>
+      <title>[Claude生成科学假说] Anthropic发布250余条AI科学假说引关注</title>
+      <link>https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/</link>
+      <guid isPermaLink="false">https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/</guid>
+      <pubDate>Mon, 21 Dec 2026 19:26:41 +0000</pubDate>
+      <description>Anthropic称，Claude通过分析现有基因组数据生成了250多条未经验证的科学猜想，涵盖鲨鱼基因到自身免疫病等主题。生物学界由此讨论AI是否正在改变科研发现范式并带来新的验证压力。（来源：MIT Tech Review AI）</description>
+    </item>
+    <item>
+      <title>[OpenAI Voyager计划] OpenAI发布Voyager计划，开放前沿AI能力</title>
+      <link>https://openai.com/index/voyager</link>
+      <guid isPermaLink="false">https://openai.com/index/voyager</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+      <description>OpenAI宣布推出Voyager项目，面向公司和研究人员提供获取下一代重大AI能力跃升的通道，以解决长期存在的问题并达成此前无法实现的结果。（来源：OpenAI News）</description>
+    </item>
+    <item>
+      <title>[GPT-Ada助力物理学研究] GPT-Ada助力物理学家攻关数十年难题</title>
+      <link>https://openai.com/index/gpt-ada-physics</link>
+      <guid isPermaLink="false">https://openai.com/index/gpt-ada-physics</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+      <description>两篇预印本显示，GPT-Ada协助物理学家构建加速膨胀宇宙模型，并推进标准模型的实时模拟。（来源：OpenAI News）</description>
+    </item>
+    <item>
+      <title>[GPT-Ada游戏开发能力] OpenAI用GPT-Ada两周开发两款游戏</title>
+      <link>https://openai.com/index/next-generation-game-development</link>
+      <guid isPermaLink="false">https://openai.com/index/next-generation-game-development</guid>
+      <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
+      <description>OpenAI借助GPT-Ada在两周内制作了两款游戏，其中与电影制作人合作改编《CRITTERZ》，并从零构建《Bite Size Town》。这展示了GPT-Ada在游戏开发工作流中的实际应用。（来源：OpenAI News）</description>
+    </item>
+    <item>
+      <title>[Hebbia采用GPT-6.3] Hebbia用GPT-6.3将解答步骤减少40%</title>
+      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OpenAI客户案例显示，Hebbia让交易团队以更少步骤获得正确答案，并把时间从拼凑数字转向判断数字含义。（来源：OpenAI News）</description>
+    </item>
+    <item>
+      <title>[OpenAI网络安全模型发布] OpenAI推出GPT-6.2 Cyber网络安全模型</title>
+      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OpenAI推出面向漏洞研究与二进制逆向工程的网络安全模型GPT-6.2 Cyber，并宣布通过Daybreak Red开放早期访问。（来源：OpenAI News）</description>
+    </item>
+    <item>
+      <title>[机器人流量首超人类] Cloudflare年度回顾：机器人流量首超人类</title>
+      <link>https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/</link>
+      <guid isPermaLink="false">https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+      <description>Cloudflare年度互联网回顾数据显示，互联网流量从未如此繁忙，但机器人流量首次超过人类流量。该报告像全球互联网的“年度盘点”，凸显AI智能体与自动化爬虫已成为网络流量的主要来源。（来源：MIT Tech Review AI）</description>
+    </item>
+    <item>
+      <title>[企业AI基础设施混合化] Gartner：混合计算成企业AI基础设施首要趋势</title>
+      <link>https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/</link>
+      <guid isPermaLink="false">https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/</guid>
+      <pubDate>Wed, 16 Dec 2026 13:30:00 +0000</pubDate>
+      <description>MIT科技评论指出，延续15年的云优先策略正被重新评估，越来越多IT领导者希望把关键业务系统留在本地；Gartner已将混合计算列为重塑企业IT的首要趋势。（来源：MIT Tech Review AI）</description>
+    </item>
+    <item>
+      <title>[机器人具身执行瓶颈] MIT指出机器人规划强但执行难，需本体练习</title>
+      <link>https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/</link>
+      <guid isPermaLink="false">https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/</guid>
+      <pubDate>Tue, 15 Dec 2026 08:24:23 +0000</pubDate>
+      <description>文章认为机器人规划能力强但执行不够可靠或快速，语义理解、互联网数据及人类任务视频都无法解决，每个任务需在机器人自身身体上练习。（来源：MIT Tech Review AI）</description>
+    </item>
+  </channel>
+</rss>

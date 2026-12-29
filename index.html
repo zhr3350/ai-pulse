@@ -65,6 +65,20 @@
   .event-detail { font-size: 14px; color: var(--muted); }
   .event a { color: var(--accent); text-decoration: none; font-size: 12px; margin-left: 4px; }
   @media (max-width: 680px) { .layout { grid-template-columns: 1fr; } .layout.collapsed aside { display: none; } .side-list { max-height: 220px; } }
+
+  .modal-mask { position: fixed; inset: 0; background: rgba(0,0,0,0.45); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 1000; }
+  .modal-mask.show { display: flex; }
+  .modal-box { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 14px; width: 100%; max-width: 460px; padding: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
+  .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .modal-head h2 { font-size: 17px; }
+  .rss-url-row { display: flex; gap: 8px; margin-bottom: 16px; }
+  .rss-url-row input { flex: 1; padding: 7px 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); color: var(--text); font-size: 13px; }
+  .feed-list { max-height: 200px; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; margin-bottom: 14px; background: var(--bg); }
+  .feed-item { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+  .feed-item:last-child { border-bottom: none; }
+  .feed-item a { color: var(--accent); text-decoration: none; font-size: 12px; }
+  .modal-foot { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); }
+  .modal-foot a { color: var(--accent); text-decoration: none; font-weight: 600; }
 </style>
 </head>
 <body>
@@ -75,8 +89,8 @@
       <h1>AI Pulse</h1>
     </div>
     <div class="meta">
-      <span>更新：2026-12-29 04:14 UTC · 19 项</span>
-      <a href="feed.xml" target="_blank">RSS 订阅</a>
+      <span>更新：2026-12-29 04:18 UTC · 19 项</span>
+      <button class="icon-btn" onclick="openRssModal()" style="color:var(--accent);font-weight:600;">RSS 订阅</button>
       <button class="icon-btn" id="themeBtn" onclick="toggleTheme()" title="切换暗色/亮色">🌙</button>
     </div>
   </header>
@@ -187,6 +201,56 @@ function selectTopic(id) {
 }
 applySavedState();
 selectTopic(currentId);
+</script>
+
+<div class="modal-mask" id="rssModal" onclick="if(event.target===this) closeRssModal()">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h2>RSS 订阅与源管理</h2>
+      <button class="icon-btn" onclick="closeRssModal()">✕</button>
+    </div>
+    <div style="font-size:13px;color:var(--muted);margin-bottom:6px;">复制下方链接到 Follow / Reeder / NetNewsWire 即可订阅本页更新：</div>
+    <div class="rss-url-row">
+      <input id="rssFeedUrl" type="text" readonly>
+      <button class="icon-btn" onclick="copyRssUrl(this)">复制链接</button>
+    </div>
+    <div style="font-size:13px;font-weight:600;margin-bottom:6px;">当前监听的上游 RSS 源</div>
+    <div class="feed-list" id="feedList"><div style="padding:8px;font-size:12px;color:var(--muted);">加载中…</div></div>
+    <div class="modal-foot">
+      <span><a href="feed.xml" target="_blank">查看原始 XML</a></span>
+      <a href="https://github.com/zhr3350/ai-pulse/edit/main/feeds.json" target="_blank">去 GitHub 增删源 ↗</a>
+    </div>
+  </div>
+</div>
+<script>
+async function openRssModal() {
+  document.getElementById('rssModal').classList.add('show');
+  const feedUrl = new URL('feed.xml', window.location.href).href;
+  document.getElementById('rssFeedUrl').value = feedUrl;
+  const listEl = document.getElementById('feedList');
+  try {
+    const res = await fetch('feeds.json?t=' + Date.now());
+    const feeds = await res.json();
+    listEl.innerHTML = feeds.map(f => `
+      <div class="feed-item">
+        <span>${f.name}</span>
+        <a href="${f.url}" target="_blank" rel="noopener">原地址 ↗</a>
+      </div>`).join('') || '<div style="padding:8px;font-size:12px;color:var(--muted);">暂无订阅源</div>';
+  } catch (e) {
+    listEl.innerHTML = '<div style="padding:8px;font-size:12px;color:var(--muted);">读取 feeds.json 失败，请确认已推送到仓库</div>';
+  }
+}
+function closeRssModal() {
+  document.getElementById('rssModal').classList.remove('show');
+}
+function copyRssUrl(btn) {
+  const input = document.getElementById('rssFeedUrl');
+  navigator.clipboard.writeText(input.value).then(() => {
+    const old = btn.textContent;
+    btn.textContent = '已复制';
+    setTimeout(() => btn.textContent = old, 1500);
+  });
+}
 </script>
 </body>
 </html>

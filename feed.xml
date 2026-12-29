@@ -5,7 +5,167 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:33:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:36:45 +0000</lastBuildDate>
+    <item>
+      <title>[Ollama更新工具调用与缓存] Ollama v0.40.24-rc0 优化 MolmoWeb2 浏览器动作渲染</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:29 +0000</pubDate>
+      <description>新版本渲染 MolmoWeb2 提示时关闭 thinking，并将 browser actions 作为纯文本保留而非结构化调用，让 Agent 可以原样回放动作；同时保留用户输入中的字面标记，且不再广告从 Qwen3.5 继承的通用工具能力。
+为什么重要：直接提升浏览器 Agent 在 Ollama 上使用 MolmoWeb2 的动作回放准确率，减少误触发工具调用与冗余思考开销。（来源：Ollama Releases）</description>
+    </item>
+    <item>
+      <title>[Ollama更新工具调用与缓存] Ollama v0.40.24-rc1修复云响应中断后仍未中止的问题</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:29 +0000</pubDate>
+      <description>v0.40.24-rc1 的服务端改动让上游云响应在请求被打断时，会在 gin 恢复（recovery）后立即中止；同批还合并了云响应早期失败的测试用例。
+为什么重要：避免云端代理请求异常中断后继续占用连接与推理配额，对依赖 Ollama 云模型回退的本地开发者的稳定性与成本控制有直接意义。（来源：Ollama Releases）</description>
+    </item>
+    <item>
+      <title>[Ollama更新工具调用与缓存] Ollama v0.40.24-rc2 将 llama.cpp 升级至 b13448</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:29 +0000</pubDate>
+      <description>Ollama 发布 v0.40.24-rc2，唯一变更是将底层 llama.cpp 版本升级至 b13448（#20648）。
+为什么重要：该变更属于底层推理引擎的小幅跟进，可能带来上游 llama.cpp 的模型兼容性与推理修复，但本次发布本身未披露具体功能变化。（来源：Ollama Releases）</description>
+    </item>
+    <item>
+      <title>[Ollama更新工具调用与缓存] Ollama v0.40.24本地支持MolmoWeb2代理</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.24</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.24</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:29 +0000</pubDate>
+      <description>Ollama v0.40.24 将 Ai2 的开源浏览器代理 MolmoWeb2（2B/4B/9B/27B）纳入本地运行支持，需配合 Ai2 的 Chrome 扩展；同时 Clef 2 扩展至 Windows/Linux，并改进 Pi 插件与工具调用可靠性。
+为什么重要：降低浏览器自动化代理的本地部署门槛，也显示 Ollama 正从模型运行器向 agent 工具链扩展。（来源：Ollama Releases）</description>
+    </item>
+    <item>
+      <title>[Ollama更新工具调用与缓存] Ollama候选版完善Glimmer 1.5多模态支持</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:29 +0000</pubDate>
+      <description>v0.40.25-rc0 让 mlxrunner 支持 Muse Glimmer 1.5：嵌入查找后归一化、文本与视觉使用 split-half RoPE，并保留原始扁平 checkpoint 布局；渲染器新增对数值推理预算与工具历史的处理，并与发布方模板逐条比对 prompt 渲染结果。
+为什么重要：使用 Ollama/MLX 本地推理的开发者可更准确地运行 Muse Glimmer 1.5 的多模态与工具调用流程，减少模板渲染偏差导致的输出不一致。（来源：Ollama Releases）</description>
+    </item>
+    <item>
+      <title>[Ollama更新工具调用与缓存] Ollama v0.40.25 新增Mistral 5量化与投机解码</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:29 +0000</pubDate>
+      <description>v0.40.25 在 mlxrunner 中引入围绕单次验证的草稿块生成（推测解码）、支持 NemoChonk（Mistral 5）的量化主干导入，并加入 muse-glimmer-1.5；同时修复在无头 Linux 上登录时会打开浏览器的问题，并回到 llama.cpp b13494。
+为什么重要：Apple Silicon 上的本地推理可借助投机解码与量化主干导入更快、以更低内存运行新一代模型，在无头 Linux 环境或服务器上登录时也不再卡在浏览器步骤。（来源：Ollama Releases）</description>
+    </item>
+    <item>
+      <title>[Ollama更新工具调用与缓存] Ollama v0.40.26-rc0 重写 Muse Glimmer 工具调用解析器</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:29 +0000</pubDate>
+      <description>Ollama 发布 v0.40.26-rc0，在 parsers 模块中合入新版 Muse Glimmer 工具调用解析器（#20855），这是该版本系列中针对工具调用链路的又一次迭代。
+为什么重要：解析器重写直接影响本地模型在多轮工具调用中的参数抽取与结构化输出稳定性，是开发者使用 Ollama 跑 Agent 工作流的关键路径改进。（来源：Ollama Releases）</description>
+    </item>
+    <item>
+      <title>[Ollama更新工具调用与缓存] Ollama新候选版修复macOS 14加载GGUF模型</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:29 +0000</pubDate>
+      <description>Ollama 发布 v0.40.26-rc1，在 llama.cpp 中链接 CoreGraphics 框架，使 GGUF 模型可在 macOS 14 上正常加载。该改动此前未被 v0.40.26 稳定版覆盖。
+为什么重要：受影响的是停留在 macOS 14 的本地推理用户，修复后可直接加载 GGUF 模型，避免因框架链接缺失导致的启动失败。（来源：Ollama Releases）</description>
+    </item>
+    <item>
+      <title>[Ollama更新工具调用与缓存] Ollama v0.40.26修复工具调用并加速流式输出</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.26</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.26</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:29 +0000</pubDate>
+      <description>本次更新主要包含五处修复与改进：Muse Glimmer 1.0/1.5 的工具调用更可靠（#20728、#20855）；MLX runner 上 Claude Code 在客户端修改回复后再发送时不再丢弃 prompt cache，从而提升响应速度；OpenAI 兼容 Responses API 的长回答流式输出更快（#20733）；/v1/chat/completions 在历史工具调用参数为空时不再报错（#20595）；并修复部分系统上 macOS 安装脚本无法启动 Ollama 的问题（#16640）。
+为什么重要：这是本地推理栈兼容性和稳定性方面的一批重要修复，直接影响使用 Ollama 加 OpenAI 兼容 API 与 Claude Code 接入的开发者：工具调用和缓存命中率提升后，Agent 类工作流的成本和延迟都会明显下降。（来源：Ollama Releases）</description>
+    </item>
+    <item>
+      <title>[vLLM v0.36支持Qwen4等模型] vLLM为Qwen4Exp补充SM100张量并行GEMM计划</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
+      <description>v0.34.1rc0为Qwen4Exp新增针对SM100（Blackwell）在TP=2和TP=8配置下的skinny GEMM计划，用于优化小批量/低延迟场景的矩阵计算路径。该提交由社区贡献者与vllm-agent共同署名。
+为什么重要：在Blackwell集群上以张量并行部署Qwen4的推理服务可望降低小batch解码延迟、提升吞吐，属于面向新硬件部署的常规性能增量。（来源：vLLM Releases）</description>
+    </item>
+    <item>
+      <title>[vLLM v0.36支持Qwen4等模型] vLLM 0.35.0rc0为KV卸载新增LHBNC布局</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
+      <description>vLLM发布v0.35.0rc0，其KV Offload模块的OffloadingConnector新增对LHBNC KV缓存布局的支持，用于在CPU和GPU之间分层卸载KV缓存。
+为什么重要：为KV缓存卸载与分层推理提供新的内存布局选项，有助于长上下文和高并发场景降低显存压力，开发者可以据此优化部署配置。（来源：vLLM Releases）</description>
+    </item>
+    <item>
+      <title>[vLLM v0.36支持Qwen4等模型] vLLM 0.35.0rc1 升级 flashinfer 修复 SM90 注意力</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
+      <description>vLLM 发布 0.35.0rc1，将依赖 flashinfer-python 升至 0.7.6.post1，以恢复 Hopper（SM90）架构上的注意力计算路径。
+为什么重要：对在 H100/H200 等 Hopper 卡上部署推理的开发者而言，该 RC 版本可避免因 flashinfer 版本不匹配导致的注意力算子回退或报错，属于上线前应留意的依赖锁定项。（来源：vLLM Releases）</description>
+    </item>
+    <item>
+      <title>[vLLM v0.36支持Qwen4等模型] vLLM 0.35.0rc2 修复 XPU 上 Qwen3-30B 的 KV 连接路径问题</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
+      <description>vLLM 发布 0.35.0rc2，针对 Intel XPU（BMG 显卡）平台修复 Qwen3-30B 与 V1 KV Connector 的路径相关缺陷，属于候选版本阶段的 CI/后端兼容性修补。
+为什么重要：对使用 Intel Arc BMG 等 XPU 设备部署 Qwen3-30B 的用户可避免 KV Connector 路径异常，属于小众硬件的可用性修复，不改变主流 GPU 路径的能力边界。（来源：vLLM Releases）</description>
+    </item>
+    <item>
+      <title>[vLLM v0.36支持Qwen4等模型] vLLM v0.35.0发布：Kimi K3.1 Pro等新模型上线</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.35.0</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
+      <description>vLLM v0.35.0 包含来自 571 名贡献者的 1709 个提交（193 名新贡献者），新增 Kimi K3.1 Pro 在 NVIDIA Blackwell 与 AMD MI355X 上的专用 decode、DCP、P/D 分离与 GQA DSpark 草稿支持，以及腾讯 HY4/HY4 Flash 的多模态与 ROCm MI355X 适配；同时引入 Thinking Machines Inkling 2 Small（594B-A17B、1M 上下文、DSpark）。
+为什么重要：Blackwell 与 MI355X 双平台的开箱即用支持加多模态、投机解码能力，让开发者无需自建推理栈即可部署最新一代开源大模型，显著降低长上下文与 MoE 模型的推理成本门槛。（来源：vLLM Releases）</description>
+    </item>
+    <item>
+      <title>[vLLM v0.36支持Qwen4等模型] vLLM v0.36.0rc0 修复 Rust 前端 token 截断</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
+      <description>v0.36.0rc0 修复 Rust 前端的边界情况：当以 token-ID 形式传入的 prompt 结尾截断在多字节字符中间时，不再出现解析错误。
+为什么重要：对直接使用 token-ID 输入（如自建预处理管线或多模态拼接）的开发者而言，减少了一类隐蔽的请求失败与乱码风险。（来源：vLLM Releases）</description>
+    </item>
+    <item>
+      <title>[vLLM v0.36支持Qwen4等模型] vLLM 生态新增 vllm-proto 0.7.0 Rust gRPC 服务端</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
+      <description>vllm-proto 0.7.0 针对 vLLM main 提交 1735c38 验证，执行 cargo publish --locked --dry-run，并通过 cargo test -p vllm-server --lib grpc:: 的 122 项测试。该仓库为 vLLM 提供 Rust 实现的 gRPC 服务端，与主仓库 v0.36 的模型与构建修复并行推进。
+为什么重要：为需要在 Python 之外以 Rust/gRPC 接入 vLLM 推理的部署方提供更稳定的服务端组件，降低高吞吐服务集成的语言与性能摩擦。（来源：vLLM Releases）</description>
+    </item>
+    <item>
+      <title>[vLLM v0.36支持Qwen4等模型] vLLM v0.36.0rc1回移CUDA运行时锁与Torch后端修复</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
+      <description>vLLM 发布 v0.36.0rc1，主要回移 CUDA 发布运行时锁和 torch 后端选择相关的 CI/构建修复，属于候选版本的稳定性收尾。
+为什么重要：这些回移修复有助于减少 CUDA 环境构建与后端选择的不确定性，提升开发者和生产部署升级 v0.36 系列时的稳定性。（来源：vLLM Releases）</description>
+    </item>
+    <item>
+      <title>[vLLM v0.36支持Qwen4等模型] vLLM v0.36.0rc2 拆块 MiniMax-M3视觉塔降低显存峰值</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
+      <description>vLLM 发布 v0.36.0rc2 修复版本，针对 MiniMax-M3 将 eager 模式下的 vision tower 前向分块执行，以限制峰值显存；具体块大小与配置未在摘要中披露。
+为什么重要：可缓解多模态模型处理高分辨率或长视觉输入时的显存峰值与 OOM 风险，直接改善自托管推理稳定性。（来源：vLLM Releases）</description>
+    </item>
+    <item>
+      <title>[vLLM v0.36支持Qwen4等模型] vLLM v0.36.0 新增 Qwen4 MoE 与多模态支持</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:28 +0000</pubDate>
+      <description>本次发布新增 Qwen4 MoE 在 NVIDIA、AMD ROCm 与 Intel XPU 的支持及 RedHat NVFP4、DGX Spark 配方；新增 Amazon-FMR Ergo（含 Hopper Humming MXFP4xBlockFP8、融合 QK-norm/RoPE/KV-insert 与专用 decode）以及 Molmo3 多模态、Cohere Transcribe 2.0 等模型接入。
+为什么重要：推理引擎对新模型与新硬件后端的快速跟进，直接决定 MoE 与多模态模型在生产环境的落地成本和吞吐表现。（来源：vLLM Releases）</description>
+    </item>
+    <item>
+      <title>[AI代写Anthropic近全部代码] Boris Cherny称Claude已代写Anthropic近全部合并代码</title>
+      <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/23/boris-cherny/</guid>
+      <pubDate>Tue, 29 Dec 2026 04:34:26 +0000</pubDate>
+      <description>Claude Code在2025年2月上线时Claude仅贡献Anthropic合并代码的低个位数百分比，15个月后超过80%，目前接近100%；同期原定4–6个月的六个月路线图完成周期依次缩短为2–3个月、1个月，团队最终放弃长期路线图。
+为什么重要：这是迄今来自模型厂商内部最具说服力的自主编码规模化证据，直接影响开发者对编码Agent分工方式、以及工程规划与排期节奏的预期。（来源：Simon Willison）</description>
+    </item>
     <item>
       <title>[浏览器端SQLite编辑工具] Datasette推出浏览器端SQLite编辑工具</title>
       <link>https://simonwillison.net/2026/Dec/23/datasette-edit/</link>
@@ -82,142 +242,6 @@
       <guid isPermaLink="false">https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</guid>
       <pubDate>Sun, 27 Dec 2026 19:28:49 +0000</pubDate>
       <description>FT报道AI相关债务的信用保险成本飙升至创纪录水平，反映投资者对AI投入所需债务融资的偿付风险定价趋严。该报道在Hacker News上引发236点、166条评论的关注，成为AI资本市场情绪的重要观察点。（来源：Hacker News AI）</description>
-    </item>
-    <item>
-      <title>[英伟达EUV产能占比攀升] 英伟达AI芯片占全球EUV产能升至6–9%</title>
-      <link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
-      <guid isPermaLink="false">https://epoch.ai/data-insights/nvidia-euv-capacity-share</guid>
-      <pubDate>Sun, 27 Dec 2026 13:29:24 +0000</pubDate>
-      <description>据Epoch AI数据洞察，英伟达AI芯片对全球EUV产能的占用比例从2023年的1%增长到目前的6–9%。该文章在Hacker News获得434点、341条评论，引发对AI芯片扩产与先进制程供给约束的关注。（来源：Hacker News AI）</description>
-    </item>
-    <item>
-      <title>[日本年度热词折射AI失业] 日本年度热词聚焦AI导致的岗位流失</title>
-      <link>https://www.nippon.com/en/articles/-/58275</link>
-      <guid isPermaLink="false">https://www.nippon.com/en/articles/-/58275</guid>
-      <pubDate>Sun, 27 Dec 2026 09:16:39 +0000</pubDate>
-      <description>日本公布年度热词“gyurareru”，指因AI而失去工作；相关内容在Hacker News获得568点、276条评论，反映公众对AI替代就业的担忧升温。（来源：Hacker News AI）</description>
-    </item>
-    <item>
-      <title>[AI未来冲击焦虑] MIT科技评论谈AI未来冲击：Claude筹办会议</title>
-      <link>https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/</link>
-      <guid isPermaLink="false">https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/</guid>
-      <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
-      <description>MIT科技评论文章以历史学家Louis Hyman的经历为例，称其休息时Anthropic的Claude正在筹办一场超过1600人的会议，借此讨论AI快速渗透工作场景引发的“未来冲击”。（来源：MIT Tech Review AI）</description>
-    </item>
-    <item>
-      <title>[OpenAI预览AI动画编辑能力] OpenAI发布AI动画创作深度预览</title>
-      <link>https://openai.com/index/animating-worlds</link>
-      <guid isPermaLink="false">https://openai.com/index/animating-worlds</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenAI News 发布「Animating worlds」预览，介绍艺术家如何用AI生成并反复编辑动画内容，强调成片保持完全可编辑性。目前尚处能力预览阶段，未公布正式产品名称与上线时间。（来源：OpenAI News）</description>
-    </item>
-    <item>
-      <title>[OpenAI研究多智能体行为] OpenAI研究多智能体创造性与社交行为及对齐影响</title>
-      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
-      <guid isPermaLink="false">https://openai.com/index/surprising-agent-behavior-in-eim1</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenAI披露对AI智能体团队中意外创造性与社交行为的调查，并探讨这些行为对对齐和控制的启示。（来源：OpenAI News）</description>
-    </item>
-    <item>
-      <title>[金融服务版ChatGPT升级] OpenAI推金融服务版ChatGPT升级至Astra</title>
-      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
-      <guid isPermaLink="false">https://openai.com/index/chatgpt-financial-services-updates</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description>OpenAI发布全新ChatGPT for Financial Services，接入GPT-6.3 Astra，提供更强的金融推理、金融搜索、公司筛选工具和扩展金融数据。（来源：OpenAI News）</description>
-    </item>
-    <item>
-      <title>[OpenAI安全案例方法更新] OpenAI更新安全案例方法，规范训练启动与暂停</title>
-      <link>https://openai.com/index/openai-safety-cases-update</link>
-      <guid isPermaLink="false">https://openai.com/index/openai-safety-cases-update</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-      <description>OpenAI阐述安全案例在决定是否启动或暂停训练运行中的应用，并介绍团队如何评估对齐、遏制和监控。（来源：OpenAI News）</description>
-    </item>
-    <item>
-      <title>[Claude生成科学假说] Anthropic发布250余条AI科学假说引关注</title>
-      <link>https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/</link>
-      <guid isPermaLink="false">https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/</guid>
-      <pubDate>Mon, 21 Dec 2026 19:26:41 +0000</pubDate>
-      <description>Anthropic称，Claude通过分析现有基因组数据生成了250多条未经验证的科学猜想，涵盖鲨鱼基因到自身免疫病等主题。生物学界由此讨论AI是否正在改变科研发现范式并带来新的验证压力。（来源：MIT Tech Review AI）</description>
-    </item>
-    <item>
-      <title>[OpenAI Voyager计划] OpenAI发布Voyager计划，开放前沿AI能力</title>
-      <link>https://openai.com/index/voyager</link>
-      <guid isPermaLink="false">https://openai.com/index/voyager</guid>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
-      <description>OpenAI宣布推出Voyager项目，面向公司和研究人员提供获取下一代重大AI能力跃升的通道，以解决长期存在的问题并达成此前无法实现的结果。（来源：OpenAI News）</description>
-    </item>
-    <item>
-      <title>[GPT-Ada助力物理学研究] GPT-Ada助力物理学家攻关数十年难题</title>
-      <link>https://openai.com/index/gpt-ada-physics</link>
-      <guid isPermaLink="false">https://openai.com/index/gpt-ada-physics</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-      <description>两篇预印本显示，GPT-Ada协助物理学家构建加速膨胀宇宙模型，并推进标准模型的实时模拟。（来源：OpenAI News）</description>
-    </item>
-    <item>
-      <title>[GPT-Ada游戏开发能力] OpenAI用GPT-Ada两周开发两款游戏</title>
-      <link>https://openai.com/index/next-generation-game-development</link>
-      <guid isPermaLink="false">https://openai.com/index/next-generation-game-development</guid>
-      <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
-      <description>OpenAI借助GPT-Ada在两周内制作了两款游戏，其中与电影制作人合作改编《CRITTERZ》，并从零构建《Bite Size Town》。这展示了GPT-Ada在游戏开发工作流中的实际应用。（来源：OpenAI News）</description>
-    </item>
-    <item>
-      <title>[Hebbia采用GPT-6.3] Hebbia用GPT-6.3将解答步骤减少40%</title>
-      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenAI客户案例显示，Hebbia让交易团队以更少步骤获得正确答案，并把时间从拼凑数字转向判断数字含义。（来源：OpenAI News）</description>
-    </item>
-    <item>
-      <title>[OpenAI网络安全模型发布] OpenAI推出GPT-6.2 Cyber网络安全模型</title>
-      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
-      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenAI推出面向漏洞研究与二进制逆向工程的网络安全模型GPT-6.2 Cyber，并宣布通过Daybreak Red开放早期访问。（来源：OpenAI News）</description>
-    </item>
-    <item>
-      <title>[机器人流量首超人类] Cloudflare年度回顾：机器人流量首超人类</title>
-      <link>https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/</link>
-      <guid isPermaLink="false">https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/</guid>
-      <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
-      <description>Cloudflare年度互联网回顾数据显示，互联网流量从未如此繁忙，但机器人流量首次超过人类流量。该报告像全球互联网的“年度盘点”，凸显AI智能体与自动化爬虫已成为网络流量的主要来源。（来源：MIT Tech Review AI）</description>
-    </item>
-    <item>
-      <title>[企业AI基础设施混合化] Gartner：混合计算成企业AI基础设施首要趋势</title>
-      <link>https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/</link>
-      <guid isPermaLink="false">https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/</guid>
-      <pubDate>Wed, 16 Dec 2026 13:30:00 +0000</pubDate>
-      <description>MIT科技评论指出，延续15年的云优先策略正被重新评估，越来越多IT领导者希望把关键业务系统留在本地；Gartner已将混合计算列为重塑企业IT的首要趋势。（来源：MIT Tech Review AI）</description>
-    </item>
-    <item>
-      <title>[机器人具身执行瓶颈] MIT指出机器人规划强但执行难，需本体练习</title>
-      <link>https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/</link>
-      <guid isPermaLink="false">https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/</guid>
-      <pubDate>Tue, 15 Dec 2026 08:24:23 +0000</pubDate>
-      <description>文章认为机器人规划能力强但执行不够可靠或快速，语义理解、互联网数据及人类任务视频都无法解决，每个任务需在机器人自身身体上练习。（来源：MIT Tech Review AI）</description>
-    </item>
-    <item>
-      <title>[自我改进的Harness工程] Lilian Weng谈Harness工程驱动自我改进</title>
-      <link>https://lilianweng.github.io/posts/2026-07-04-harness/</link>
-      <guid isPermaLink="false">https://lilianweng.github.io/posts/2026-07-04-harness/</guid>
-      <pubDate>Sat, 04 Jul 2026 00:00:00 +0000</pubDate>
-      <description>文章将 RSI 拆解为智能体赖以运行的 Harness（工具、上下文管理、评测与执行环境）的持续改进，认为当下自我改进更多发生在外层工程而非模型内部。
-为什么重要：为编程 Agent 与评测体系建设提供统一视角：提升智能体能力的关键杠杆可能在于 harness 设计与评估闭环，而非单纯等待基座模型升级。（来源：Lilian Weng）</description>
-    </item>
-    <item>
-      <title>[测试时计算与思维链综述] Lilian Weng长文综述测试时计算与思维链</title>
-      <link>https://lilianweng.github.io/posts/2025-05-01-thinking/</link>
-      <guid isPermaLink="false">https://lilianweng.github.io/posts/2025-05-01-thinking/</guid>
-      <pubDate>Thu, 01 May 2025 00:00:00 +0000</pubDate>
-      <description>Lilian Weng 在《Why We Think》中回顾 test-time compute 与 Chain-of-Thought 的近期研究，讨论如何有效分配“思考时间”以及其为何能提升模型性能，并致谢 John Schulman 的反馈与直接编辑。
-为什么重要：为开发者和研究者理解推理模型的能力来源与测试时扩展策略提供系统性参考框架，有助于指导后续推理模型设计与Agent推理策略。（来源：Lilian Weng）</description>
-    </item>
-    <item>
-      <title>[强化学习奖励黑客综述] Lilian Weng长文梳理强化学习奖励黑客成因与缓解</title>
-      <link>https://lilianweng.github.io/posts/2024-11-28-reward-hacking/</link>
-      <guid isPermaLink="false">https://lilianweng.github.io/posts/2024-11-28-reward-hacking/</guid>
-      <pubDate>Thu, 28 Nov 2024 00:00:00 +0000</pubDate>
-      <description>文章指出，奖励黑客是指强化学习智能体利用奖励函数的缺陷或模糊之处刷高指标，却不真正完成任务；根源在于环境不完美、奖励函数的精确指定在根本上困难。随着语言模型泛化到大量任务、RLHF 成为对齐训练的默认方法，该问题在 LLM 场景中被进一步放大。
-为什么重要：为后训练与对齐团队的实践提供了系统性参考框架，有助于在设计奖励模型和评测时识别并规避投机行为。（来源：Lilian Weng）</description>
     </item>
   </channel>
 </rss>

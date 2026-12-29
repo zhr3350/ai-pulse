@@ -1,11 +1,4 @@
 [
-  {"name": "OpenAI News", "url": "https://openai.com/news/rss.xml"},
-  {"name": "Anthropic News", "url": "https://www.anthropic.com/rss.xml"},
-  {"name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/"},
-  {"name": "Lilian Weng", "url": "https://lilianweng.github.io/index.xml"},
-  {"name": "vLLM Releases", "url": "https://github.com/vllm-project/vllm/releases.atom"},
-  {"name": "Ollama Releases", "url": "https://github.com/ollama/ollama/releases.atom"},
-  {"name": "llama.cpp Releases", "url": "https://github.com/ggml-org/llama.cpp/releases.atom"},
   {"name": "[WIPO] Press Releases", "url": "https://www.wipo.int/pressroom/en/rss.xml"},
   {"name": "[US] Patently-O", "url": "https://patentlyo.com/feed"},
   {"name": "[US] IPWatchdog", "url": "https://feeds.feedburner.com/Ipwatchdog"},
@@ -13,11 +6,8 @@
   {"name": "[EU] The IPKat", "url": "https://feeds.feedburner.com/theipkat"},
   {"name": "[EU] JUVE Patent", "url": "https://www.juve-patent.com/feed"},
   {"name": "[EU] EPLAW", "url": "https://eplaw.org/feed"},
-  {"name": "[EU] Garrigues IP Blog", "url": "https://blogip.garrigues.com/en/feed"},
   {"name": "[CN] China IP Law Update", "url": "https://chinaiplawupdate.com/feed/"},
   {"name": "[CN] Google News CNIPA", "url": "https://news.google.com/rss/search?q=CNIPA+OR+%22China+National+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en"},
   {"name": "[JP] Google News JPO", "url": "https://news.google.com/rss/search?q=JPO+OR+%22Japan+Patent+Office%22+patent&hl=en-US&gl=US&ceid=US:en"},
-  {"name": "[KR] Google News KIPO/MOIP", "url": "https://news.google.com/rss/search?q=KIPO+OR+MOIP+%22Korean+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en"},
-  {"name": "[GLOBAL] Managing IP", "url": "https://www.managingip.com/rss-feeds"},
-  {"name": "[GLOBAL] IP Finance", "url": "https://feeds.feedburner.com/IpFinance"}
+  {"name": "[KR] Google News KIPO/MOIP", "url": "https://news.google.com/rss/search?q=KIPO+OR+MOIP+%22Korean+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en"}
 ]

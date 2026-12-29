@@ -1,13 +1,94 @@
 [
-  {"name": "[WIPO] Press Releases", "url": "https://www.wipo.int/pressroom/en/rss.xml"},
-  {"name": "[US] Patently-O", "url": "https://patentlyo.com/feed"},
-  {"name": "[US] IPWatchdog", "url": "https://feeds.feedburner.com/Ipwatchdog"},
-  {"name": "[EU] EPO News", "url": "https://www.epo.org/en/news-events/news/feed"},
-  {"name": "[EU] The IPKat", "url": "https://feeds.feedburner.com/theipkat"},
-  {"name": "[EU] JUVE Patent", "url": "https://www.juve-patent.com/feed"},
-  {"name": "[EU] EPLAW", "url": "https://eplaw.org/feed"},
-  {"name": "[CN] China IP Law Update", "url": "https://chinaiplawupdate.com/feed/"},
-  {"name": "[CN] Google News CNIPA", "url": "https://news.google.com/rss/search?q=CNIPA+OR+%22China+National+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en"},
-  {"name": "[JP] Google News JPO", "url": "https://news.google.com/rss/search?q=JPO+OR+%22Japan+Patent+Office%22+patent&hl=en-US&gl=US&ceid=US:en"},
-  {"name": "[KR] Google News KIPO/MOIP", "url": "https://news.google.com/rss/search?q=KIPO+OR+MOIP+%22Korean+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en"}
+  {
+    "name": "[WIPO] Press Releases",
+    "url": "https://www.wipo.int/pressroom/en/rss.xml"
+  },
+  {
+    "name": "[US] Patently-O",
+    "url": "https://patentlyo.com/feed"
+  },
+  {
+    "name": "[US] IPWatchdog",
+    "url": "https://feeds.feedburner.com/Ipwatchdog"
+  },
+  {
+    "name": "[EU] EPO News",
+    "url": "https://www.epo.org/en/news-events/news/feed"
+  },
+  {
+    "name": "[EU] The IPKat",
+    "url": "https://feeds.feedburner.com/theipkat"
+  },
+  {
+    "name": "[EU] JUVE Patent",
+    "url": "https://www.juve-patent.com/feed"
+  },
+  {
+    "name": "[EU] EPLAW",
+    "url": "https://eplaw.org/feed"
+  },
+  {
+    "name": "[CN] China IP Law Update",
+    "url": "https://chinaiplawupdate.com/feed/"
+  },
+  {
+    "name": "[CN] Google News CNIPA",
+    "url": "https://news.google.com/rss/search?q=CNIPA+OR+%22China+National+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+    "name": "[JP] Google News JPO",
+    "url": "https://news.google.com/rss/search?q=JPO+OR+%22Japan+Patent+Office%22+patent&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+    "name": "[KR] Google News KIPO/MOIP",
+    "url": "https://news.google.com/rss/search?q=KIPO+OR+MOIP+%22Korean+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+    "name": "[SCI] Nature News",
+    "url": "https://www.nature.com/nature.rss"
+  },
+  {
+    "name": "[SCI] Science News",
+    "url": "https://www.science.org/rss/news_current.xml"
+  },
+  {
+    "name": "[SCI] Quanta Magazine",
+    "url": "https://www.quantamagazine.org/feed/"
+  },
+  {
+    "name": "[SCI] Phys.org",
+    "url": "https://phys.org/rss-feed/"
+  },
+  {
+    "name": "[SCI] New Scientist",
+    "url": "https://www.newscientist.com/feed/home/"
+  },
+  {
+    "name": "[SCI] IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/feeds/feed.rss"
+  },
+  {
+    "name": "[SCI] Ars Technica Science",
+    "url": "https://arstechnica.com/science/feed/"
+  },
+  {
+    "name": "[SCI] MIT News Tech",
+    "url": "https://news.mit.edu/rss/topic/technology"
+  },
+  {
+    "name": "[SCI] ScienceDaily Top Science",
+    "url": "https://www.sciencedaily.com/rss/top/science.xml"
+  },
+  {
+    "name": "[SCI] arXiv Quantum Physics",
+    "url": "https://rss.arxiv.org/rss/quant-ph"
+  },
+  {
+    "name": "[SCI] STAT News (生物医药)",
+    "url": "https://www.statnews.com/feed/"
+  },
+  {
+    "name": "[SCI] SpaceNews (航天)",
+    "url": "https://spacenews.com/feed/"
+  }
 ]

@@ -1,18 +1,11 @@
 [
-  {
-    "name": "OpenAI News",
-    "url": "https://openai.com/news/rss.xml"
-  },
-  {
-    "name": "Anthropic News",
-    "url": "https://www.anthropic.com/rss.xml"
-  },
-  {
-    "name": "Hacker News AI",
-    "url": "https://hnrss.org/newest?q=AI+OR+LLM&points=50"
-  },
-  {
-    "name": "MIT Tech Review AI",
-    "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/"
-  }
+  {"name": "OpenAI News", "url": "https://openai.com/news/rss.xml"},
+  {"name": "Anthropic News", "url": "https://www.anthropic.com/rss.xml"},
+  {"name": "Hacker News AI", "url": "https://hnrss.org/newest?q=AI+OR+LLM&points=60"},
+  {"name": "MIT Tech Review AI", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/"},
+  {"name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/"},
+  {"name": "Lilian Weng", "url": "https://lilianweng.github.io/index.xml"},
+  {"name": "vLLM Releases", "url": "https://github.com/vllm-project/vllm/releases.atom"},
+  {"name": "Ollama Releases", "url": "https://github.com/ollama/ollama/releases.atom"},
+  {"name": "llama.cpp Releases", "url": "https://github.com/ggml-org/llama.cpp/releases.atom"}
 ]

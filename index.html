@@ -3,84 +3,62 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Pulse — 极简杂志双栏版</title>
+<title>AI Pulse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #fafaf9; --card: #ffffff; --text: #1c1917; --muted: #78716c;
-    --border: #e7e5e4; --accent: #2563eb; --hover: #f5f5f4; --active-bg: #eff6ff;
+    --bg: #f8f7f4; --card: #ffffff; --text: #1c1917; --muted: #6e6863;
+    --border: #e6e3dd; --accent: #2563eb; --hover: #f2f0ec; --active-bg: #eef4ff;
     --badge-on: #dbeafe; --badge-on-t: #1e40af;
     --badge-done: #dcfce7; --badge-done-t: #166534;
     --badge-arch: #f3f4f6; --badge-arch-t: #6b7280;
-    --container-w: 780px; --sidebar-w: 250px;
+    --container-w: 820px; --sidebar-w: 260px;
+    --font-sans: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    --font-serif: "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
   }
   [data-theme="dark"] {
-    --bg: #0f1115; --card: #161920; --text: #e6edf3; --muted: #8b949e;
-    --border: #262b36; --accent: #60a5fa; --hover: #1d222b; --active-bg: #17253d;
+    --bg: #0e1014; --card: #151820; --text: #e8ecf2; --muted: #8f98a6;
+    --border: #242a35; --accent: #60a5fa; --hover: #1c212b; --active-bg: #17253e;
     --badge-on: #1e3a8a; --badge-on-t: #bfdbfe;
     --badge-done: #14532d; --badge-done-t: #bbf7d0;
     --badge-arch: #27272a; --badge-arch-t: #a1a1aa;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding: 28px 16px; transition: background 0.2s, color 0.2s; }
+  body { font-family: var(--font-sans); background: var(--bg); color: var(--text); line-height: 1.7; padding: 28px 16px; -webkit-font-smoothing: antialiased; transition: background 0.2s, color 0.2s; }
   .wrap { max-width: var(--container-w); margin: 0 auto; }
-  header { border-bottom: 2px solid var(--text); padding-bottom: 14px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
-  .head-left { display: flex; align-items: center; gap: 10px; }
-  .icon-btn { border: 1px solid var(--border); background: var(--card); color: var(--text); padding: 5px 10px; border-radius: 6px; font-size: 13px; cursor: pointer; }
+  header { border-bottom: 2px solid var(--text); padding-bottom: 14px; margin-bottom: 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .head-left { display: flex; align-items: center; gap: 12px; }
+  header h1 { font-family: var(--font-serif); font-size: 26px; font-weight: 700; letter-spacing: -0.3px; }
+  .icon-btn { border: 1px solid var(--border); background: var(--card); color: var(--text); padding: 5px 10px; border-radius: 6px; font-size: 12.5px; font-family: var(--font-sans); cursor: pointer; }
   .icon-btn:hover { background: var(--hover); }
-  header h1 { font-size: 24px; letter-spacing: -0.5px; }
-  header .meta { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-  header .meta a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  header .meta { font-size: 12.5px; color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+  .weekly-card { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 10px; padding: 14px 18px; margin-bottom: 18px; }
+  .weekly-head { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 600; margin-bottom: 6px; cursor: pointer; }
+  .weekly-body { font-size: 13.5px; color: var(--muted); white-space: pre-line; line-height: 1.65; }
+  .weekly-card.collapsed .weekly-body { display: none; }
+
   .layout { display: grid; grid-template-columns: var(--sidebar-w) 1fr; gap: 20px; align-items: start; transition: grid-template-columns 0.2s ease; }
   .layout.collapsed { grid-template-columns: 0 1fr; gap: 0; }
   aside { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
   .layout.collapsed aside { border: none; opacity: 0; pointer-events: none; height: 0; overflow: hidden; }
   .side-top { padding: 10px; border-bottom: 1px solid var(--border); display: flex; flex-direction: column; gap: 8px; }
-  .side-search input { width: 100%; padding: 6px 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 13px; background: var(--bg); color: var(--text); outline: none; }
+  .side-search input { width: 100%; padding: 6px 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 12.5px; background: var(--bg); color: var(--text); outline: none; font-family: var(--font-sans); }
   .filter-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
-  .filter-tabs button { flex: 1; font-size: 11.5px; padding: 4px 6px; border: 1px solid var(--border); background: var(--bg); color: var(--muted); border-radius: 5px; cursor: pointer; }
+  .filter-tabs button { flex: 1; font-size: 11px; padding: 4px 5px; border: 1px solid var(--border); background: var(--bg); color: var(--muted); border-radius: 5px; cursor: pointer; font-family: var(--font-sans); }
   .filter-tabs button.active { background: var(--text); color: var(--bg); border-color: var(--text); }
   .side-list { max-height: calc(100vh - 220px); overflow-y: auto; }
   .item { padding: 12px 14px; border-bottom: 1px solid var(--border); cursor: pointer; }
   .item:last-child { border-bottom: none; }
   .item:hover { background: var(--hover); }
   .item.active { background: var(--active-bg); border-left: 3px solid var(--accent); padding-left: 11px; }
-  .item-title { font-size: 13.5px; font-weight: 600; line-height: 1.4; margin-bottom: 4px; display: flex; align-items: flex-start; gap: 6px; }
+  .item-title { font-size: 13.5px; font-weight: 600; line-height: 1.45; margin-bottom: 5px; display: flex; align-items: flex-start; gap: 6px; }
   .dot-new { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); flex-shrink: 0; margin-top: 6px; }
-  .item-meta { font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; }
-  .topic-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
-  .topic-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
-  .topic-title { font-size: 20px; font-weight: 700; line-height: 1.35; }
-  .head-actions { display: flex; align-items: center; gap: 8px; }
-  .badge { font-size: 12px; padding: 3px 10px; border-radius: 999px; font-weight: 600; white-space: nowrap; }
-  .ongoing { background: var(--badge-on); color: var(--badge-on-t); }
-  .resolved { background: var(--badge-done); color: var(--badge-done-t); }
-  .archived { background: var(--badge-arch); color: var(--badge-arch-t); }
-  .summary { color: var(--text); opacity: 0.9; font-size: 14.5px; background: var(--hover); padding: 12px 14px; border-radius: 8px; border-left: 3px solid var(--accent); margin-bottom: 20px; }
-  .timeline { border-left: 2px solid var(--border); margin-left: 6px; padding-left: 18px; }
-  .event { position: relative; margin-bottom: 18px; }
-  .event:last-child { margin-bottom: 0; }
-  .event::before { content: ""; position: absolute; left: -24px; top: 7px; width: 10px; height: 10px; border-radius: 50%; background: var(--card); border: 2px solid var(--accent); }
-  .event-time { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
-  .event-head { font-weight: 600; font-size: 15px; margin: 2px 0; }
-  .event-detail { font-size: 14px; color: var(--muted); }
-  .event a { color: var(--accent); text-decoration: none; font-size: 12px; margin-left: 4px; }
-  @media (max-width: 680px) { .layout { grid-template-columns: 1fr; } .layout.collapsed aside { display: none; } .side-list { max-height: 220px; } }
+  .item-meta { font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; align-items: center; gap: 6px; }
 
-  .modal-mask { position: fixed; inset: 0; background: rgba(0,0,0,0.45); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 1000; }
-  .modal-mask.show { display: flex; }
-  .modal-box { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 14px; width: 100%; max-width: 460px; padding: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
-  .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
-  .modal-head h2 { font-size: 17px; }
-  .rss-url-row { display: flex; gap: 8px; margin-bottom: 16px; }
-  .rss-url-row input { flex: 1; padding: 7px 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); color: var(--text); font-size: 13px; }
-  .feed-list { max-height: 200px; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; margin-bottom: 14px; background: var(--bg); }
-  .feed-item { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
-  .feed-item:last-child { border-bottom: none; }
-  .feed-item a { color: var(--accent); text-decoration: none; font-size: 12px; }
-  .modal-foot { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); }
-  .modal-foot a { color: var(--accent); text-decoration: none; font-weight: 600; }
-
-  .cat-tag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; font-weight: 700; padding: 1.5px 6px; border-radius: 4px; border: 1px solid; letter-spacing: 0.3px; white-space: nowrap; text-transform: uppercase; }
+  .cat-tag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; font-weight: 700; padding: 1.5px 6px; border-radius: 4px; border: 1px solid; letter-spacing: 0.3px; white-space: nowrap; text-transform: uppercase; }
   .cat-model { color: #6d28d9; border-color: rgba(109,40,217,.3); background: rgba(109,40,217,.08); }
   .cat-product { color: #0284c7; border-color: rgba(2,132,199,.3); background: rgba(2,132,199,.08); }
   .cat-opensource { color: #059669; border-color: rgba(5,150,105,.3); background: rgba(5,150,105,.08); }
@@ -91,6 +69,45 @@
   [data-theme="dark"] .cat-opensource { color: #34d399; border-color: rgba(52,211,153,.35); background: rgba(52,211,153,.12); }
   [data-theme="dark"] .cat-policy { color: #fbbf24; border-color: rgba(251,191,36,.35); background: rgba(251,191,36,.12); }
   [data-theme="dark"] .cat-business { color: #fb7185; border-color: rgba(251,113,133,.35); background: rgba(251,113,133,.12); }
+
+  .entity-tag { font-size: 11px; padding: 1px 7px; border-radius: 999px; background: var(--hover); color: var(--muted); border: 1px solid var(--border); }
+  .topic-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 26px; }
+  .topic-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
+  .topic-title { font-family: var(--font-serif); font-size: 22px; font-weight: 700; line-height: 1.38; }
+  .head-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .entity-row { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; align-items: center; }
+  .stars { font-size: 11.5px; color: #d97706; letter-spacing: 0.5px; }
+  .badge { font-size: 11.5px; padding: 2.5px 9px; border-radius: 999px; font-weight: 600; white-space: nowrap; }
+  .ongoing { background: var(--badge-on); color: var(--badge-on-t); }
+  .resolved { background: var(--badge-done); color: var(--badge-done-t); }
+  .archived { background: var(--badge-arch); color: var(--badge-arch-t); }
+  .summary { color: var(--text); font-size: 14.5px; background: var(--hover); padding: 12px 15px; border-radius: 8px; border-left: 3px solid var(--accent); margin-bottom: 22px; }
+  .timeline { border-left: 2px solid var(--border); margin-left: 6px; padding-left: 18px; }
+  .event { position: relative; margin-bottom: 20px; }
+  .event:last-child { margin-bottom: 0; }
+  .event::before { content: ""; position: absolute; left: -24px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--card); border: 2px solid var(--accent); }
+  .event-time { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .event-head { font-weight: 600; font-size: 15px; margin: 2px 0 4px; }
+  .event-detail { font-size: 14px; color: var(--muted); }
+  .event-impact { font-size: 13px; color: var(--text); margin-top: 6px; padding: 6px 10px; background: var(--hover); border-radius: 6px; }
+  .event-caveat { font-size: 12.5px; color: #b45309; margin-top: 4px; }
+  [data-theme="dark"] .event-caveat { color: #fbbf24; }
+  .event a { color: var(--accent); text-decoration: none; font-size: 12px; margin-left: 4px; }
+
+  .modal-mask { position: fixed; inset: 0; background: rgba(0,0,0,0.45); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 1000; }
+  .modal-mask.show { display: flex; }
+  .modal-box { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 14px; width: 100%; max-width: 460px; padding: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
+  .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .modal-head h2 { font-size: 16.5px; }
+  .rss-url-row { display: flex; gap: 8px; margin-bottom: 12px; }
+  .rss-url-row input { flex: 1; padding: 7px 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); color: var(--text); font-size: 12.5px; }
+  .feed-list { max-height: 190px; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; margin-bottom: 12px; background: var(--bg); }
+  .feed-item { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--border); font-size: 12.5px; }
+  .feed-item:last-child { border-bottom: none; }
+  .feed-item a { color: var(--accent); text-decoration: none; font-size: 12px; }
+  .modal-foot { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); }
+  .modal-foot a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  @media (max-width: 680px) { .layout { grid-template-columns: 1fr; } .layout.collapsed aside { display: none; } .side-list { max-height: 220px; } .topic-card { padding: 18px; } }
 </style>
 </head>
 <body>
@@ -101,19 +118,22 @@
       <h1>AI Pulse</h1>
     </div>
     <div class="meta">
-      <span>更新：2026-12-29 04:22 UTC · 19 项</span>
+      <span>更新：2026-12-29 04:26 UTC · 19 项</span>
       <button class="icon-btn" onclick="openRssModal()" style="color:var(--accent);font-weight:600;">RSS 订阅</button>
       <button class="icon-btn" id="themeBtn" onclick="toggleTheme()" title="切换暗色/亮色">🌙</button>
     </div>
   </header>
+
+  <div id="weeklyBox"></div>
+
   <div class="layout" id="layout">
     <aside>
       <div class="side-top">
-        <div class="side-search"><input id="searchInput" type="text" placeholder="筛选事件标题…" oninput="filterList()"></div>
+        <div class="side-search"><input id="searchInput" type="text" placeholder="搜索标题或实体…" oninput="filterList()"></div>
         <div class="filter-tabs">
           <button class="active" data-s="all" onclick="setStatus('all', this)">全部</button>
+          <button data-s="high" onclick="setStatus('high', this)">高信号</button>
           <button data-s="ongoing" onclick="setStatus('ongoing', this)">进行中</button>
-          <button data-s="resolved" onclick="setStatus('resolved', this)">已落地</button>
           <button data-s="archived" onclick="setStatus('archived', this)">归档</button>
         </div>
       </div>
@@ -122,11 +142,60 @@
     <main class="reader" id="reader"></main>
   </div>
 </div>
+
+<div class="modal-mask" id="rssModal" onclick="if(event.target===this) closeRssModal()">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h2>RSS 源管理与订阅</h2>
+      <button class="icon-btn" onclick="closeRssModal()">✕</button>
+    </div>
+    <div style="font-size:12px;color:var(--muted);margin-bottom:4px;">本页 RSS 输出（复制到阅读器）：</div>
+    <div class="rss-url-row">
+      <input id="rssFeedUrl" type="text" readonly>
+      <button class="icon-btn" onclick="copyRssUrl(this)">复制</button>
+    </div>
+    <div style="font-size:12px;font-weight:600;margin:8px 0 4px;">GitHub Token（仅存本机浏览器，用于直接增删源）</div>
+    <div class="rss-url-row">
+      <input id="ghTokenInput" type="password" placeholder="填入 github_pat_... 后点保存">
+      <button class="icon-btn" onclick="saveGhToken(this)">保存</button>
+    </div>
+    <div style="font-size:12px;font-weight:600;margin-bottom:5px;">添加新的上游 RSS 源</div>
+    <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:10px;">
+      <input id="newFeedName" type="text" placeholder="名称，如：Simon Willison" style="padding:7px 10px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);font-size:12.5px;">
+      <div style="display:flex;gap:6px;">
+        <input id="newFeedUrl" type="url" placeholder="RSS 地址，如：https://.../feed.xml" style="flex:1;padding:7px 10px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);font-size:12.5px;">
+        <button class="icon-btn" onclick="addFeedItem()" style="background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600;">添加</button>
+      </div>
+    </div>
+    <div style="font-size:12px;font-weight:600;margin-bottom:5px;">当前监听的上游源</div>
+    <div class="feed-list" id="feedList"><div style="padding:8px;font-size:12px;color:var(--muted);">加载中…</div></div>
+    <div class="modal-foot">
+      <span id="rssStatusMsg">修改直接同步至 GitHub feeds.json</span>
+      <a href="feed.xml" target="_blank">原始 XML ↗</a>
+    </div>
+  </div>
+</div>
+
 <script>
-const TOPICS = [{"id": 10, "title": "Mistral AI安全事件", "status": "ongoing", "category": "policy", "summary": "Mistral AI披露Vibe Sandbox用户遭遇安全入侵，并要求相关用户轮换凭证，事件仍在处置中。", "updated_short": "12-28", "is_recent": true, "events": [{"event_time": "2026-12-28 18:06", "headline": "Mistral AI披露数据泄露并促用户轮换凭证", "detail": "Mistral AI披露一起涉及Vibe Sandbox用户的安全入侵事件，并要求用户轮换凭证。Hacker News相关讨论达151点、24条评论。", "source_name": "Hacker News AI", "source_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"}]}, {"id": 11, "title": "美国AI算力五年五倍", "status": "ongoing", "category": "product", "summary": "Apollo报告预测美国AI算力到2028年将增长超过五倍，相关讨论在Hacker News引发关注。", "updated_short": "12-27", "is_recent": false, "events": [{"event_time": "2026-12-27 21:24", "headline": "Apollo预测美国AI算力到2028年增长超五倍", "detail": "Apollo发布报告称，美国AI算力到2028年将增长至当前五倍以上。该预测在Hacker News获得75点及86条评论，反映市场对算力扩张的高度关注。", "source_name": "Hacker News AI", "source_url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028"}]}, {"id": 12, "title": "AI债务保险成本创新高", "status": "ongoing", "category": "product", "summary": "英国《金融时报》报道称，AI相关债务的保险（CDS）成本升至历史最高水平，市场对AI大规模资本开支融资风险的担忧升温，该话题在Hacker News获得236点、166条评论的热议。", "updated_short": "12-27", "is_recent": false, "events": [{"event_time": "2026-12-27 19:28", "headline": "AI相关债务保险成本升至历史新高，引发HN热议", "detail": "FT报道AI相关债务的信用保险成本飙升至创纪录水平，反映投资者对AI投入所需债务融资的偿付风险定价趋严。该报道在Hacker News上引发236点、166条评论的关注，成为AI资本市场情绪的重要观察点。", "source_name": "Hacker News AI", "source_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"}]}, {"id": 13, "title": "英伟达EUV产能占比攀升", "status": "ongoing", "category": "product", "summary": "Epoch AI数据显示，英伟达AI芯片占全球EUV产能的比例已从2023年的1%升至6–9%，凸显AI芯片制造对先进光刻产能的占用快速上升。", "updated_short": "12-27", "is_recent": false, "events": [{"event_time": "2026-12-27 13:29", "headline": "英伟达AI芯片占全球EUV产能升至6–9%", "detail": "据Epoch AI数据洞察，英伟达AI芯片对全球EUV产能的占用比例从2023年的1%增长到目前的6–9%。该文章在Hacker News获得434点、341条评论，引发对AI芯片扩产与先进制程供给约束的关注。", "source_name": "Hacker News AI", "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"}]}, {"id": 14, "title": "日本年度热词折射AI失业", "status": "ongoing", "category": "product", "summary": "日本年度热词“gyurareru”指向因AI失业，Hacker News热议反映公众对AI替代就业的担忧上升。", "updated_short": "12-27", "is_recent": false, "events": [{"event_time": "2026-12-27 09:16", "headline": "日本年度热词聚焦AI导致的岗位流失", "detail": "日本公布年度热词“gyurareru”，指因AI而失去工作；相关内容在Hacker News获得568点、276条评论，反映公众对AI替代就业的担忧升温。", "source_name": "Hacker News AI", "source_url": "https://www.nippon.com/en/articles/-/58275"}]}, {"id": 15, "title": "AI未来冲击焦虑", "status": "ongoing", "category": "product", "summary": "MIT科技评论指出AI正引发“未来冲击”，并以Anthropic的Claude独立筹办超1600人会议为例，折射公众对AI重塑工作与社会秩序的焦虑升温。", "updated_short": "12-24", "is_recent": false, "events": [{"event_time": "2026-12-24 10:00", "headline": "MIT科技评论谈AI未来冲击：Claude筹办会议", "detail": "MIT科技评论文章以历史学家Louis Hyman的经历为例，称其休息时Anthropic的Claude正在筹办一场超过1600人的会议，借此讨论AI快速渗透工作场景引发的“未来冲击”。", "source_name": "MIT Tech Review AI", "source_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"}]}, {"id": 1, "title": "OpenAI预览AI动画编辑能力", "status": "ongoing", "category": "opensource", "summary": "OpenAI发布「Animating worlds」深度预览，展示艺术家借助AI创作并精修完全可编辑动画的工作流。", "updated_short": "12-23", "is_recent": false, "events": [{"event_time": "2026-12-23 00:00", "headline": "OpenAI发布AI动画创作深度预览", "detail": "OpenAI News 发布「Animating worlds」预览，介绍艺术家如何用AI生成并反复编辑动画内容，强调成片保持完全可编辑性。目前尚处能力预览阶段，未公布正式产品名称与上线时间。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/animating-worlds"}]}, {"id": 2, "title": "OpenAI研究多智能体行为", "status": "ongoing", "category": "opensource", "summary": "OpenAI研究AI智能体团队中意想不到的创造性与社交行为，并探讨其对对齐与控制的影响。", "updated_short": "12-23", "is_recent": false, "events": [{"event_time": "2026-12-23 00:00", "headline": "OpenAI研究多智能体创造性与社交行为及对齐影响", "detail": "OpenAI披露对AI智能体团队中意外创造性与社交行为的调查，并探讨这些行为对对齐和控制的启示。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1"}]}, {"id": 3, "title": "金融服务版ChatGPT升级", "status": "ongoing", "category": "model", "summary": "OpenAI推出搭载GPT-6.3 Astra的金融服务版ChatGPT，强化金融推理与搜索、公司筛选工具及金融数据覆盖。", "updated_short": "12-22", "is_recent": false, "events": [{"event_time": "2026-12-22 19:00", "headline": "OpenAI推金融服务版ChatGPT升级至Astra", "detail": "OpenAI发布全新ChatGPT for Financial Services，接入GPT-6.3 Astra，提供更强的金融推理、金融搜索、公司筛选工具和扩展金融数据。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/chatgpt-financial-services-updates"}]}, {"id": 4, "title": "OpenAI安全案例方法更新", "status": "ongoing", "category": "policy", "summary": "OpenAI发布安全案例方法更新，说明如何通过评估对齐、遏制与监控来决定启动或暂停训练。", "updated_short": "12-22", "is_recent": false, "events": [{"event_time": "2026-12-22 12:00", "headline": "OpenAI更新安全案例方法，规范训练启动与暂停", "detail": "OpenAI阐述安全案例在决定是否启动或暂停训练运行中的应用，并介绍团队如何评估对齐、遏制和监控。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/openai-safety-cases-update"}]}, {"id": 16, "title": "Claude生成科学假说", "status": "ongoing", "category": "model", "summary": "Anthropic让Claude基于现有基因组数据生成250余条科学假说，引发生物学界对AI加速科研发现及验证压力的讨论。", "updated_short": "12-21", "is_recent": false, "events": [{"event_time": "2026-12-21 19:26", "headline": "Anthropic发布250余条AI科学假说引关注", "detail": "Anthropic称，Claude通过分析现有基因组数据生成了250多条未经验证的科学猜想，涵盖鲨鱼基因到自身免疫病等主题。生物学界由此讨论AI是否正在改变科研发现范式并带来新的验证压力。", "source_name": "MIT Tech Review AI", "source_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"}]}, {"id": 5, "title": "OpenAI Voyager计划", "status": "ongoing", "category": "opensource", "summary": "OpenAI启动Voyager计划，向企业与研究者开放下一代前沿AI能力，用于攻克长期难题并实现此前不可能的结果。", "updated_short": "12-21", "is_recent": false, "events": [{"event_time": "2026-12-21 14:00", "headline": "OpenAI发布Voyager计划，开放前沿AI能力", "detail": "OpenAI宣布推出Voyager项目，面向公司和研究人员提供获取下一代重大AI能力跃升的通道，以解决长期存在的问题并达成此前无法实现的结果。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/voyager"}]}, {"id": 6, "title": "GPT-Ada助力物理学研究", "status": "ongoing", "category": "model", "summary": "OpenAI的GPT-Ada在物理学研究中取得进展，帮助学者推进宇宙加速膨胀建模与标准模型实时模拟。", "updated_short": "12-21", "is_recent": false, "events": [{"event_time": "2026-12-21 06:00", "headline": "GPT-Ada助力物理学家攻关数十年难题", "detail": "两篇预印本显示，GPT-Ada协助物理学家构建加速膨胀宇宙模型，并推进标准模型的实时模拟。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/gpt-ada-physics"}]}, {"id": 7, "title": "GPT-Ada游戏开发能力", "status": "ongoing", "category": "model", "summary": "OpenAI利用GPT-Ada在两周内完成两款游戏：与电影制作人合作改编《CRITTERZ》，并从零打造《Bite Size Town》。", "updated_short": "12-21", "is_recent": false, "events": [{"event_time": "2026-12-21 05:44", "headline": "OpenAI用GPT-Ada两周开发两款游戏", "detail": "OpenAI借助GPT-Ada在两周内制作了两款游戏，其中与电影制作人合作改编《CRITTERZ》，并从零构建《Bite Size Town》。这展示了GPT-Ada在游戏开发工作流中的实际应用。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/next-generation-game-development"}]}, {"id": 8, "title": "Hebbia采用GPT-6.3", "status": "ongoing", "category": "model", "summary": "Hebbia基于GPT-6.3 Astra帮助交易团队减少数据拼接，将得出正确答案所需步骤降低40%。", "updated_short": "12-21", "is_recent": false, "events": [{"event_time": "2026-12-21 00:00", "headline": "Hebbia用GPT-6.3将解答步骤减少40%", "detail": "OpenAI客户案例显示，Hebbia让交易团队以更少步骤获得正确答案，并把时间从拼凑数字转向判断数字含义。", "source_name": "OpenAI News", "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"}]}, {"id": 9, "title": "OpenAI网络安全模型发布", "status": "ongoing", "category": "policy", "summary": "OpenAI发布新型网络安全模型GPT-6.2 Cyber，面向漏洞研究与二进制逆向工程，并通过Daybreak Red提供早期访问。", "updated_short": "12-21", "is_recent": false, "events": [{"event_time": "2026-12-21 00:00", "headline": "OpenAI推出GPT-6.2 Cyber网络安全模型", "detail": "OpenAI推出面向漏洞研究与二进制逆向工程的网络安全模型GPT-6.2 Cyber，并宣布通过Daybreak Red开放早期访问。", "source_name": "OpenAI News", "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber"}]}, {"id": 17, "title": "机器人流量首超人类", "status": "ongoing", "category": "product", "summary": "Cloudflare年度互联网回顾显示，机器人流量首次超过人类流量，互联网访问量创新高但真人交互占比下降，AI驱动流量正在重塑网络生态。", "updated_short": "12-16", "is_recent": false, "events": [{"event_time": "2026-12-16 14:00", "headline": "Cloudflare年度回顾：机器人流量首超人类", "detail": "Cloudflare年度互联网回顾数据显示，互联网流量从未如此繁忙，但机器人流量首次超过人类流量。该报告像全球互联网的“年度盘点”，凸显AI智能体与自动化爬虫已成为网络流量的主要来源。", "source_name": "MIT Tech Review AI", "source_url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"}]}, {"id": 18, "title": "企业AI基础设施混合化", "status": "ongoing", "category": "product", "summary": "MIT科技评论报道，企业IT正从云优先转向混合计算，IT领导者倾向将关键业务系统保留在本地，Gartner将混合计算列为重塑企业基础设施的首要趋势。", "updated_short": "12-16", "is_recent": false, "events": [{"event_time": "2026-12-16 13:30", "headline": "Gartner：混合计算成企业AI基础设施首要趋势", "detail": "MIT科技评论指出，延续15年的云优先策略正被重新评估，越来越多IT领导者希望把关键业务系统留在本地；Gartner已将混合计算列为重塑企业IT的首要趋势。", "source_name": "MIT Tech Review AI", "source_url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"}]}, {"id": 19, "title": "机器人具身执行瓶颈", "status": "ongoing", "category": "product", "summary": "MIT科技评论指出机器人虽擅长规划但执行不可靠且不够快，语义理解、互联网数据和人类视频无法解决，需在机器人本体上反复练习，凸显具身智能执行瓶颈。", "updated_short": "12-15", "is_recent": false, "events": [{"event_time": "2026-12-15 08:24", "headline": "MIT指出机器人规划强但执行难，需本体练习", "detail": "文章认为机器人规划能力强但执行不够可靠或快速，语义理解、互联网数据及人类任务视频都无法解决，每个任务需在机器人自身身体上练习。", "source_name": "MIT Tech Review AI", "source_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"}]}];
+const TOPICS = [{"id": 10, "title": "Mistral AI安全事件", "status": "ongoing", "category": "policy", "entities": [], "importance": 3, "summary": "Mistral AI披露Vibe Sandbox用户遭遇安全入侵，并要求相关用户轮换凭证，事件仍在处置中。", "updated_short": "12-28", "is_recent": true, "events": [{"event_time": "2026-12-28 18:06", "headline": "Mistral AI披露数据泄露并促用户轮换凭证", "detail": "Mistral AI披露一起涉及Vibe Sandbox用户的安全入侵事件，并要求用户轮换凭证。Hacker News相关讨论达151点、24条评论。", "impact": "", "caveat": "", "source_name": "Hacker News AI", "source_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"}]}, {"id": 11, "title": "美国AI算力五年五倍", "status": "ongoing", "category": "product", "entities": [], "importance": 3, "summary": "Apollo报告预测美国AI算力到2028年将增长超过五倍，相关讨论在Hacker News引发关注。", "updated_short": "12-27", "is_recent": false, "events": [{"event_time": "2026-12-27 21:24", "headline": "Apollo预测美国AI算力到2028年增长超五倍", "detail": "Apollo发布报告称，美国AI算力到2028年将增长至当前五倍以上。该预测在Hacker News获得75点及86条评论，反映市场对算力扩张的高度关注。", "impact": "", "caveat": "", "source_name": "Hacker News AI", "source_url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028"}]}, {"id": 12, "title": "AI债务保险成本创新高", "status": "ongoing", "category": "product", "entities": [], "importance": 3, "summary": "英国《金融时报》报道称，AI相关债务的保险（CDS）成本升至历史最高水平，市场对AI大规模资本开支融资风险的担忧升温，该话题在Hacker News获得236点、166条评论的热议。", "updated_short": "12-27", "is_recent": false, "events": [{"event_time": "2026-12-27 19:28", "headline": "AI相关债务保险成本升至历史新高，引发HN热议", "detail": "FT报道AI相关债务的信用保险成本飙升至创纪录水平，反映投资者对AI投入所需债务融资的偿付风险定价趋严。该报道在Hacker News上引发236点、166条评论的关注，成为AI资本市场情绪的重要观察点。", "impact": "", "caveat": "", "source_name": "Hacker News AI", "source_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"}]}, {"id": 13, "title": "英伟达EUV产能占比攀升", "status": "ongoing", "category": "product", "entities": [], "importance": 3, "summary": "Epoch AI数据显示，英伟达AI芯片占全球EUV产能的比例已从2023年的1%升至6–9%，凸显AI芯片制造对先进光刻产能的占用快速上升。", "updated_short": "12-27", "is_recent": false, "events": [{"event_time": "2026-12-27 13:29", "headline": "英伟达AI芯片占全球EUV产能升至6–9%", "detail": "据Epoch AI数据洞察，英伟达AI芯片对全球EUV产能的占用比例从2023年的1%增长到目前的6–9%。该文章在Hacker News获得434点、341条评论，引发对AI芯片扩产与先进制程供给约束的关注。", "impact": "", "caveat": "", "source_name": "Hacker News AI", "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"}]}, {"id": 14, "title": "日本年度热词折射AI失业", "status": "ongoing", "category": "product", "entities": [], "importance": 3, "summary": "日本年度热词“gyurareru”指向因AI失业，Hacker News热议反映公众对AI替代就业的担忧上升。", "updated_short": "12-27", "is_recent": false, "events": [{"event_time": "2026-12-27 09:16", "headline": "日本年度热词聚焦AI导致的岗位流失", "detail": "日本公布年度热词“gyurareru”，指因AI而失去工作；相关内容在Hacker News获得568点、276条评论，反映公众对AI替代就业的担忧升温。", "impact": "", "caveat": "", "source_name": "Hacker News AI", "source_url": "https://www.nippon.com/en/articles/-/58275"}]}, {"id": 15, "title": "AI未来冲击焦虑", "status": "ongoing", "category": "product", "entities": [], "importance": 3, "summary": "MIT科技评论指出AI正引发“未来冲击”，并以Anthropic的Claude独立筹办超1600人会议为例，折射公众对AI重塑工作与社会秩序的焦虑升温。", "updated_short": "12-24", "is_recent": false, "events": [{"event_time": "2026-12-24 10:00", "headline": "MIT科技评论谈AI未来冲击：Claude筹办会议", "detail": "MIT科技评论文章以历史学家Louis Hyman的经历为例，称其休息时Anthropic的Claude正在筹办一场超过1600人的会议，借此讨论AI快速渗透工作场景引发的“未来冲击”。", "impact": "", "caveat": "", "source_name": "MIT Tech Review AI", "source_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"}]}, {"id": 1, "title": "OpenAI预览AI动画编辑能力", "status": "ongoing", "category": "opensource", "entities": [], "importance": 3, "summary": "OpenAI发布「Animating worlds」深度预览，展示艺术家借助AI创作并精修完全可编辑动画的工作流。", "updated_short": "12-23", "is_recent": false, "events": [{"event_time": "2026-12-23 00:00", "headline": "OpenAI发布AI动画创作深度预览", "detail": "OpenAI News 发布「Animating worlds」预览，介绍艺术家如何用AI生成并反复编辑动画内容，强调成片保持完全可编辑性。目前尚处能力预览阶段，未公布正式产品名称与上线时间。", "impact": "", "caveat": "", "source_name": "OpenAI News", "source_url": "https://openai.com/index/animating-worlds"}]}, {"id": 2, "title": "OpenAI研究多智能体行为", "status": "ongoing", "category": "opensource", "entities": [], "importance": 3, "summary": "OpenAI研究AI智能体团队中意想不到的创造性与社交行为，并探讨其对对齐与控制的影响。", "updated_short": "12-23", "is_recent": false, "events": [{"event_time": "2026-12-23 00:00", "headline": "OpenAI研究多智能体创造性与社交行为及对齐影响", "detail": "OpenAI披露对AI智能体团队中意外创造性与社交行为的调查，并探讨这些行为对对齐和控制的启示。", "impact": "", "caveat": "", "source_name": "OpenAI News", "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1"}]}, {"id": 3, "title": "金融服务版ChatGPT升级", "status": "ongoing", "category": "model", "entities": [], "importance": 3, "summary": "OpenAI推出搭载GPT-6.3 Astra的金融服务版ChatGPT，强化金融推理与搜索、公司筛选工具及金融数据覆盖。", "updated_short": "12-22", "is_recent": false, "events": [{"event_time": "2026-12-22 19:00", "headline": "OpenAI推金融服务版ChatGPT升级至Astra", "detail": "OpenAI发布全新ChatGPT for Financial Services，接入GPT-6.3 Astra，提供更强的金融推理、金融搜索、公司筛选工具和扩展金融数据。", "impact": "", "caveat": "", "source_name": "OpenAI News", "source_url": "https://openai.com/index/chatgpt-financial-services-updates"}]}, {"id": 4, "title": "OpenAI安全案例方法更新", "status": "ongoing", "category": "policy", "entities": [], "importance": 3, "summary": "OpenAI发布安全案例方法更新，说明如何通过评估对齐、遏制与监控来决定启动或暂停训练。", "updated_short": "12-22", "is_recent": false, "events": [{"event_time": "2026-12-22 12:00", "headline": "OpenAI更新安全案例方法，规范训练启动与暂停", "detail": "OpenAI阐述安全案例在决定是否启动或暂停训练运行中的应用，并介绍团队如何评估对齐、遏制和监控。", "impact": "", "caveat": "", "source_name": "OpenAI News", "source_url": "https://openai.com/index/openai-safety-cases-update"}]}, {"id": 16, "title": "Claude生成科学假说", "status": "ongoing", "category": "model", "entities": [], "importance": 3, "summary": "Anthropic让Claude基于现有基因组数据生成250余条科学假说，引发生物学界对AI加速科研发现及验证压力的讨论。", "updated_short": "12-21", "is_recent": false, "events": [{"event_time": "2026-12-21 19:26", "headline": "Anthropic发布250余条AI科学假说引关注", "detail": "Anthropic称，Claude通过分析现有基因组数据生成了250多条未经验证的科学猜想，涵盖鲨鱼基因到自身免疫病等主题。生物学界由此讨论AI是否正在改变科研发现范式并带来新的验证压力。", "impact": "", "caveat": "", "source_name": "MIT Tech Review AI", "source_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"}]}, {"id": 5, "title": "OpenAI Voyager计划", "status": "ongoing", "category": "opensource", "entities": [], "importance": 3, "summary": "OpenAI启动Voyager计划，向企业与研究者开放下一代前沿AI能力，用于攻克长期难题并实现此前不可能的结果。", "updated_short": "12-21", "is_recent": false, "events": [{"event_time": "2026-12-21 14:00", "headline": "OpenAI发布Voyager计划，开放前沿AI能力", "detail": "OpenAI宣布推出Voyager项目，面向公司和研究人员提供获取下一代重大AI能力跃升的通道，以解决长期存在的问题并达成此前无法实现的结果。", "impact": "", "caveat": "", "source_name": "OpenAI News", "source_url": "https://openai.com/index/voyager"}]}, {"id": 6, "title": "GPT-Ada助力物理学研究", "status": "ongoing", "category": "model", "entities": [], "importance": 3, "summary": "OpenAI的GPT-Ada在物理学研究中取得进展，帮助学者推进宇宙加速膨胀建模与标准模型实时模拟。", "updated_short": "12-21", "is_recent": false, "events": [{"event_time": "2026-12-21 06:00", "headline": "GPT-Ada助力物理学家攻关数十年难题", "detail": "两篇预印本显示，GPT-Ada协助物理学家构建加速膨胀宇宙模型，并推进标准模型的实时模拟。", "impact": "", "caveat": "", "source_name": "OpenAI News", "source_url": "https://openai.com/index/gpt-ada-physics"}]}, {"id": 7, "title": "GPT-Ada游戏开发能力", "status": "ongoing", "category": "model", "entities": [], "importance": 3, "summary": "OpenAI利用GPT-Ada在两周内完成两款游戏：与电影制作人合作改编《CRITTERZ》，并从零打造《Bite Size Town》。", "updated_short": "12-21", "is_recent": false, "events": [{"event_time": "2026-12-21 05:44", "headline": "OpenAI用GPT-Ada两周开发两款游戏", "detail": "OpenAI借助GPT-Ada在两周内制作了两款游戏，其中与电影制作人合作改编《CRITTERZ》，并从零构建《Bite Size Town》。这展示了GPT-Ada在游戏开发工作流中的实际应用。", "impact": "", "caveat": "", "source_name": "OpenAI News", "source_url": "https://openai.com/index/next-generation-game-development"}]}, {"id": 8, "title": "Hebbia采用GPT-6.3", "status": "ongoing", "category": "model", "entities": [], "importance": 3, "summary": "Hebbia基于GPT-6.3 Astra帮助交易团队减少数据拼接，将得出正确答案所需步骤降低40%。", "updated_short": "12-21", "is_recent": false, "events": [{"event_time": "2026-12-21 00:00", "headline": "Hebbia用GPT-6.3将解答步骤减少40%", "detail": "OpenAI客户案例显示，Hebbia让交易团队以更少步骤获得正确答案，并把时间从拼凑数字转向判断数字含义。", "impact": "", "caveat": "", "source_name": "OpenAI News", "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"}]}, {"id": 9, "title": "OpenAI网络安全模型发布", "status": "ongoing", "category": "policy", "entities": [], "importance": 3, "summary": "OpenAI发布新型网络安全模型GPT-6.2 Cyber，面向漏洞研究与二进制逆向工程，并通过Daybreak Red提供早期访问。", "updated_short": "12-21", "is_recent": false, "events": [{"event_time": "2026-12-21 00:00", "headline": "OpenAI推出GPT-6.2 Cyber网络安全模型", "detail": "OpenAI推出面向漏洞研究与二进制逆向工程的网络安全模型GPT-6.2 Cyber，并宣布通过Daybreak Red开放早期访问。", "impact": "", "caveat": "", "source_name": "OpenAI News", "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber"}]}, {"id": 17, "title": "机器人流量首超人类", "status": "ongoing", "category": "product", "entities": [], "importance": 3, "summary": "Cloudflare年度互联网回顾显示，机器人流量首次超过人类流量，互联网访问量创新高但真人交互占比下降，AI驱动流量正在重塑网络生态。", "updated_short": "12-16", "is_recent": false, "events": [{"event_time": "2026-12-16 14:00", "headline": "Cloudflare年度回顾：机器人流量首超人类", "detail": "Cloudflare年度互联网回顾数据显示，互联网流量从未如此繁忙，但机器人流量首次超过人类流量。该报告像全球互联网的“年度盘点”，凸显AI智能体与自动化爬虫已成为网络流量的主要来源。", "impact": "", "caveat": "", "source_name": "MIT Tech Review AI", "source_url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"}]}, {"id": 18, "title": "企业AI基础设施混合化", "status": "ongoing", "category": "product", "entities": [], "importance": 3, "summary": "MIT科技评论报道，企业IT正从云优先转向混合计算，IT领导者倾向将关键业务系统保留在本地，Gartner将混合计算列为重塑企业基础设施的首要趋势。", "updated_short": "12-16", "is_recent": false, "events": [{"event_time": "2026-12-16 13:30", "headline": "Gartner：混合计算成企业AI基础设施首要趋势", "detail": "MIT科技评论指出，延续15年的云优先策略正被重新评估，越来越多IT领导者希望把关键业务系统留在本地；Gartner已将混合计算列为重塑企业IT的首要趋势。", "impact": "", "caveat": "", "source_name": "MIT Tech Review AI", "source_url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"}]}, {"id": 19, "title": "机器人具身执行瓶颈", "status": "ongoing", "category": "product", "entities": [], "importance": 3, "summary": "MIT科技评论指出机器人虽擅长规划但执行不可靠且不够快，语义理解、互联网数据和人类视频无法解决，需在机器人本体上反复练习，凸显具身智能执行瓶颈。", "updated_short": "12-15", "is_recent": false, "events": [{"event_time": "2026-12-15 08:24", "headline": "MIT指出机器人规划强但执行难，需本体练习", "detail": "文章认为机器人规划能力强但执行不够可靠或快速，语义理解、互联网数据及人类任务视频都无法解决，每个任务需在机器人自身身体上练习。", "impact": "", "caveat": "", "source_name": "MIT Tech Review AI", "source_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"}]}];
+const WEEKLY = {"generated_at": "2026-12-29", "content": "本周人工智能格局变化周报\n\n其一，扩张的硬约束正从模型转向算力制造与融资。美国算力五年五倍预测、英伟达占全球极紫外光刻产能升至百分之六至九，叠加人工智能相关债务保险成本创新高，说明先进制造产能与资本成本正成为瓶颈，市场开始为大规模资本开支风险定价。\n\n其二，安全治理进入部署运营与多智能体协作层。米斯特拉尔沙盒用户遭入侵并要求轮换凭证，开放人工智能公司更新安全案例方法以决定训练启动或暂停，并研究多智能体团队的非预期社交行为，表明对齐已不只是模型评测，而是凭证、监控、遏制与代理协作的系统工程。\n\n其三，产品价值加速向受监管工作流和可控创作管线集中。金融服务版聊天机器人强化推理、搜索与数据工具，动画编辑预览强调完全可编辑工作流，竞争重点正从“能生成”转向专业场景的可验证、可修改、可嵌入。\n\n其四，社会承受力成为人工智能采用的显性变量。日本“因人工智能失业”热词与未来冲击讨论升温，就业替代和秩序焦虑正从舆论转为采用约束，企业需将岗位重构与变革沟通纳入战略。"};
+const GH_OWNER = 'zhr3350', GH_REPO = 'ai-pulse', GH_PATH = 'feeds.json';
 let currentId = TOPICS.length ? TOPICS[0].id : null;
 let currentStatus = 'all';
+let cachedFeeds = [], cachedSha = '';
 
+function renderWeekly() {
+  const box = document.getElementById('weeklyBox');
+  if (!WEEKLY || !WEEKLY.content) return;
+  box.innerHTML = `
+    <div class="weekly-card" id="weeklyCard">
+      <div class="weekly-head" onclick="document.getElementById('weeklyCard').classList.toggle('collapsed')">
+        <span>本周 AI 格局变化周报（${WEEKLY.generated_at}）</span>
+        <span style="color:var(--muted);font-weight:400;">折叠/展开 ▾</span>
+      </div>
+      <div class="weekly-body">${WEEKLY.content}</div>
+    </div>`;
+}
 function applySavedState() {
   const theme = localStorage.getItem('ai_pulse_theme') || 'light';
   document.documentElement.setAttribute('data-theme', theme);
@@ -153,7 +222,6 @@ function setStatus(s, btn) {
   btn.classList.add('active');
   filterList();
 }
-
 function catBadge(cat) {
   const map = { model: 'MODEL', product: 'PRODUCT', opensource: 'OPEN', policy: 'POLICY', business: 'BIZ' };
   const c = map[cat] ? cat : 'product';
@@ -167,12 +235,19 @@ function statusLabel(s) {
 function filterList() {
   const kw = document.getElementById('searchInput').value.trim().toLowerCase();
   const box = document.getElementById('sideList');
-  const list = TOPICS.filter(t => (currentStatus === 'all' || t.status === currentStatus) && t.title.toLowerCase().includes(kw));
+  const list = TOPICS.filter(t => {
+    const okS = currentStatus === 'all' || (currentStatus === 'high' ? (t.importance || 3) >= 4 : t.status === currentStatus);
+    const hay = (t.title + ' ' + (t.entities || []).join(' ')).toLowerCase();
+    return okS && hay.includes(kw);
+  });
   if (!list.length) { box.innerHTML = '<div style="padding:14px;font-size:13px;color:var(--muted);">暂无匹配事件</div>'; return; }
   box.innerHTML = list.map(t => `
     <div class="item ${t.id === currentId ? 'active' : ''}" onclick="selectTopic(${t.id})">
-      <div class="item-title">${t.is_recent ? '<span class="dot-new" title="24小时内有更新"></span>' : ''}<span>${t.title}</span></div>
-      <div class="item-meta" style="align-items:center;gap:6px;"><span style="display:inline-flex;align-items:center;gap:5px;">${catBadge(t.category)}${statusLabel(t.status)}</span><span>${t.updated_short}</span></div>
+      <div class="item-title">${t.is_recent ? '<span class="dot-new" title="24h内有更新"></span>' : ''}<span>${t.title}</span></div>
+      <div class="item-meta">
+        <span style="display:inline-flex;align-items:center;gap:5px;">${catBadge(t.category)}${statusLabel(t.status)}</span>
+        <span>${t.updated_short}</span>
+      </div>
     </div>`).join('');
 }
 function copyMarkdown(id, btn) {
@@ -182,7 +257,7 @@ function copyMarkdown(id, btn) {
     `## ${t.title}（${statusLabel(t.status)}）`,
     `> 最新状态：${t.summary}`,
     '',
-    ...t.events.map(e => `- **${e.event_time}** | ${e.headline}：${e.detail}${e.source_url ? ` ([${e.source_name || '来源'}](${e.source_url}))` : ''}`)
+    ...t.events.map(e => `- **${e.event_time}** | ${e.headline}：${e.detail}${e.impact ? `\n  - 为什么重要：${e.impact}` : ''}${e.source_url ? ` ([${e.source_name || '来源'}](${e.source_url}))` : ''}`)
   ];
   navigator.clipboard.writeText(lines.join('\n')).then(() => {
     const old = btn.textContent;
@@ -197,15 +272,19 @@ function selectTopic(id) {
   const reader = document.getElementById('reader');
   if (!t) { reader.innerHTML = '<div class="topic-card">暂无追踪事件，等待首次拉取。</div>'; return; }
   const bClass = ['resolved','archived'].includes(t.status) ? t.status : 'ongoing';
+  const stars = '★'.repeat(Math.min(5, Math.max(1, t.importance || 3)));
+  const ents = (t.entities || []).map(x => `<span class="entity-tag"># ${x}</span>`).join('');
   reader.innerHTML = `
     <article class="topic-card">
       <div class="topic-head">
         <div class="topic-title">${t.title}</div>
         <div class="head-actions">
-          ${catBadge(t.category)}<span class="badge ${bClass}">${statusLabel(t.status)}</span>
+          ${catBadge(t.category)}
+          <span class="badge ${bClass}">${statusLabel(t.status)}</span>
           <button class="icon-btn" onclick="copyMarkdown(${t.id}, this)">复制 MD</button>
         </div>
       </div>
+      <div class="entity-row"><span class="stars" title="信号重要性">${stars}</span>${ents}</div>
       <div class="summary"><strong>最新状态：</strong>${t.summary}</div>
       <div class="timeline">
         ${t.events.map(e => `
@@ -213,97 +292,38 @@ function selectTopic(id) {
             <div class="event-time">${e.event_time}</div>
             <div class="event-head">${e.headline}</div>
             <div class="event-detail">${e.detail}${e.source_url ? `<a href="${e.source_url}" target="_blank" rel="noopener">${e.source_name || '来源'} ↗</a>` : ''}</div>
+            ${e.impact ? `<div class="event-impact"><strong>为什么重要：</strong>${e.impact}</div>` : ''}
+            ${e.caveat ? `<div class="event-caveat">待验证：${e.caveat}</div>` : ''}
           </div>`).join('')}
       </div>
     </article>`;
 }
-applySavedState();
-selectTopic(currentId);
-</script>
-
-<div class="modal-mask" id="rssModal" onclick="if(event.target===this) closeRssModal()">
-  <div class="modal-box">
-    <div class="modal-head">
-      <h2>RSS 源管理与订阅</h2>
-      <button class="icon-btn" onclick="closeRssModal()">✕</button>
-    </div>
-
-    <div style="font-size:12.5px;color:var(--muted);margin-bottom:4px;">本页 RSS 输出（复制到阅读器）：</div>
-    <div class="rss-url-row">
-      <input id="rssFeedUrl" type="text" readonly>
-      <button class="icon-btn" onclick="copyRssUrl(this)">复制</button>
-    </div>
-
-    <div style="font-size:12.5px;font-weight:600;margin:10px 0 4px;">GitHub Token（仅存本机浏览器，用于页面直接增删）</div>
-    <div class="rss-url-row" style="margin-bottom:10px;">
-      <input id="ghTokenInput" type="password" placeholder="填入 github_pat_... 后点保存">
-      <button class="icon-btn" onclick="saveGhToken(this)">保存</button>
-    </div>
-
-    <div style="font-size:12.5px;font-weight:600;margin-bottom:6px;">添加新的上游 RSS 源</div>
-    <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:12px;">
-      <input id="newFeedName" type="text" placeholder="名称，如：Simon Willison" style="padding:7px 10px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);font-size:13px;">
-      <div style="display:flex;gap:6px;">
-        <input id="newFeedUrl" type="url" placeholder="RSS 地址，如：https://.../feed.xml" style="flex:1;padding:7px 10px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);font-size:13px;">
-        <button class="icon-btn" onclick="addFeedItem()" style="background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600;">添加</button>
-      </div>
-    </div>
-
-    <div style="font-size:12.5px;font-weight:600;margin-bottom:6px;">当前监听的上游源</div>
-    <div class="feed-list" id="feedList"><div style="padding:8px;font-size:12px;color:var(--muted);">加载中…</div></div>
-
-    <div class="modal-foot">
-      <span id="rssStatusMsg">修改会直接同步至 GitHub feeds.json</span>
-      <a href="feed.xml" target="_blank">原始 XML ↗</a>
-    </div>
-  </div>
-</div>
-<script>
-const GH_OWNER = 'zhr3350';
-const GH_REPO = 'ai-pulse';
-const GH_PATH = 'feeds.json';
-let cachedFeeds = [];
-let cachedSha = '';
 
 function setRssMsg(msg, isErr = false) {
   const el = document.getElementById('rssStatusMsg');
   el.textContent = msg;
   el.style.color = isErr ? '#e11d48' : 'var(--muted)';
 }
-
 function saveGhToken(btn) {
   const val = document.getElementById('ghTokenInput').value.trim();
-  if (!val) {
-    localStorage.removeItem('ai_pulse_gh_token');
-    setRssMsg('已清除本地 Token');
-    return;
-  }
+  if (!val) { localStorage.removeItem('ai_pulse_gh_token'); setRssMsg('已清除本地 Token'); return; }
   localStorage.setItem('ai_pulse_gh_token', val);
-  const old = btn.textContent;
-  btn.textContent = '已保存';
+  const old = btn.textContent; btn.textContent = '已保存';
   setRssMsg('Token 已保存到本机浏览器');
   setTimeout(() => btn.textContent = old, 1200);
 }
-
 async function openRssModal() {
   document.getElementById('rssModal').classList.add('show');
   document.getElementById('rssFeedUrl').value = new URL('feed.xml', window.location.href).href;
   document.getElementById('ghTokenInput').value = localStorage.getItem('ai_pulse_gh_token') || '';
   await loadFeedsForModal();
 }
-
-function closeRssModal() {
-  document.getElementById('rssModal').classList.remove('show');
-}
-
+function closeRssModal() { document.getElementById('rssModal').classList.remove('show'); }
 function copyRssUrl(btn) {
   navigator.clipboard.writeText(document.getElementById('rssFeedUrl').value).then(() => {
-    const old = btn.textContent;
-    btn.textContent = '已复制';
-    setTimeout(() => btn.textContent = old, 1200);
+    const old = btn.textContent; btn.textContent = '已复制'; setTimeout(() => btn.textContent = old, 1200);
   });
 }
-
 async function loadFeedsForModal() {
   const listEl = document.getElementById('feedList');
   listEl.innerHTML = '<div style="padding:8px;font-size:12px;color:var(--muted);">读取中…</div>';
@@ -317,99 +337,63 @@ async function loadFeedsForModal() {
         const data = await res.json();
         cachedSha = data.sha;
         cachedFeeds = JSON.parse(decodeURIComponent(escape(atob(data.content.replace(/\n/g, '')))));
-        renderFeedList();
-        return;
+        renderFeedList(); return;
       }
     }
     const res = await fetch('feeds.json?t=' + Date.now());
     cachedFeeds = await res.json();
     renderFeedList();
-  } catch (e) {
-    listEl.innerHTML = '<div style="padding:8px;font-size:12px;color:#e11d48;">读取 feeds.json 失败</div>';
-  }
+  } catch (e) { listEl.innerHTML = '<div style="padding:8px;font-size:12px;color:#e11d48;">读取 feeds.json 失败</div>'; }
 }
-
 function renderFeedList() {
   const listEl = document.getElementById('feedList');
-  if (!cachedFeeds.length) {
-    listEl.innerHTML = '<div style="padding:8px;font-size:12px;color:var(--muted);">暂无订阅源</div>';
-    return;
-  }
+  if (!cachedFeeds.length) { listEl.innerHTML = '<div style="padding:8px;font-size:12px;color:var(--muted);">暂无订阅源</div>'; return; }
   listEl.innerHTML = cachedFeeds.map((f, i) => `
     <div class="feed-item">
       <div style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-right:8px;">
-        <strong>${f.name}</strong>
-        <a href="${f.url}" target="_blank" rel="noopener" style="margin-left:6px;">↗</a>
+        <strong>${f.name}</strong><a href="${f.url}" target="_blank" rel="noopener" style="margin-left:6px;">↗</a>
       </div>
       <button class="icon-btn" onclick="removeFeedItem(${i})" style="padding:2px 7px;font-size:11px;color:#e11d48;">删除</button>
     </div>`).join('');
 }
-
 async function saveFeedsToGitHub(newFeeds, commitMsg) {
   const token = localStorage.getItem('ai_pulse_gh_token');
-  if (!token) {
-    setRssMsg('请先在上方填入并保存 GitHub Token', true);
-    return false;
-  }
+  if (!token) { setRssMsg('请先填入并保存 GitHub Token', true); return false; }
   setRssMsg('正在同步到 GitHub…');
   try {
-    // 每次写入前拉一次最新 sha，避免冲突
     const getRes = await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/${GH_PATH}`, {
       headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' }
     });
-    if (getRes.ok) {
-      const getData = await getRes.json();
-      cachedSha = getData.sha;
-    }
+    if (getRes.ok) { const d = await getRes.json(); cachedSha = d.sha; }
     const contentB64 = btoa(unescape(encodeURIComponent(JSON.stringify(newFeeds, null, 2))));
     const putRes = await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/${GH_PATH}`, {
       method: 'PUT',
-      headers: {
-        Authorization: `Bearer ${token}`,
-        Accept: 'application/vnd.github+json',
-        'Content-Type': 'application/json'
-      },
+      headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' },
       body: JSON.stringify({ message: commitMsg, content: contentB64, sha: cachedSha || undefined })
     });
-    if (!putRes.ok) {
-      const err = await putRes.json().catch(() => ({}));
-      setRssMsg('同步失败：' + (err.message || putRes.status), true);
-      return false;
-    }
+    if (!putRes.ok) { const err = await putRes.json().catch(() => ({})); setRssMsg('失败：' + (err.message || putRes.status), true); return false; }
     const putData = await putRes.json();
-    cachedSha = putData.content.sha;
-    cachedFeeds = newFeeds;
-    renderFeedList();
-    setRssMsg('已同步！VPS 下次拉取时自动生效');
-    return true;
-  } catch (e) {
-    setRssMsg('网络错误：' + e.message, true);
-    return false;
-  }
+    cachedSha = putData.content.sha; cachedFeeds = newFeeds;
+    renderFeedList(); setRssMsg('已同步！VPS 下次拉取生效'); return true;
+  } catch (e) { setRssMsg('网络错误：' + e.message, true); return false; }
 }
-
 async function addFeedItem() {
   const name = document.getElementById('newFeedName').value.trim();
   const url = document.getElementById('newFeedUrl').value.trim();
-  if (!name || !url) {
-    setRssMsg('请填写名称和 RSS 地址', true);
-    return;
-  }
-  const next = [...cachedFeeds, { name, url }];
-  const ok = await saveFeedsToGitHub(next, `add feed: ${name}`);
-  if (ok) {
-    document.getElementById('newFeedName').value = '';
-    document.getElementById('newFeedUrl').value = '';
+  if (!name || !url) { setRssMsg('请填写名称和地址', true); return; }
+  if (await saveFeedsToGitHub([...cachedFeeds, { name, url }], `add feed: ${name}`)) {
+    document.getElementById('newFeedName').value = ''; document.getElementById('newFeedUrl').value = '';
   }
 }
-
 async function removeFeedItem(idx) {
   const target = cachedFeeds[idx];
   if (!target || !confirm(`确定删除「${target.name}」吗？`)) return;
-  const next = cachedFeeds.filter((_, i) => i !== idx);
-  await saveFeedsToGitHub(next, `remove feed: ${target.name}`);
+  await saveFeedsToGitHub(cachedFeeds.filter((_, i) => i !== idx), `remove feed: ${target.name}`);
 }
-</script>
 
+applySavedState();
+renderWeekly();
+selectTopic(currentId);
+</script>
 </body>
 </html>

@@ -5,7 +5,7 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:41:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:46:48 +0000</lastBuildDate>
     <item>
       <title>[llama.cpp服务模式修复] llama.cpp修复无模型serve服务模式</title>
       <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13759</link>

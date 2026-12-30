@@ -5,7 +5,23 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:16:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:15:49 +0000</lastBuildDate>
+    <item>
+      <title>[凌星系外彗星系统数量翻倍] 天文学家将已知凌星系外彗星系统数量翻倍</title>
+      <link>https://phys.org/news/2026-12-astronomers-transiting-exocomet.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-astronomers-transiting-exocomet.html</guid>
+      <pubDate>Wed, 30 Dec 2026 03:20:01 +0000</pubDate>
+      <description>Phys.org报道，天文学家把已确认存在凌星系外彗星信号的行星系统数量增加到此前两倍，表明围绕其他恒星运行的彗星也可通过凌星方式探测。
+为什么重要：扩大可用于研究系外行星系统形成与演化的样本，凸显凌星巡天对小型天体探测的能力。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[白矮星磁场与行星宜居性] 白矮星磁场或成行星宜居性关键判据</title>
+      <link>https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html</guid>
+      <pubDate>Wed, 30 Dec 2026 01:20:02 +0000</pubDate>
+      <description>报道梳理称，长期以来的宜居性模型主要以行星是否处于恒星宜居带（可维持液态水的温度区间）为核心判据，但近年该标准已明显松动；目前，研究者正讨论白矮星磁场如何影响行星环境以及生命存在的可能性。
+为什么重要：若白矮星等致密星的磁场效应被纳入宜居性模型，系外生命搜寻的目标筛选和观测优先级可能随之调整。（来源：[SCI] Phys.org）</description>
+    </item>
     <item>
       <title>[无监督AI岩芯三维重建] 无监督AI将岩芯扫描重建为三维模型</title>
       <link>https://phys.org/news/2026-12-ai-method-scans-3d-manual.html</link>
@@ -229,22 +245,6 @@
       <pubDate>Tue, 29 Dec 2026 11:40:01 +0000</pubDate>
       <description>Phys.org介绍称，层状超导体能在极端磁场条件下保持超导相关特性，并指向医疗设备、量子计算机、粒子加速器、聚变反应堆及光子电路等应用场景。
 为什么重要：若该材料的高场性能与可制备性得到验证，可能拓展超导材料在强磁场装备和量子技术中的工程应用边界。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[预防性癌症治疗前移拦截] New Scientist报道预防性癌症治疗阻断发病前</title>
-      <link>https://www.newscientist.com/article/2603860-cancer-inception-is-allowing-us-to-stop-the-disease-before-it-even-starts/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-      <guid isPermaLink="false">https://www.newscientist.com/article/2603860-cancer-inception-is-allowing-us-to-stop-the-disease-before-it-even-starts/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-      <pubDate>Tue, 29 Dec 2026 10:30:00 +0000</pubDate>
-      <description>报道指出，肿瘤干预正从激进治疗转向低强度预防方案，面向乳腺癌、胰腺癌与血液肿瘤的高危个体，在疾病形成前加以阻断。
-为什么重要：若该路径落地，肿瘤防治重心将从晚期治疗前移至风险拦截，可能改变高危人群管理、筛查路径与治疗成本结构。（来源：[SCI] New Scientist）</description>
-    </item>
-    <item>
-      <title>[线粒体形态关联基因表达] 名古屋大学建立线粒体形态与基因表达单细胞关联方法</title>
-      <link>https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html</guid>
-      <pubDate>Tue, 29 Dec 2026 10:00:03 +0000</pubDate>
-      <description>该研究提出一种细胞级映射方法，可在同一人类神经细胞中同时观察线粒体大小和形状变化及其对应基因表达，用于识别疾病诱导压力下的细胞改变。
-为什么重要：有望提升神经疾病相关细胞表型的识别精度，为线粒体功能与基因调控研究提供更高分辨率的分析手段。（来源：[SCI] Phys.org）</description>
     </item>
   </channel>
 </rss>

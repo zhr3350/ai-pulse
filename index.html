@@ -170,7 +170,7 @@
     position: relative;
   }
   .card:hover { border-color: var(--steel-blue); }
-  .card.is-read { opacity: 0.68; }
+  .card.is-read { background: var(--bg); }
   .card.is-read .card-title { font-weight: 400; color: var(--text-read); }
   .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
   .card-badges { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--muted); }
@@ -411,6 +411,7 @@ let bodySize = parseInt(localStorage.getItem(FONT_KEY) || '14', 10);
 let currentCat = 'all', currentRegion = 'all', currentId = null;
 let expandedCards = new Set();
 let openDays = new Set();
+let showAllPinned = false;
 let orderedVisibleIds = [];
 let cachedFeeds = [], cachedSha = '', stateSha = '', stateSyncTimer = null, feedStatusMap = {};
 
@@ -532,7 +533,7 @@ function cardHtml(t) {
         <div class="card-badges">
           ${read ? '' : '<span class="unread-dot" title="未读"></span>'}
           ${catBadge(t.category)}
-          ${(t.importance || 3) >= 4 ? '<span style="color:#d97706;">★ 高信号</span>' : ''}
+          
         </div>
         <div class="card-actions">
           <button class="icon-btn ${star ? 'starred' : ''}" title="${star ? '取消收藏' : '收藏'}" onclick="toggleStar(${t.id}, event)">${star ? '★' : '☆'}</button>
@@ -543,7 +544,7 @@ function cardHtml(t) {
       <div class="card-summary">${t.summary || '点击卡片查看完整时间线'}</div>
       <div class="card-foot">
         <span>${dStr}</span>
-        <span>${t.events.length} 条进展</span>
+        <span>${t.events.length > 1 ? t.events.length + ' 条进展' : ''}</span>
       </div>
     </div>`;
 }
@@ -580,12 +581,15 @@ function renderAll() {
 
   let html = '';
   if (pinned.length) {
+    const visiblePinned = showAllPinned ? pinned : pinned.slice(0, 6);
+    const hasMore = pinned.length > 6;
     html += `
       <section class="section">
         <div class="section-head">
-          <div class="section-title">精选置顶 <span class="section-count">收藏与高信号 · ${pinned.length}</span></div>
+          <div class="section-title">精选置顶 <span class="section-count">${pinned.length}</span></div>
+          ${hasMore ? `<button class="btn btn-ghost" style="height:26px;font-size:12px;" onclick="showAllPinned=!showAllPinned;renderAll();">${showAllPinned ? '收起 ▴' : '展开全部 (' + pinned.length + ') ▾'}</button>` : ''}
         </div>
-        <div class="card-grid">${pinned.map(cardHtml).join('')}</div>
+        <div class="card-grid">${visiblePinned.map(cardHtml).join('')}</div>
       </section>`;
   }
 

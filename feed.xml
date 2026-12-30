@@ -5,7 +5,39 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:15:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:16:56 +0000</lastBuildDate>
+    <item>
+      <title>[最大AI会议聚焦自动化研究] Phys.org追问机器证明与人类理解</title>
+      <link>https://phys.org/news/2026-12-machines-proof.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-machines-proof.html</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:01 +0000</pubDate>
+      <description>该评论文章以拉马努金向哈代寄出无证明公式的信件为叙事起点，讨论AI在数学中发现证明后“理解”归属与成果价值判断的问题；未披露新模型或新实验结果。
+为什么重要：为AI辅助科学发现补上“可理解性/归属”这一评价维度，提示科研机构与期刊在署名、审查与贡献认定上需要配套规则。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[兰花共生真菌田间应用框架] 研究提出兰花共生真菌田间应用指导框架</title>
+      <link>https://phys.org/news/2026-12-framework-deployment-orchidfungal-symbioses-field.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-framework-deployment-orchidfungal-symbioses-field.html</guid>
+      <pubDate>Wed, 30 Dec 2026 12:40:04 +0000</pubDate>
+      <description>研究指出兰科植物种子萌发与幼苗早期发育高度依赖共生真菌，但实验室中与兰花配合良好的真菌在自然生境中常难以奏效；为此提出一套用于指导田间部署与评估的框架。
+为什么重要：为兰科植物迁地保护、野外回归与生态修复中的菌剂使用提供操作思路，有望降低直接播种或移植的失败率。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[北极植物难追变暖] 北极植物或难跟上变暖导致的栖息地北移</title>
+      <link>https://phys.org/news/2026-12-arctic-rapid.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-arctic-rapid.html</guid>
+      <pubDate>Wed, 30 Dec 2026 12:20:07 +0000</pubDate>
+      <description>Phys.org报道一项新研究显示，北极变暖推动植物适宜栖息地北移，但许多北极植物可能难以同步迁移，从而加大区域性生存风险。
+为什么重要：若植物迁移滞后于气候带北移，可能改变北极生态系统结构与碳循环，并影响当地生物多样性评估。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[火星生命适应策略框架] PNAS Nexus提出火星生命五种适应策略</title>
+      <link>https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:08 +0000</pubDate>
+      <description>一篇发表于PNAS Nexus的展望文章梳理了生命在火星严苛条件下可能采取的5种适应策略，并将其置于火星任务已探测到有机化合物、但生物来源尚未确认的背景下讨论。
+为什么重要：为火星生命探测提供可检验的适应机制框架，有助于把寻找有机分子进一步推进到识别特定生物适应特征。（来源：[SCI] Phys.org）</description>
+    </item>
     <item>
       <title>[GKP态纠缠检测新框架] GKP态纠缠检测提出高阶不确定性新框架</title>
       <link>https://arxiv.org/abs/2612.45406</link>
@@ -213,38 +245,6 @@
       <pubDate>Tue, 29 Dec 2026 17:15:32 +0000</pubDate>
       <description>研究显示，碱性酚盐可抑制低功函数界面的退化，为有机光伏的阴极或界面层提供更稳定的低功函数调控方案。目前只有在线发表的摘要信息，具体的效率、寿命数据以及老化测试条件仍待查看全文。
 为什么重要：低功函数的长期稳定性是制约有机光伏寿命和规模化应用的瓶颈之一。若该方案可兼顾空气稳定性与器件效率，将有助于推动有机光伏从实验室走向实际应用。（来源：[SCI] Nature News）</description>
-    </item>
-    <item>
-      <title>[4D偏振全息成像评估纳米塑料] 港大开发4D偏振全息成像，重定义纳米塑料生态风险评估</title>
-      <link>https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html</guid>
-      <pubDate>Tue, 29 Dec 2026 17:00:03 +0000</pubDate>
-      <description>香港大学电机电子工程系Edmund Lam团队开发偏振全息成像显微平台（PHIM），可对纳米塑料进行四维（4D）偏振成像，从而以更高信息维度的光学表征评估其生态风险；成果发表于Advanced Science。
-为什么重要：为纳米塑料这一难以用常规显微手段表征的污染物提供新的高维光学检测工具，有望提升环境与生物安全风险评估的分辨率与效率。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[航空排放平流层硫累积] 十年航测揭示航空硫排放在平流层累积超五倍</title>
-      <link>https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html</guid>
-      <pubDate>Tue, 29 Dec 2026 16:20:04 +0000</pubDate>
-      <description>研究利用十年机载测量数据发现，飞机排放的二氧化硫在北半球下平流层持续累积，浓度超过平流层其他区域常见水平的五倍。
-为什么重要：该观测为评估商业航空对下平流层化学、臭氧层及辐射强迫的长期影响提供了关键证据，可能影响航空排放与气候政策讨论。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[光脉冲无磁场操控电子自旋] 光脉冲在皮秒内无磁场翻转电子自旋取向</title>
-      <link>https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html</guid>
-      <pubDate>Tue, 29 Dec 2026 16:00:10 +0000</pubDate>
-      <description>Phys.org报道，雷根斯堡大学团队在一种本征非磁性材料中，用光脉冲在不到万亿分之一秒的时间尺度上选择性开启或关闭磁学性质，并控制电子自旋的排列方向，全程无需外加磁场。
-为什么重要：如果该机制能在更广材料和实际条件下复现，将有助于超快低功耗自旋电子学、光控存储和量子信息器件的材料与操控方案设计。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[AI识别玉米病虫害] 单一AI模型PlantDefender同时识别玉米病害与虫害</title>
-      <link>https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html</guid>
-      <pubDate>Tue, 29 Dec 2026 16:00:01 +0000</pubDate>
-      <description>研究团队用同一套AI设计（PlantDefender）同时处理玉米叶部病害与害虫识别两类任务，针对田间照片中病斑形态相似、害虫与植株背景反差低的难点。
-为什么重要：若能以单一架构覆盖多类作物胁迫识别，可降低农业AI应用的模型维护与边缘部署成本，但尚需在真实田间与多品种、多地域条件下验证泛化能力。（来源：[SCI] Phys.org）</description>
     </item>
   </channel>
 </rss>

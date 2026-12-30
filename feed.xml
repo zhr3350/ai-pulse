@@ -5,7 +5,55 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:16:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:16:11 +0000</lastBuildDate>
+    <item>
+      <title>[最大AI会议聚焦自动化研究] AI论文审计暴露模糊错误核查瓶颈</title>
+      <link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link>
+      <guid isPermaLink="false">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</guid>
+      <pubDate>Wed, 30 Dec 2026 21:15:27 +0000</pubDate>
+      <description>Science News报道称，AI对科学论文的审计发现大量含义模糊的研究错误，其规模可能让人类难以逐一跟进核查。
+为什么重要：若AI审计工具广泛用于科研诚信筛查，期刊与机构需建立分级复核机制，否则可能造成误判或核查资源过载。（来源：[SCI] Science News）</description>
+    </item>
+    <item>
+      <title>[美法官叫停NSF裁撤社科部门] 联邦法官下令NSF暂停关闭社会科学部门</title>
+      <link>https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders</link>
+      <guid isPermaLink="false">https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders</guid>
+      <pubDate>Wed, 30 Dec 2026 21:15:27 +0000</pubDate>
+      <description>法官发出命令，要求NSF暂停推进关闭社会、行为与经济科学部的行动；该部门是美国社会科学研究的主要资助方，此前因白宫预算提案而被大幅削减人员与项目。
+为什么重要：裁定暂时阻止美国最大社科研究资助渠道被撤销，影响相关高校与科研团队的经费可得性，并为后续关于行政机构裁撤权限的诉讼定下程序节点。（来源：[SCI] Science News）</description>
+    </item>
+    <item>
+      <title>[美科学政策碎片化遭批评] 评论指特朗普政府科学政策分裂为四套取向</title>
+      <link>https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/</link>
+      <guid isPermaLink="false">https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/</guid>
+      <pubDate>Wed, 30 Dec 2026 20:12:33 +0000</pubDate>
+      <description>Ars Technica 发表评论文章，称美国行政当局在科学议题上并非执行单一政策，而是同时存在四套互不一致的取向，导致科研界难以判断政策方向；文章认为这种混乱程度超出必要范围。
+为什么重要：对高校、科研机构与依赖联邦资助的企业而言，政策可预测性下降，预算与合规预期更难规划。（来源：[SCI] Ars Technica Science）</description>
+    </item>
+    <item>
+      <title>[南非灭绝山羊近亲食性] 牙齿微痕显示南非灭绝山羊近亲为混合食性</title>
+      <link>https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html</guid>
+      <pubDate>Wed, 30 Dec 2026 20:00:02 +0000</pubDate>
+      <description>研究通过分析牙齿表面的微观凹坑与划痕，发现这种已灭绝的山羊近亲并非以禾草为主食，而是常取食叶片和灌木。
+为什么重要：为重建灭绝草食动物的生态位与古环境适应提供更直接的食性证据。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[CNIPA修订商标审查指南] CNIPA发布商标审查审理指南修改决定，2027年施行</title>
+      <link>https://chinaiplawupdate.com/2026/12/cnipa-revises-its-trademark-examination-rules-on-bad-faith-filings-dynamic-marks-and-functionality/</link>
+      <guid isPermaLink="false">https://chinaiplawupdate.com/2026/12/cnipa-revises-its-trademark-examination-rules-on-bad-faith-filings-dynamic-marks-and-functionality/</guid>
+      <pubDate>Wed, 30 Dec 2026 19:28:52 +0000</pubDate>
+      <description>该决定于2026年12月30日公布、2027年1月1日生效，与修订后的《商标法》同日实施；本轮修改明确覆盖三块内容：恶意注册商标的审查规则、动态商标的新审查框架，以及颜色组合商标的功能性（非功能性）判定规则。
+为什么重要：对在华申请与维权的品牌方、跨境电商与商标代理机构而言，恶意抢注认定标准、动态商标可注册性与颜色组合商标的功能性门槛将被重设，需提前调整申请与异议策略。（来源：[CN] China IP Law Update）</description>
+    </item>
+    <item>
+      <title>[植物根系波浪生长模型] 模型解释部分植物根系为何呈波浪状生长</title>
+      <link>https://phys.org/news/2026-12-simple-roots.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-simple-roots.html</guid>
+      <pubDate>Wed, 30 Dec 2026 18:20:01 +0000</pubDate>
+      <description>Phys.org报道，植物根系并非总垂直向下生长，部分根系会频繁改变方向形成波浪状路径；有新模型尝试解释这一差异。
+为什么重要：若得到证实，有助于从根系构型角度理解作物养分吸收与抗逆性。（来源：[SCI] Phys.org）</description>
+    </item>
     <item>
       <title>[核反冲异常催生新基本力理论] 异常高能核反冲数据催生新基本力理论假说</title>
       <link>https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html</link>
@@ -37,6 +85,14 @@
       <pubDate>Wed, 30 Dec 2026 15:10:01 +0000</pubDate>
       <description>CMS合作组在本项分析中给出了四粲（cc̄cc̄）奇异粒子家族存在的有力证据，同时包含两个粲夸克与两个粲反夸克，描绘出这些态的能谱与性质更清晰的图景。
 为什么重要：首次系统性确认该奇异粒子家族，把检验量子色动力学对多夸克态的预测从单一候选推向谱系层面，可能改写对强相互作用束缚机制的理解。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[2027聚变点火里程碑前瞻] 2027工程里程碑前瞻：两座聚变装置瞄准净能量与点火</title>
+      <link>https://spectrum.ieee.org/engineering-milestones-in-2027</link>
+      <guid isPermaLink="false">https://spectrum.ieee.org/engineering-milestones-in-2027</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:03 +0000</pubDate>
+      <description>IEEE Spectrum列出2027年11项工程里程碑，其中聚变领域最受关注：Commonwealth Fusion Systems计划在Devens启动SPARC试验堆，目标首次由商业公司实现聚变净能量；中国科学院期望更进一步，记录实验装置首次自持点火。
+为什么重要：若计划按期实现，将验证商业聚变路线与自持燃烧可行性，并影响全球聚变投资与技术竞争节奏。（来源：[SCI] IEEE Spectrum）</description>
     </item>
     <item>
       <title>[巨型射电壳层揭示奇射电圈起源] 椭圆星系周围发现两个巨型重叠射电壳层</title>
@@ -189,62 +245,6 @@
       <pubDate>Wed, 30 Dec 2026 03:20:01 +0000</pubDate>
       <description>Phys.org报道，天文学家把已确认存在凌星系外彗星信号的行星系统数量增加到此前两倍，表明围绕其他恒星运行的彗星也可通过凌星方式探测。
 为什么重要：扩大可用于研究系外行星系统形成与演化的样本，凸显凌星巡天对小型天体探测的能力。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[白矮星磁场与行星宜居性] 白矮星磁场或成行星宜居性关键判据</title>
-      <link>https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html</guid>
-      <pubDate>Wed, 30 Dec 2026 01:20:02 +0000</pubDate>
-      <description>报道梳理称，长期以来的宜居性模型主要以行星是否处于恒星宜居带（可维持液态水的温度区间）为核心判据，但近年该标准已明显松动；目前，研究者正讨论白矮星磁场如何影响行星环境以及生命存在的可能性。
-为什么重要：若白矮星等致密星的磁场效应被纳入宜居性模型，系外生命搜寻的目标筛选和观测优先级可能随之调整。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[无监督AI岩芯三维重建] 无监督AI将岩芯扫描重建为三维模型</title>
-      <link>https://phys.org/news/2026-12-ai-method-scans-3d-manual.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-ai-method-scans-3d-manual.html</guid>
-      <pubDate>Tue, 29 Dec 2026 23:40:04 +0000</pubDate>
-      <description>Skoltech团队利用无监督学习训练神经网络，为与井径相当的岩段构建完整三维数字岩芯模型；与全监督方案相比，该方法降低了渗透率估计误差，且仅在最后阶段需要少量专家标注，具体降幅在摘要截断处未显示。
-为什么重要：有望减少岩芯数字化对昂贵专家标注的依赖，降低地质与油气勘探建模成本，并提升渗透率表征效率。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[僵尸真菌延留蚂蚁尸体] 僵尸真菌致蚂蚁尸体滞留植物至少10个月</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261229020627.htm</link>
-      <guid isPermaLink="false">https://www.sciencedaily.com/releases/2026/12/261229020627.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 23:18:10 +0000</pubDate>
-      <description>研究者观察到被真菌感染的蚂蚁死亡后仍长期固定在植物上，尸体存留可达10个月以上，并在局部成片形成所谓“墓地”。这种长期滞留会使单次调查中可见的感染个体数偏高。
-为什么重要：对生态学与病害监测而言，以可见尸体计数估计真菌流行度的传统方法可能系统性高估暴发规模，后续调查需要区分新近感染与陈旧尸体。（来源：[SCI] ScienceDaily Top Science）</description>
-    </item>
-    <item>
-      <title>[全球增温改变土壤有机碳组成] 全球增温实验综合揭示土壤有机碳组成变化</title>
-      <link>https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html</guid>
-      <pubDate>Tue, 29 Dec 2026 21:40:01 +0000</pubDate>
-      <description>该研究综合全球野外增温实验，发现气候变暖会改变土壤有机碳的组成，即使总有机碳储量的变化幅度相对较小。
-为什么重要：提示土壤碳汇与碳循环模型若只追踪总储量，可能低估变暖对有机碳稳定性及组分结构的影响。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[商标法时间效力司法解释] 最高法发布新商标法时间效力司法解释，2027年起施行</title>
-      <link>https://chinaiplawupdate.com/2026/12/chinas-supreme-peoples-court-issues-transitional-rules-for-the-revised-2026-trademark-law/</link>
-      <guid isPermaLink="false">https://chinaiplawupdate.com/2026/12/chinas-supreme-peoples-court-issues-transitional-rules-for-the-revised-2026-trademark-law/</guid>
-      <pubDate>Tue, 29 Dec 2026 19:21:20 +0000</pubDate>
-      <description>该司法解释经最高法审判委员会12月21日通过，12月29日对外公布，与全国人大常委会2026年6月26日通过的修订商标法同日生效，用于确定跨法期间申请、审查及诉讼案件应适用新法还是旧法。
-为什么重要：为商标申请人、代理机构与法院提供明确的新旧法衔接依据，直接影响2027年前后提交或审理案件的审查标准与诉讼预期。（来源：[CN] China IP Law Update）</description>
-    </item>
-    <item>
-      <title>[水凝胶海绵缓冲鸡蛋坠落] 水凝胶海绵缓冲：鸡蛋13米坠落后仍完整</title>
-      <link>https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/</link>
-      <guid isPermaLink="false">https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/</guid>
-      <pubDate>Tue, 29 Dec 2026 18:10:01 +0000</pubDate>
-      <description>测试中把海绵浸满水凝胶后包裹鸡蛋，再使其从约13米高处坠落到地面，六次尝试中有五次蛋壳与蛋黄均未破损。该演示表明水凝胶的吸能与分散冲击能力可用于易碎品包装或坠落防护。
-为什么重要：若该缓冲结构在更高冲击能量和多次重复使用下仍然有效，则有望替代传统泡沫缓冲材料，降低易碎品包装与运输损耗。（来源：[SCI] Ars Technica Science）</description>
-    </item>
-    <item>
-      <title>[AI辅助发明记录标准] IPWatchdog倡建AI辅助发明文档标准</title>
-      <link>https://ipwatchdog.com/2026/12/29/beyond-inventorship-building-a-documentation-standard-for-ai-assisted-innovation/</link>
-      <guid isPermaLink="false">https://ipwatchdog.com/2026/12/29/beyond-inventorship-building-a-documentation-standard-for-ai-assisted-innovation/</guid>
-      <pubDate>Tue, 29 Dec 2026 17:15:35 +0000</pubDate>
-      <description>文章指出专利法并未为AI辅助发明另设发明人测试，但过程复杂性上升，需要记录人类实际构思内容、AI如何介入以及发明如何演进为申请权利要求。
-为什么重要：若形成实务标准，将直接影响AI辅助研发的专利撰写、证据留存与USPTO审查中的发明人认定风险。（来源：[US] IPWatchdog）</description>
     </item>
   </channel>
 </rss>

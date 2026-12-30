@@ -5,7 +5,87 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:15:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:58:11 +0000</lastBuildDate>
+    <item>
+      <title>[GKP态纠缠检测新框架] GKP态纠缠检测提出高阶不确定性新框架</title>
+      <link>https://arxiv.org/abs/2612.45406</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45406</guid>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+      <description>该预印本把基于二阶矩的EPR型高斯纠缠检测扩展到非高斯GKP态，并利用特征函数的高阶不确定性关系给出通用检测框架。
+为什么重要：为容错量子计算中GKP资源态的纠缠验证提供更一般的方法，有望减少对高斯假设的依赖。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[时空任意子系统条件熵新定义] 预印本提出时空任意子系统条件熵新定义</title>
+      <link>https://arxiv.org/abs/2612.45413</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45413</guid>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+      <description>论文将条件熵从传统空间样分离推广到可任意排列、包括时间样分离的时空子系统，并称该定义具有操作意义且在通常空间样情形下退化为平滑最小熵或最大熵。
+为什么重要：为研究时间样分离及一般时空构型下的量子信息任务提供更通用工具，可能影响量子信息与时空理论交叉研究。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[表面码量子比特恢复的通信代价] 表面码量子比特恢复的通信代价与渗流关联</title>
+      <link>https://arxiv.org/abs/2612.45418</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45418</guid>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+      <description>论文考察与参考量子比特纠缠的平面表面码：Alice获得一轮随机位置上破坏性X测量的结果，Bob保留未测量比特，并假设噪声独立且完整记录可可靠相位解码、而Bob的比特单独不可解码，据此分析恢复量子比特的经典通信开销与渗流行为的关联。
+为什么重要：为容错量子计算中测量与经典通信之间的资源权衡提供理论工具，有助于理解分布式测量架构下量子纠错的可扩展性边界。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[费米混合态纠缠关联判据] arXiv预印本提出仅凭两点关联判定费米混合态纠缠</title>
+      <link>https://arxiv.org/abs/2612.45422</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45422</guid>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+      <description>该预印本提出从两点关联出发的费米子混合态纠缠判据，目标是在不重构完整多体密度矩阵的情况下量化纠缠；其强调两点关联可由标准多体方法和量子模拟器高效获得。
+为什么重要：若方法成立，可借助量子模拟器常规可测的两点关联更高效评估费米多体混合态纠缠，降低完整密度矩阵重构需求。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[色码晶格手术编译] arXiv提出色码晶格手术辅助比特编译方案</title>
+      <link>https://arxiv.org/abs/2612.45424</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45424</guid>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+      <description>该预印本指出，现有晶格手术编译几乎只聚焦表面码，并提出面向色码的编译方案，利用辅助量子比特的灵活位置来适应近邻连接约束。
+为什么重要：若方法经后续验证，可提升色码在容错量子计算中的可编译性与架构适配性。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[量子纠错解码最优性审计工具] 开源工具QEDO量化解码器距最优还有多远</title>
+      <link>https://arxiv.org/abs/2612.45429</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45429</guid>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+      <description>arXiv量子物理论文发布QEDO开源软件包，在模拟逻辑失败样本上估计陪集最大似然解码的表现，从而给出固定解码器逻辑失败中其他解码器可避免比例的上界。
+为什么重要：使量子纠错解码器评估从相互比较转向可认证的最优性标尺，有助于开发者判断继续优化解码器的实际空间。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[对称性约束非马尔可夫主方程] 对称性约束非马尔可夫时间局域主方程结构</title>
+      <link>https://arxiv.org/abs/2612.45436</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45436</guid>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+      <description>该预印本分析了对称群协变条件下非马尔可夫、时间局域主方程的结构与微观起源，指出哈密顿量部分和耗散部分分别满足协变性，并讨论其对重整化哈密顿量、Lindblad算符集合及相关速率的限制。
+为什么重要：为开放量子系统建模提供对称性约束视角，可能帮助减少有效主方程参数并指导量子控制与误差缓解模型构建。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[相干合束自参考相位校正] 抽头光实现相干合束自参考相位校正</title>
+      <link>https://arxiv.org/abs/2612.45458</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45458</guid>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+      <description>研究用傅里叶变换干涉仪将每个输入光的相位映射为强度信号，从而测量其相对集体阵列的偏差，并评估仅靠抽头光可校正的漂移范围。
+为什么重要：若方法在实验噪声与规模化阵列中成立，可降低高功率激光合束及可编程光子芯片对额外参考光的依赖。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[量子纠错码自适应新错误] arXiv提出可适配新错误的量子纠错码改造算法</title>
+      <link>https://arxiv.org/abs/2612.45463</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45463</guid>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+      <description>论文指出，传统量子纠错码按纠正任意t个量子比特错误设计，因而码率受量子Singleton界限制；现实中只有少数特定多比特错误足够频发，且随器件表征与改进会不断出现新的重要错误。作者给出一种算法，将现有量子纠错码适配到这些新出现的错误模式上。
+为什么重要：若方法成立，可让纠错码随硬件错误谱持续演化而非重新设计，有望在同等物理比特开销下提升编码效率，对量子处理器纠错路线从“通用纠错”转向“面向器件纠错”有参考意义。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[DI-QKD抗设备记忆效应] DI-QKD安全性分析扩展至设备记忆效应</title>
+      <link>https://arxiv.org/abs/2612.45487</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45487</guid>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+      <description>该预印本指出设备记忆会使抗集体攻击的DI-QKD协议失效，而熵积累定理仅在公开公告对既往轮次泄露很少时适用；作者为此引入补充分析以扩展协议对记忆效应的安全性。
+为什么重要：若安全性证明成立，将有助于弥补DI-QKD从理论协议走向实际部署时对设备记忆攻击的关键安全缺口。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
     <item>
       <title>[凌星系外彗星系统数量翻倍] 天文学家将已知凌星系外彗星系统数量翻倍</title>
       <link>https://phys.org/news/2026-12-astronomers-transiting-exocomet.html</link>
@@ -165,86 +245,6 @@
       <pubDate>Tue, 29 Dec 2026 16:00:01 +0000</pubDate>
       <description>研究团队用同一套AI设计（PlantDefender）同时处理玉米叶部病害与害虫识别两类任务，针对田间照片中病斑形态相似、害虫与植株背景反差低的难点。
 为什么重要：若能以单一架构覆盖多类作物胁迫识别，可降低农业AI应用的模型维护与边缘部署成本，但尚需在真实田间与多品种、多地域条件下验证泛化能力。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[镍催化尿素氧化电子重分布] 镍催化尿素氧化隐藏电子再分布机制获解析</title>
-      <link>https://phys.org/news/2026-12-revealing-hidden-electronic-redistribution-nickel.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-revealing-hidden-electronic-redistribution-nickel.html</guid>
-      <pubDate>Tue, 29 Dec 2026 15:40:04 +0000</pubDate>
-      <description>研究聚焦尿素氧化反应（UOR）中镍基催化剂的电子结构如何影响反应性，揭示EGER（尿素氧化反应）过程中此前未被观察到的电子重分布，与催化转化路径的关联。
-为什么重要：为设计更高效的尿素电氧化催化剂提供机理解释，有望利降低电解制氢成本，并推动利用含尿素废水进行能量转换。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[立方星GNSS监测热层响应] 立方星GNSS数据揭示热层对太阳EUV与磁暴的差异化响应</title>
-      <link>https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html</guid>
-      <pubDate>Tue, 29 Dec 2026 15:00:06 +0000</pubDate>
-      <description>研究者分析NinjaSat立方星采集的GNSS测量数据，成功分离出太阳极端紫外线辐射与极端地磁暴两类驱动下热层的不同响应特征，验证了用现成导航信号监测高层大气的可行性。
-为什么重要：若方法可推广至立方星星座，将大幅降低空间天气与热层密度监测成本，直接有助于低轨卫星的轨道预报、碰撞规避与寿命管理。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[WRC-27月球频谱分配] ITU将于上海WRC-27启动月球无线电频谱划分</title>
-      <link>https://spectrum.ieee.org/moon-radio-spectrum</link>
-      <guid isPermaLink="false">https://spectrum.ieee.org/moon-radio-spectrum</guid>
-      <pubDate>Tue, 29 Dec 2026 15:00:03 +0000</pubDate>
-      <description>IEEE Spectrum报道，WRC-27延续国际电联逾百年的频谱规则制定传统（可追溯至1906年确立的SOS求救信号），此次议程首次系统性地为月球用途分配无线电频率。
-为什么重要：该会议将决定未来月球着陆器、巡视器、月面基站及商业通信星座可用的频段与干扰规则，直接影响探月项目与商业航天公司的通信架构设计。（来源：[SCI] IEEE Spectrum）</description>
-    </item>
-    <item>
-      <title>[2026商标判例年度盘点] IPWatchdog盘点2026年五件商标判例</title>
-      <link>https://ipwatchdog.com/2026/12/29/trademark-lessons-from-2026-five-cases-to-note-and-watch-in-the-new-year/</link>
-      <guid isPermaLink="false">https://ipwatchdog.com/2026/12/29/trademark-lessons-from-2026-five-cases-to-note-and-watch-in-the-new-year/</guid>
-      <pubDate>Tue, 29 Dec 2026 14:15:06 +0000</pubDate>
-      <description>文章汇总2026年四项值得关注的商标判决及一项待审最高法院案件，议题涉及线上假货追查、商标贬损和混淆可能性认定。
-为什么重要：为品牌方与实务人员梳理商标执法与诉讼风险，提示2027年最高法院裁判可能改变商标侵权审理标准。（来源：[US] IPWatchdog）</description>
-    </item>
-    <item>
-      <title>[USPTO年度专利授权震荡回升] USPTO 2026年授权33.3万件实用新型专利</title>
-      <link>https://patentlyo.com/patent/2026/12/333000-utility-patents-54400-design-patents-and-a-record-year-end-surge.html</link>
-      <guid isPermaLink="false">https://patentlyo.com/patent/2026/12/333000-utility-patents-54400-design-patents-and-a-record-year-end-surge.html</guid>
-      <pubDate>Tue, 29 Dec 2026 14:14:09 +0000</pubDate>
-      <description>Patently-O汇总数据显示，USPTO 2026年实用新型专利授权量约33.3万件，创2020年以来新高，外观设计专利约5.44万件，授权率维持在约80%，且年末出现创纪录的授权高峰。
-为什么重要：授权量与年末冲高反映审查产能和积压消化节奏，对申请人排期、授权预期与专利组合布局有直接参考意义，也需关注授权率与质量审查是否同步。（来源：[US] Patently-O）</description>
-    </item>
-    <item>
-      <title>[系外行星环或亮于行星] HWO拟借系外行星环搜寻生命迹象</title>
-      <link>https://phys.org/news/2026-12-alien-brighter-planets.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-alien-brighter-planets.html</guid>
-      <pubDate>Tue, 29 Dec 2026 13:00:06 +0000</pubDate>
-      <description>两项分别发表于2024年7月和2026年5月的研究探讨利用HWO探测系外卫星与系外行星环，指出部分环结构在观测中可能比行星本身更亮，从而为生物标志物搜寻提供额外信号通道。
-为什么重要：若方案可行，将为HWO任务设计增加新的观测目标，并扩展人类对系外卫星及行星系统结构的探测能力。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[麻风树JcmiR156调控产量] JcmiR156揭示麻风树株型与种子产量调控</title>
-      <link>https://phys.org/news/2026-12-reveals-jcmir156-role-architecture-seed.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-reveals-jcmir156-role-architecture-seed.html</guid>
-      <pubDate>Tue, 29 Dec 2026 12:40:04 +0000</pubDate>
-      <description>针对麻风树营养生长过旺、花序少和雌花比例低等产量限制，研究解析了JcmiR156对株型与种子产量的调控功能；miR156此前已在小麦、棉花等植物中被证明是年龄依赖的关键调控因子。
-为什么重要：为麻风树作为生物柴油能源作物的株型优化和种子产量提升提供分子育种线索。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[地震断层曲线滑移首次成像] 缅甸地震影像首证断层沿曲线滑移</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261221234750.htm</link>
-      <guid isPermaLink="false">https://www.sciencedaily.com/releases/2026/12/261221234750.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 12:31:37 +0000</pubDate>
-      <description>研究人员在缅甸2025年强震的观测画面中识别出断层沿弯曲轨迹破裂的证据，这是该现象首次被可视化捕捉，此前仅停留在理论推测阶段。
-为什么重要：为断层破裂几何学提供了实地观测支撑，有望改进地震动力学模拟与未来强震风险评估方法。（来源：[SCI] ScienceDaily Top Science）</description>
-    </item>
-    <item>
-      <title>[体内CRISPR疗法将获批] 首个体内CRISPR基因编辑疗法临近获批</title>
-      <link>https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
-      <guid isPermaLink="false">https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
-      <description>New Scientist报道，无需取出细胞在体外处理、而直接在患者体内完成CRISPR编辑的疗法，预计将很快获得批准。一旦获批，可治疗的症状范围将显著扩大，治疗方式也相对简单、可负担。
-为什么重要：若获批落地，基因编辑将从体外细胞疗法扩展到体内递送，带动LNP和AAV等递送技术与相关适应症的产业竞争。（来源：[SCI] New Scientist）</description>
-    </item>
-    <item>
-      <title>[层状超导体耐极端磁场] 层状超导体可承受极端磁场</title>
-      <link>https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html</guid>
-      <pubDate>Tue, 29 Dec 2026 11:40:01 +0000</pubDate>
-      <description>Phys.org介绍称，层状超导体能在极端磁场条件下保持超导相关特性，并指向医疗设备、量子计算机、粒子加速器、聚变反应堆及光子电路等应用场景。
-为什么重要：若该材料的高场性能与可制备性得到验证，可能拓展超导材料在强磁场装备和量子技术中的工程应用边界。（来源：[SCI] Phys.org）</description>
     </item>
   </channel>
 </rss>

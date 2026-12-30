@@ -100,9 +100,9 @@
     "error": ""
   },
   "https://rss.arxiv.org/rss/quant-ph": {
-    "ok": false,
-    "count": 0,
-    "error": "无条目或解析失败"
+    "ok": true,
+    "count": 171,
+    "error": ""
   },
   "https://www.statnews.com/feed/": {
     "ok": true,

@@ -5,7 +5,31 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:16:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:16:18 +0000</lastBuildDate>
+    <item>
+      <title>[无监督AI岩芯三维重建] 无监督AI将岩芯扫描重建为三维模型</title>
+      <link>https://phys.org/news/2026-12-ai-method-scans-3d-manual.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-ai-method-scans-3d-manual.html</guid>
+      <pubDate>Tue, 29 Dec 2026 23:40:04 +0000</pubDate>
+      <description>Skoltech团队利用无监督学习训练神经网络，为与井径相当的岩段构建完整三维数字岩芯模型；与全监督方案相比，该方法降低了渗透率估计误差，且仅在最后阶段需要少量专家标注，具体降幅在摘要截断处未显示。
+为什么重要：有望减少岩芯数字化对昂贵专家标注的依赖，降低地质与油气勘探建模成本，并提升渗透率表征效率。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[僵尸真菌延留蚂蚁尸体] 僵尸真菌致蚂蚁尸体滞留植物至少10个月</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261229020627.htm</link>
+      <guid isPermaLink="false">https://www.sciencedaily.com/releases/2026/12/261229020627.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 23:18:10 +0000</pubDate>
+      <description>研究者观察到被真菌感染的蚂蚁死亡后仍长期固定在植物上，尸体存留可达10个月以上，并在局部成片形成所谓“墓地”。这种长期滞留会使单次调查中可见的感染个体数偏高。
+为什么重要：对生态学与病害监测而言，以可见尸体计数估计真菌流行度的传统方法可能系统性高估暴发规模，后续调查需要区分新近感染与陈旧尸体。（来源：[SCI] ScienceDaily Top Science）</description>
+    </item>
+    <item>
+      <title>[全球增温改变土壤有机碳组成] 全球增温实验综合揭示土壤有机碳组成变化</title>
+      <link>https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html</guid>
+      <pubDate>Tue, 29 Dec 2026 21:40:01 +0000</pubDate>
+      <description>该研究综合全球野外增温实验，发现气候变暖会改变土壤有机碳的组成，即使总有机碳储量的变化幅度相对较小。
+为什么重要：提示土壤碳汇与碳循环模型若只追踪总储量，可能低估变暖对有机碳稳定性及组分结构的影响。（来源：[SCI] Phys.org）</description>
+    </item>
     <item>
       <title>[商标法时间效力司法解释] 最高法发布新商标法时间效力司法解释，2027年起施行</title>
       <link>https://chinaiplawupdate.com/2026/12/chinas-supreme-peoples-court-issues-transitional-rules-for-the-revised-2026-trademark-law/</link>
@@ -221,30 +245,6 @@
       <pubDate>Tue, 29 Dec 2026 10:00:03 +0000</pubDate>
       <description>该研究提出一种细胞级映射方法，可在同一人类神经细胞中同时观察线粒体大小和形状变化及其对应基因表达，用于识别疾病诱导压力下的细胞改变。
 为什么重要：有望提升神经疾病相关细胞表型的识别精度，为线粒体功能与基因调控研究提供更高分辨率的分析手段。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[临床AI研究年度证据盘点] STAT邀专家盘点2026年临床AI重点研究</title>
-      <link>https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss</link>
-      <guid isPermaLink="false">https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss</guid>
-      <pubDate>Tue, 29 Dec 2026 09:30:00 +0000</pubDate>
-      <description>STAT向多位专家征询2026年临床AI领域最重要的研究论文，并汇总其提名理由与关键结论，呈现出医疗AI从模型演示转向临床证据评估的趋势。
-为什么重要：为医疗AI开发者与医院决策者提供一份可参照的证据清单，说明监管与采购将更看重前瞻性临床验证，而非模型基准分数。（来源：[SCI] STAT News (生物医药)）</description>
-    </item>
-    <item>
-      <title>[脑扫描预测幼儿重度自闭症] 脑扫描或在1岁预测重度自闭症风险</title>
-      <link>https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism</link>
-      <guid isPermaLink="false">https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism</guid>
-      <pubDate>Tue, 29 Dec 2026 05:51:50 +0000</pubDate>
-      <description>研究显示，携带高风险因素的幼儿在1岁左右即出现脑部结构或功能差异，这些差异与后续严重的语言和认知障碍相关，为在症状充分显现前识别重度自闭症提供影像学线索。
-为什么重要：若能通过独立样本验证，早期影像标志物可把干预窗口提前到1岁前后，对儿童神经发育诊疗路径与影像筛查资源配置有实质影响。（来源：[SCI] Science News）</description>
-    </item>
-    <item>
-      <title>[最大AI会议聚焦自动化研究] 全球最大AI会议聚焦自动化研究趋势</title>
-      <link>https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research</link>
-      <guid isPermaLink="false">https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research</guid>
-      <pubDate>Tue, 29 Dec 2026 05:51:50 +0000</pubDate>
-      <description>Science News 报道称，本次会议中自动化研究成为焦点；围绕 AI 的递归自我改进是否可行、能否迁移至其他科研领域，成为研究者的核心讨论议题。
-为什么重要：若自动化研究形成可见的迭代式进步，将改变 AI 研发的生产方式，并可能外溢重构其他学科的科研流程与竞争格局。（来源：[SCI] Science News）</description>
     </item>
   </channel>
 </rss>

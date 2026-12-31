@@ -10,9 +10,9 @@
     "error": ""
   },
   "https://feeds.feedburner.com/Ipwatchdog": {
-    "ok": false,
-    "count": 0,
-    "error": "无条目或解析失败"
+    "ok": true,
+    "count": 15,
+    "error": ""
   },
   "https://www.epo.org/en/news-events/news/feed": {
     "ok": true,
@@ -40,18 +40,18 @@
     "error": ""
   },
   "https://news.google.com/rss/search?q=CNIPA+OR+%22China+National+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en": {
-    "ok": false,
-    "count": 0,
-    "error": "无条目或解析失败"
+    "ok": true,
+    "count": 61,
+    "error": ""
   },
   "https://news.google.com/rss/search?q=JPO+OR+%22Japan+Patent+Office%22+patent&hl=en-US&gl=US&ceid=US:en": {
     "ok": true,
-    "count": 95,
+    "count": 97,
     "error": ""
   },
   "https://news.google.com/rss/search?q=KIPO+OR+MOIP+%22Korean+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en": {
     "ok": true,
-    "count": 29,
+    "count": 30,
     "error": ""
   },
   "https://www.nature.com/nature.rss": {
@@ -100,9 +100,9 @@
     "error": ""
   },
   "https://rss.arxiv.org/rss/quant-ph": {
-    "ok": true,
-    "count": 171,
-    "error": ""
+    "ok": false,
+    "count": 0,
+    "error": "无条目或解析失败"
   },
   "https://www.statnews.com/feed/": {
     "ok": true,

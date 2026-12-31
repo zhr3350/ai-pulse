@@ -5,7 +5,15 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:15:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:15:43 +0000</lastBuildDate>
+    <item>
+      <title>[智利入侵植物加剧野火风险] 研究识别智利境内加剧野火的入侵植物</title>
+      <link>https://phys.org/news/2026-12-invasive-wildfires-chile.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-invasive-wildfires-chile.html</guid>
+      <pubDate>Thu, 31 Dec 2026 01:20:01 +0000</pubDate>
+      <description>该研究指出，除气候变化、长期干旱和高温夏季外，入侵非本土植物会改变火行为并提高生态系统可燃性，是智利野火风险中常被忽视的一类因素。
+为什么重要：为智利及类似地中海气候区的火险评估与入侵物种管理提供新的干预切入点，可能影响植被管理与防火规划。（来源：[SCI] Phys.org）</description>
+    </item>
     <item>
       <title>[CAFC适用1498条政府豁免] CAFC裁定1498条豁免Moderna诱导侵权责任</title>
       <link>https://patentlyo.com/patent/2026/12/patent-exhaustion-by-eminent-domain-section-1498-and-induced-infringement-in-arbutus-v-moderna.html</link>
@@ -237,14 +245,6 @@
       <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
       <description>论文指出，传统量子纠错码按纠正任意t个量子比特错误设计，因而码率受量子Singleton界限制；现实中只有少数特定多比特错误足够频发，且随器件表征与改进会不断出现新的重要错误。作者给出一种算法，将现有量子纠错码适配到这些新出现的错误模式上。
 为什么重要：若方法成立，可让纠错码随硬件错误谱持续演化而非重新设计，有望在同等物理比特开销下提升编码效率，对量子处理器纠错路线从“通用纠错”转向“面向器件纠错”有参考意义。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[DI-QKD抗设备记忆效应] DI-QKD安全性分析扩展至设备记忆效应</title>
-      <link>https://arxiv.org/abs/2612.45487</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.45487</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description>该预印本指出设备记忆会使抗集体攻击的DI-QKD协议失效，而熵积累定理仅在公开公告对既往轮次泄露很少时适用；作者为此引入补充分析以扩展协议对记忆效应的安全性。
-为什么重要：若安全性证明成立，将有助于弥补DI-QKD从理论协议走向实际部署时对设备记忆攻击的关键安全缺口。（来源：[SCI] arXiv Quantum Physics）</description>
     </item>
   </channel>
 </rss>

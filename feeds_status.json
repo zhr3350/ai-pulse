@@ -41,7 +41,7 @@
   },
   "https://news.google.com/rss/search?q=CNIPA+OR+%22China+National+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en": {
     "ok": true,
-    "count": 61,
+    "count": 62,
     "error": ""
   },
   "https://news.google.com/rss/search?q=JPO+OR+%22Japan+Patent+Office%22+patent&hl=en-US&gl=US&ceid=US:en": {
@@ -51,7 +51,7 @@
   },
   "https://news.google.com/rss/search?q=KIPO+OR+MOIP+%22Korean+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en": {
     "ok": true,
-    "count": 31,
+    "count": 32,
     "error": ""
   },
   "https://www.nature.com/nature.rss": {

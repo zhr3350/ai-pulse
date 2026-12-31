@@ -5,7 +5,39 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:16:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:16:03 +0000</lastBuildDate>
+    <item>
+      <title>[中国人工智能法草案征求意见] 中国人工智能法草案公开征求意见，涉训练数据与AI输出</title>
+      <link>https://chinaiplawupdate.com/2026/12/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open-questions/</link>
+      <guid isPermaLink="false">https://chinaiplawupdate.com/2026/12/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open-questions/</guid>
+      <pubDate>Thu, 31 Dec 2026 19:43:56 +0000</pubDate>
+      <description>草案共81条，IP相关条款分散于文本各处而非专章设置；对权利人与AI企业最关注的两点——用受版权保护作品训练模型是否构成侵权、AI生成输出能否受保护——均未直接给出规则，而是指向著作权法等其他法律。意见反馈期至2027年1月29日。
+为什么重要：这是中国首部综合性AI立法的正式草案，其留白方向将决定后续著作权法修改与司法实践对AI训练和输出的处理路径，直接影响在华模型训练的数据合规方案与AI生成内容的商业利用边界。（来源：[CN] China IP Law Update）</description>
+    </item>
+    <item>
+      <title>[叶绿体基因工程造植物工厂] 叶绿体多基因单片段导入，植物变身生物工厂</title>
+      <link>https://phys.org/news/2026-12-efficient-biofactories.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-efficient-biofactories.html</guid>
+      <pubDate>Thu, 31 Dec 2026 18:00:01 +0000</pubDate>
+      <description>叶绿体基因工程的突出优势在于，它能以单一DNA片段的形式同时把多个合成基因导入叶绿体，并通过叶绿体表达体系生产生物材料、高价值蛋白和药物。
+为什么重要：多基因叠加导入能简化植物合成生物学路径，有望降低重组蛋白和生物材料的生产成本，并缩短植物生物制造平台的开发周期。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[凝胶海绵材料抗四层楼坠落] 凝胶浸渍海绵实现鸡蛋四层楼坠落不碎</title>
+      <link>https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html</guid>
+      <pubDate>Thu, 31 Dec 2026 17:20:03 +0000</pubDate>
+      <description>该研究展示一种凝胶浸透海绵结构，厚度不足半英寸即可吸收相当于四层楼坠落的冲击能量，使鸡蛋保持完好，面向易碎品包装、运动护具、工装等冲击防护场景。
+为什么重要：若可放大生产，超薄高吸能缓冲材料有望压缩包装体积并提升护具轻量化水平，对物流包装与个人防护产业链有直接价值。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[2026年美国IP年度盘点] IPWatchdog年度盘点：Hikma与PTAB成焦点</title>
+      <link>https://ipwatchdog.com/2026/12/31/hikma-the-ptab-pendulum-and-ai-adjustments-what-mattered-in-2026-ip-news/</link>
+      <guid isPermaLink="false">https://ipwatchdog.com/2026/12/31/hikma-the-ptab-pendulum-and-ai-adjustments-what-mattered-in-2026-ip-news/</guid>
+      <pubDate>Thu, 31 Dec 2026 17:15:50 +0000</pubDate>
+      <description>IPWatchdog读者年度调查将Hikma案、PTAB立场摆动、AI相关调整以及USPTO和ITC领导层与政策变化列为2026年知识产权主要议题。
+为什么重要：显示美国专利审查与PTAB政策及AI相关规则仍在调整，可能影响诉讼策略和审查预期。（来源：[US] IPWatchdog）</description>
+    </item>
     <item>
       <title>[EPO说明书修改与增补主题争议] IPKat年度盘点：G1/24后续与增补主题转呈成焦点</title>
       <link>http://ipkitten.blogspot.com/2026/12/the-ipkat-year-in-patents-2026.html</link>
@@ -21,6 +53,14 @@
       <pubDate>Thu, 31 Dec 2026 16:00:01 +0000</pubDate>
       <description>研究解析了西非植物甜蛋白thaumatin与甜味受体的分子相互作用图谱，说明非糖类蛋白质为何能产生极强甜味信号。
 为什么重要：为低糖甜味剂开发与甜味受体靶向设计提供结构依据，可能推动代糖与风味调控的分子工程。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[美企研发专利产出率腰斩] 美上市公司研发专利产出率较2015-2017年减半</title>
+      <link>https://patentlyo.com/patent/2026/12/patents-per-rd-dollar-have-dropped-by-half-since-2015-2017-data-on-us-public-companies.html</link>
+      <guid isPermaLink="false">https://patentlyo.com/patent/2026/12/patents-per-rd-dollar-have-dropped-by-half-since-2015-2017-data-on-us-public-companies.html</guid>
+      <pubDate>Thu, 31 Dec 2026 15:12:31 +0000</pubDate>
+      <description>Patently-O分析美国上市公司数据显示，2023-2025年每1亿美元研发支出约获9件发明专利，低于2015-2017年的约19件；文章将其主要归因于研发支出总额大幅上升。
+为什么重要：提示专利产出率下降更多反映研发投入结构变化，而非必然的创新或专利价值下滑，对企业IP预算与政策评估有参考意义。（来源：[US] Patently-O）</description>
     </item>
     <item>
       <title>[太阳中微子氩吸收首证] 实验首次观测到太阳中微子被氩核吸收</title>
@@ -205,46 +245,6 @@
       <pubDate>Wed, 30 Dec 2026 20:00:02 +0000</pubDate>
       <description>研究通过分析牙齿表面的微观凹坑与划痕，发现这种已灭绝的山羊近亲并非以禾草为主食，而是常取食叶片和灌木。
 为什么重要：为重建灭绝草食动物的生态位与古环境适应提供更直接的食性证据。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[CNIPA修订商标审查指南] CNIPA发布商标审查审理指南修改决定，2027年施行</title>
-      <link>https://chinaiplawupdate.com/2026/12/cnipa-revises-its-trademark-examination-rules-on-bad-faith-filings-dynamic-marks-and-functionality/</link>
-      <guid isPermaLink="false">https://chinaiplawupdate.com/2026/12/cnipa-revises-its-trademark-examination-rules-on-bad-faith-filings-dynamic-marks-and-functionality/</guid>
-      <pubDate>Wed, 30 Dec 2026 19:28:52 +0000</pubDate>
-      <description>该决定于2026年12月30日公布、2027年1月1日生效，与修订后的《商标法》同日实施；本轮修改明确覆盖三块内容：恶意注册商标的审查规则、动态商标的新审查框架，以及颜色组合商标的功能性（非功能性）判定规则。
-为什么重要：对在华申请与维权的品牌方、跨境电商与商标代理机构而言，恶意抢注认定标准、动态商标可注册性与颜色组合商标的功能性门槛将被重设，需提前调整申请与异议策略。（来源：[CN] China IP Law Update）</description>
-    </item>
-    <item>
-      <title>[植物根系波浪生长模型] 模型解释部分植物根系为何呈波浪状生长</title>
-      <link>https://phys.org/news/2026-12-simple-roots.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-simple-roots.html</guid>
-      <pubDate>Wed, 30 Dec 2026 18:20:01 +0000</pubDate>
-      <description>Phys.org报道，植物根系并非总垂直向下生长，部分根系会频繁改变方向形成波浪状路径；有新模型尝试解释这一差异。
-为什么重要：若得到证实，有助于从根系构型角度理解作物养分吸收与抗逆性。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[核反冲异常催生新基本力理论] 异常高能核反冲数据催生新基本力理论假说</title>
-      <link>https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html</guid>
-      <pubDate>Wed, 30 Dec 2026 17:00:01 +0000</pubDate>
-      <description>Phys.org报道，暗物质迄今主要作为解释宇宙多余引力的假说存在，尚无实验实际找到暗物质粒子；一项理论工作从异常的高能核反冲信号出发，提出引入一种新的基本力来解释相关观测。
-为什么重要：若该假说得到验证，将影响暗物质探测实验的目标设定与信号判读，并为低质量暗物质或第五种力类模型提供新的检验方向。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[火星生命适应策略框架] 火星生命或藏身表土数毫米之下</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261230080907.htm</link>
-      <guid isPermaLink="false">https://www.sciencedaily.com/releases/2026/12/261230080907.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 15:49:22 +0000</pubDate>
-      <description>研究进一步阐释该框架的核心策略：微生物可从稀薄大气中吸取水分、以休眠度过近一个火星年的极寒与干旱，因而可能仅存在于地表以下数毫米处，而非深部或地表。
-为什么重要：为火星探测器的采样深度与原位探测灵敏度设定提供依据，提示以往“刮地表”式的搜寻方式可能系统性地错过宜居微环境与生命信号。（来源：[SCI] ScienceDaily Top Science）</description>
-    </item>
-    <item>
-      <title>[钟鸟间接致桉树死亡] 研究证实钟鸟可间接致桉树死亡</title>
-      <link>https://phys.org/news/2026-12-bellbird-gum-tree-amazingly.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-bellbird-gum-tree-amazingly.html</guid>
-      <pubDate>Wed, 30 Dec 2026 15:20:02 +0000</pubDate>
-      <description>针对澳大利亚东南部桉树林中的“钟鸟关联衰退”现象，研究证实钟鸟群通过攻击和驱赶其他食虫鸟，意外保护了木虱种群，使木虱暴发，并导致桉树树冠大面积枯死。这一生态学上长期存在的谜题，被追溯到一条跨物种的营养级级联链条。
-为什么重要：该结果说明，保护性或高关注度鸟类也可能通过改变捕食关系和营养级级联间接引发林木衰退；这为森林健康评估和栖息地管理提供了新的因果机制视角。（来源：[SCI] Phys.org）</description>
     </item>
   </channel>
 </rss>

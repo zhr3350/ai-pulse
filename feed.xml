@@ -5,7 +5,23 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:17:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:16:12 +0000</lastBuildDate>
+    <item>
+      <title>[亚马逊原住民面包遗存确认] 亚马逊原住民面包遗存被重新确认为面包</title>
+      <link>https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/</link>
+      <guid isPermaLink="false">https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/</guid>
+      <pubDate>Thu, 31 Dec 2026 13:00:55 +0000</pubDate>
+      <description>研究称，此前被归为真菌的亚马逊“原住民面包”样本实际由人类制作，并被储存在土壤中，这一重新鉴定改写了对其性质的理解。
+为什么重要：为亚马逊古代人群的食物加工、储存与考古遗存鉴定提供新证据，并提示相关标本需重新审视。（来源：[SCI] Ars Technica Science）</description>
+    </item>
+    <item>
+      <title>[宇宙黎明巨星系外环恒星形成] JWST发现宇宙黎明巨星系近半恒星形成位于外围环</title>
+      <link>https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html</guid>
+      <pubDate>Thu, 31 Dec 2026 12:20:01 +0000</pubDate>
+      <description>詹姆斯·韦布空间望远镜观测显示，RUBIES-166691（宇宙约15亿年时）虽质量高度集中于核心，却有一个延展的外围环状结构，近半数正在进行的恒星形成发生在此环中。该成果于12月18日发布在arXiv预印本平台。
+为什么重要：为早期大质量星系如何在尘埃遮蔽下成长提供新证据，对星系并合、冷气体吸积与反馈等模型构成直接约束。（来源：[SCI] Phys.org）</description>
+    </item>
     <item>
       <title>[猪器官移植试验加速] 三项猪肾移植试验将于2027年启动或加速</title>
       <link>https://www.newscientist.com/article/2601706-pig-organ-transplants-are-gaining-momentum-like-never-before/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
@@ -229,22 +245,6 @@
       <pubDate>Wed, 30 Dec 2026 13:40:21 +0000</pubDate>
       <description>研究人员发现草莓叶富含抗氧化多酚，其提取物在帕金森样症状小鼠中改善了运动表现并减轻神经细胞损伤。
 为什么重要：如果后续临床研究能验证这些效果，农业副产物就有望成为开发神经保护干预措施的低成本候选原料来源。（来源：[SCI] ScienceDaily Top Science）</description>
-    </item>
-    <item>
-      <title>[最大AI会议聚焦自动化研究] Phys.org追问机器证明与人类理解</title>
-      <link>https://phys.org/news/2026-12-machines-proof.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-machines-proof.html</guid>
-      <pubDate>Wed, 30 Dec 2026 13:00:01 +0000</pubDate>
-      <description>该评论文章以拉马努金向哈代寄出无证明公式的信件为叙事起点，讨论AI在数学中发现证明后“理解”归属与成果价值判断的问题；未披露新模型或新实验结果。
-为什么重要：为AI辅助科学发现补上“可理解性/归属”这一评价维度，提示科研机构与期刊在署名、审查与贡献认定上需要配套规则。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[兰花共生真菌田间应用框架] 研究提出兰花共生真菌田间应用指导框架</title>
-      <link>https://phys.org/news/2026-12-framework-deployment-orchidfungal-symbioses-field.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-framework-deployment-orchidfungal-symbioses-field.html</guid>
-      <pubDate>Wed, 30 Dec 2026 12:40:04 +0000</pubDate>
-      <description>研究指出兰科植物种子萌发与幼苗早期发育高度依赖共生真菌，但实验室中与兰花配合良好的真菌在自然生境中常难以奏效；为此提出一套用于指导田间部署与评估的框架。
-为什么重要：为兰科植物迁地保护、野外回归与生态修复中的菌剂使用提供操作思路，有望降低直接播种或移植的失败率。（来源：[SCI] Phys.org）</description>
     </item>
   </channel>
 </rss>

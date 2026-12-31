@@ -5,7 +5,47 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:16:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:16:22 +0000</lastBuildDate>
+    <item>
+      <title>[EPO说明书修改与增补主题争议] IPKat年度盘点：G1/24后续与增补主题转呈成焦点</title>
+      <link>http://ipkitten.blogspot.com/2026/12/the-ipkat-year-in-patents-2026.html</link>
+      <guid isPermaLink="false">http://ipkitten.blogspot.com/2026/12/the-ipkat-year-in-patents-2026.html</guid>
+      <pubDate>Thu, 31 Dec 2026 17:15:25 +0000</pubDate>
+      <description>IPKat发布2026年专利年度回顾，指出本年度阅读量最高的专利文章多数与G1/24裁决后的实务调整有关，涵盖G1/25的法庭之友意见提交，以及一件涉及增补主题的新转呈案件。
+为什么重要：说明书修改与权利要求解释规则直接决定欧洲专利申请的撰写策略与审查答复成本，G1/24后续与增补主题转呈可能再次改变EPO审查与异议实务，值得申请人及代理人提前跟踪。（来源：[EU] The IPKat）</description>
+    </item>
+    <item>
+      <title>[西非甜蛋白劫持甜味受体机制] 分子图谱揭示thaumatin劫持甜味受体机制</title>
+      <link>https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:01 +0000</pubDate>
+      <description>研究解析了西非植物甜蛋白thaumatin与甜味受体的分子相互作用图谱，说明非糖类蛋白质为何能产生极强甜味信号。
+为什么重要：为低糖甜味剂开发与甜味受体靶向设计提供结构依据，可能推动代糖与风味调控的分子工程。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[太阳中微子氩吸收首证] 实验首次观测到太阳中微子被氩核吸收</title>
+      <link>https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html</guid>
+      <pubDate>Thu, 31 Dec 2026 14:40:01 +0000</pubDate>
+      <description>该实验利用高灵敏度探测器寻找太阳聚变产生的中微子在氩上与物质发生的吸收型弱相互作用信号，克服了中微子截面极小带来的探测难度，首次报告了此类相互作用的证据。
+为什么重要：若结果获确认，将把太阳中微子探测从散射/大型水切伦科夫路线扩展到吸收型俘获路线，有助于实时监测太阳聚变反应并支撑未来超大体积氩探测器的中微子物理与超新星预警应用。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[AI声称证明朗兰兹纲领核心] 匿名GitHub帖称AI证明朗兰兹纲领核心支柱</title>
+      <link>https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
+      <guid isPermaLink="false">https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
+      <pubDate>Thu, 31 Dec 2026 14:39:29 +0000</pubDate>
+      <description>一篇匿名GitHub帖子声称证明了朗兰兹纲领的一项核心支柱，该纲领被视为连接数论与表示论等数学领域的桥梁；目前结果仅停留在帖子层面，尚待专业审查。
+为什么重要：若证明经独立验证，AI辅助数学研究可能显著加速基础数学突破，并重新界定AI for Science的能力边界。（来源：[SCI] New Scientist）</description>
+    </item>
+    <item>
+      <title>[合金凝固无底沟槽模型] 新模型解释合金凝固界面“无底”液沟形成机制</title>
+      <link>https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html</guid>
+      <pubDate>Thu, 31 Dec 2026 13:20:02 +0000</pubDate>
+      <description>针对透明合金实验中固液界面分裂成指状结构并形成极深液沟的现象，研究者提出模型追踪沟槽形貌，尝试解释“无底”沟槽如何形成。
+为什么重要：有助理解合金凝固组织演化与缺陷形成，可能为铸造和增材制造中的凝固界面控制提供理论依据。（来源：[SCI] Phys.org）</description>
+    </item>
     <item>
       <title>[亚马逊原住民面包遗存确认] 亚马逊原住民面包遗存被重新确认为面包</title>
       <link>https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/</link>
@@ -21,6 +61,14 @@
       <pubDate>Thu, 31 Dec 2026 12:20:01 +0000</pubDate>
       <description>詹姆斯·韦布空间望远镜观测显示，RUBIES-166691（宇宙约15亿年时）虽质量高度集中于核心，却有一个延展的外围环状结构，近半数正在进行的恒星形成发生在此环中。该成果于12月18日发布在arXiv预印本平台。
 为什么重要：为早期大质量星系如何在尘埃遮蔽下成长提供新证据，对星系并合、冷气体吸积与反馈等模型构成直接约束。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[澳洲史前鳄类多样性消亡] 澳洲史前鳄类称霸五千万年后可能因人类灭绝</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261222065132.htm</link>
+      <guid isPermaLink="false">https://www.sciencedaily.com/releases/2026/12/261222065132.htm</guid>
+      <pubDate>Thu, 31 Dec 2026 09:07:41 +0000</pubDate>
+      <description>研究综合化石与考古证据指出，澳洲曾拥有巨型水生、岛屿矮化及陆生捕食等奇异鳄类；部分最后幸存者可能因人类活动而消失。
+为什么重要：为理解澳洲大型动物群灭绝与早期人类扩散的生态影响提供新线索。（来源：[SCI] ScienceDaily Top Science）</description>
     </item>
     <item>
       <title>[猪器官移植试验加速] 三项猪肾移植试验将于2027年启动或加速</title>
@@ -197,54 +245,6 @@
       <pubDate>Wed, 30 Dec 2026 15:20:02 +0000</pubDate>
       <description>针对澳大利亚东南部桉树林中的“钟鸟关联衰退”现象，研究证实钟鸟群通过攻击和驱赶其他食虫鸟，意外保护了木虱种群，使木虱暴发，并导致桉树树冠大面积枯死。这一生态学上长期存在的谜题，被追溯到一条跨物种的营养级级联链条。
 为什么重要：该结果说明，保护性或高关注度鸟类也可能通过改变捕食关系和营养级级联间接引发林木衰退；这为森林健康评估和栖息地管理提供了新的因果机制视角。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[CMS发现四粲夸克奇异粒子家族] CMS发现四粲夸克奇异粒子家族证据</title>
-      <link>https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html</guid>
-      <pubDate>Wed, 30 Dec 2026 15:10:01 +0000</pubDate>
-      <description>CMS合作组在本项分析中给出了四粲（cc̄cc̄）奇异粒子家族存在的有力证据，同时包含两个粲夸克与两个粲反夸克，描绘出这些态的能谱与性质更清晰的图景。
-为什么重要：首次系统性确认该奇异粒子家族，把检验量子色动力学对多夸克态的预测从单一候选推向谱系层面，可能改写对强相互作用束缚机制的理解。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[2027聚变点火里程碑前瞻] 2027工程里程碑前瞻：两座聚变装置瞄准净能量与点火</title>
-      <link>https://spectrum.ieee.org/engineering-milestones-in-2027</link>
-      <guid isPermaLink="false">https://spectrum.ieee.org/engineering-milestones-in-2027</guid>
-      <pubDate>Wed, 30 Dec 2026 15:00:03 +0000</pubDate>
-      <description>IEEE Spectrum列出2027年11项工程里程碑，其中聚变领域最受关注：Commonwealth Fusion Systems计划在Devens启动SPARC试验堆，目标首次由商业公司实现聚变净能量；中国科学院期望更进一步，记录实验装置首次自持点火。
-为什么重要：若计划按期实现，将验证商业聚变路线与自持燃烧可行性，并影响全球聚变投资与技术竞争节奏。（来源：[SCI] IEEE Spectrum）</description>
-    </item>
-    <item>
-      <title>[巨型射电壳层揭示奇射电圈起源] 椭圆星系周围发现两个巨型重叠射电壳层</title>
-      <link>https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html</guid>
-      <pubDate>Wed, 30 Dec 2026 14:30:02 +0000</pubDate>
-      <description>新发现的两个射电壳层叠加在椭圆星系LEDA 217397周围，单个半径约114千秒差距，尺度远超星系本身；研究认为这类结构有助于把不同类型的大尺度射电结构联系起来，并解释奇射电圈的成因。
-为什么重要：为奇射电圈这类尚未解释的弥散射电结构提供了可观测的候选物理机制，也为未来用射电巡天与多波段观测区分其成因提供了方向。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[重力塑造海洋世界海底火山] 重力作用塑造冰卫星海底火山活动</title>
-      <link>https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html</guid>
-      <pubDate>Wed, 30 Dec 2026 14:20:01 +0000</pubDate>
-      <description>报道指出，木卫二和土卫二等拥有地下海洋的天体，其海底火山可能受到重力作用塑造，研究关注这些海洋世界海底是否存在火山活动。
-为什么重要：有助于从热源与海底地质过程角度评估冰卫星地下海洋的宜居性。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[土壤团聚体微生物碳分配] 小土壤团聚体微生物多但残体碳少</title>
-      <link>https://phys.org/news/2026-12-smaller-soil-aggregates-microbial-biomass.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-smaller-soil-aggregates-microbial-biomass.html</guid>
-      <pubDate>Wed, 30 Dec 2026 14:00:01 +0000</pubDate>
-      <description>研究通过比较不同粒径土壤团聚体中的微生物生物量与残体碳，发现更小的团聚体虽然承载更多微生物生物量，其微生物残体碳含量却更低。
-为什么重要：该发现有助于改进土壤有机碳形成、周转与固存模型，并为基于团聚体管理的碳汇评估提供更细粒度依据。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[草莓叶提取物缓解帕金森] 草莓叶提取物在小鼠中减轻帕金森样损伤</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261230080901.htm</link>
-      <guid isPermaLink="false">https://www.sciencedaily.com/releases/2026/12/261230080901.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 13:40:21 +0000</pubDate>
-      <description>研究人员发现草莓叶富含抗氧化多酚，其提取物在帕金森样症状小鼠中改善了运动表现并减轻神经细胞损伤。
-为什么重要：如果后续临床研究能验证这些效果，农业副产物就有望成为开发神经保护干预措施的低成本候选原料来源。（来源：[SCI] ScienceDaily Top Science）</description>
     </item>
   </channel>
 </rss>

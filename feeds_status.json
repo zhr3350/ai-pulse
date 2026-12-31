@@ -46,12 +46,12 @@
   },
   "https://news.google.com/rss/search?q=JPO+OR+%22Japan+Patent+Office%22+patent&hl=en-US&gl=US&ceid=US:en": {
     "ok": true,
-    "count": 97,
+    "count": 98,
     "error": ""
   },
   "https://news.google.com/rss/search?q=KIPO+OR+MOIP+%22Korean+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en": {
     "ok": true,
-    "count": 30,
+    "count": 31,
     "error": ""
   },
   "https://www.nature.com/nature.rss": {
@@ -100,9 +100,9 @@
     "error": ""
   },
   "https://rss.arxiv.org/rss/quant-ph": {
-    "ok": false,
-    "count": 0,
-    "error": "无条目或解析失败"
+    "ok": true,
+    "count": 198,
+    "error": ""
   },
   "https://www.statnews.com/feed/": {
     "ok": true,

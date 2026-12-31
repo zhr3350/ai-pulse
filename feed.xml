@@ -5,7 +5,95 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:15:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:17:01 +0000</lastBuildDate>
+    <item>
+      <title>[猪器官移植试验加速] 三项猪肾移植试验将于2027年启动或加速</title>
+      <link>https://www.newscientist.com/article/2601706-pig-organ-transplants-are-gaining-momentum-like-never-before/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
+      <guid isPermaLink="false">https://www.newscientist.com/article/2601706-pig-organ-transplants-are-gaining-momentum-like-never-before/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+      <description>《新科学家》报道，三项猪肾移植临床试验将在2027年启动或加速，这可能意味着该手术距离常规化不再遥远。
+为什么重要：如果试验顺利，将有可能缓解人体供体器官短缺，并推动异种移植的监管标准与产业化路径走向成熟。（来源：[SCI] New Scientist）</description>
+    </item>
+    <item>
+      <title>[自旋几何定理与亚量子物理] 自旋几何定理论文探讨有限资源下玻恩规则</title>
+      <link>https://arxiv.org/abs/2612.47228</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.47228</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>该预印本指出，玻恩规则所用实值参数预设了可无限精确的经典参考结构，如空间中的两个锐利方向；当定义这些结构的资源有限时，其操作基础会失效。作者进而提出Penrose自旋网络可能是描述这一问题的自然框架。
+为什么重要：为量子基础与有限资源条件下的概率规则提供新的形式化讨论方向，但目前仍属于理论性预印本。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[量子计算增强集合DFT] 量子计算增强集合DFT泛函参数化</title>
+      <link>https://arxiv.org/abs/2612.47232</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.47232</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>该工作将VQD模拟所得数据用于拟合集合交换相关泛函的局域密度与广义梯度近似，声称可把适用体系扩展到更大分子。
+为什么重要：若可扩展且保持精度，将为激发态DFT提供量子数据驱动的新参数化路径，降低传统泛函对特定体系的经验依赖。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[虚狄拉克点合并与纠缠渡越] 虚狄拉克点合并使对数纠缠系数突降为零</title>
+      <link>https://arxiv.org/abs/2612.47236</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.47236</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>论文在锯齿链模型中证明，能带衰减率交叉形成的虚狄拉克点负责驱动纠缠熵随子系统尺寸对数增长；两点合并湮灭后该系数不连续跳变为零，而有限尺寸下的纠缠熵呈现渡越行为。
+为什么重要：为耗散与后选择条件下的自由费米子纠缠标度提供了可解析的机制和判据，有助于判断非平衡开放量子体系中对数纠缠能否被观测及如何随参数消失。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[巨原子无退相干相互作用] 腔阵列巨原子无退相干相互作用超越马尔可夫近似</title>
+      <link>https://arxiv.org/abs/2612.47289</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.47289</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>研究将编织巨原子在波导中无损耗交换激发的机制，从忽略传播时间的马尔可夫近似推广到有限光传播时间情形，并借助精确单激发动力学进行分析。
+为什么重要：为设计抗耗散的量子互联与波导量子电动力学装置提供理论依据。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[分布式量子计算共享内存模型] arXiv提出分布式量子计算共享内存编程模型</title>
+      <link>https://arxiv.org/abs/2612.47306</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.47306</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>论文指出，现有分布式量子计算编译器在执行之前就固定放置与通信方案，但纠缠生成具有概率性，且可用资源会随程序到达与结束而变化。为此，作者提出一种共享内存式编程模型，让程序以命名量子对象的方式表达，由系统动态处理资源与通信。
+为什么重要：若该模型落地，有望把分布式量子计算中的通信代价与资源调度从程序员手工规划转为系统自动决策，降低跨QPU量子程序的开发门槛。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[迹速度计量与量子纠缠] 新论文给出噪声量子探针量子Fisher信息的迹速度统一公式</title>
+      <link>https://arxiv.org/abs/2612.47319</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.47319</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>作者证明任何有限维探针（单系统、二体或多体），只要参与相位编码的两个孤立能级的相对相位变化而其余参数与相位无关，其量子Fisher信息就满足一个仅与迹速度和携带相干性的子空间布局数相关的闭式表达式，并由此界定噪声双量子比特探针中测量不可分离性与计量学纠缠的判定。
+为什么重要：为噪声环境下量子相位估计的探针设计提供统一且可解析计算的判据，可用于判断纠缠是否真正带来计量增益，对量子传感与精密测量实验方案筛选有实际参考价值。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[DDP近似复现精确跃迁概率] DDP渐近法在可解二态模型中复现精确跃迁概率</title>
+      <link>https://arxiv.org/abs/2612.47324</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.47324</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>研究对若干解析可解二态模型计算复时间相位积分，并显示DDP近似不只给出主导渐近行为，而是能重现精确跃迁概率。该结果把复时间贡献的组合方式与精确结果对应起来。
+为什么重要：为强场和非绝热跃迁提供可解析校验基准，并有助于界定DDP近似何时能超出传统渐近误差范围。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[线性约束系统的算子可满足性] arXiv论文提出约束版算子Lin-Sat，研究其复杂度与语境性</title>
+      <link>https://arxiv.org/abs/2612.47354</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.47354</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>论文针对非局域博弈中自然出现的算子可满足性（operator satisfiability）问题，提出要求算子额外满足对易条件的受限变体Lin-Sat(μ)，并分析其与经典线性方程可满足性在复杂度上的显著差异。
+为什么重要：算子可满足性是非局域博弈与量子优势论证的核心工具，对其受限版本的复杂度刻画有助于判断语境性/量子关联验证问题的计算难度，也关系到约束求解类量子算法的边界。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[高斯探针最优选择NP难] 高斯探针最优选择被证明为NP难问题</title>
+      <link>https://arxiv.org/abs/2612.47362</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.47362</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>论文研究校准阶段具有均匀损耗的干涉仪，指出在零或单位透射率时单模即可最大化点态量子Fisher信息，但在任意固定中间透射率下，将该最大值计算到足够小的固定相对误差是NP难的，并通过编码Max-Cut等问题建立归约。
+为什么重要：这为量子计量中探针态优化划定了计算复杂性边界，提示实际设计高斯探针时可能需要在最优性与可计算性之间取舍。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[量子算法表征水分子锥形交叉] 量子算法用11项条件识别水分子锥形交叉</title>
+      <link>https://arxiv.org/abs/2612.47369</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.47369</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>研究将水分子CAS(8,6)/6-31G**模型映射至12量子比特，在无噪声态矢量模拟中检验经典SA-CASSCF扫描得到的候选点，并以11项条件刻画双态锥形交叉。
+为什么重要：若方法在含噪声硬件上成立，可为光化学与激发态动力学中的锥形交叉识别提供比能隙更可靠的量子计算判据。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
     <item>
       <title>[智利入侵植物加剧野火风险] 研究识别智利境内加剧野火的入侵植物</title>
       <link>https://phys.org/news/2026-12-invasive-wildfires-chile.html</link>
@@ -157,94 +245,6 @@
       <pubDate>Wed, 30 Dec 2026 12:40:04 +0000</pubDate>
       <description>研究指出兰科植物种子萌发与幼苗早期发育高度依赖共生真菌，但实验室中与兰花配合良好的真菌在自然生境中常难以奏效；为此提出一套用于指导田间部署与评估的框架。
 为什么重要：为兰科植物迁地保护、野外回归与生态修复中的菌剂使用提供操作思路，有望降低直接播种或移植的失败率。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[北极植物难追变暖] 北极植物或难跟上变暖导致的栖息地北移</title>
-      <link>https://phys.org/news/2026-12-arctic-rapid.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-arctic-rapid.html</guid>
-      <pubDate>Wed, 30 Dec 2026 12:20:07 +0000</pubDate>
-      <description>Phys.org报道一项新研究显示，北极变暖推动植物适宜栖息地北移，但许多北极植物可能难以同步迁移，从而加大区域性生存风险。
-为什么重要：若植物迁移滞后于气候带北移，可能改变北极生态系统结构与碳循环，并影响当地生物多样性评估。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[火星生命适应策略框架] PNAS Nexus提出火星生命五种适应策略</title>
-      <link>https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html</guid>
-      <pubDate>Wed, 30 Dec 2026 12:00:08 +0000</pubDate>
-      <description>一篇发表于PNAS Nexus的展望文章梳理了生命在火星严苛条件下可能采取的5种适应策略，并将其置于火星任务已探测到有机化合物、但生物来源尚未确认的背景下讨论。
-为什么重要：为火星生命探测提供可检验的适应机制框架，有助于把寻找有机分子进一步推进到识别特定生物适应特征。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[GKP态纠缠检测新框架] GKP态纠缠检测提出高阶不确定性新框架</title>
-      <link>https://arxiv.org/abs/2612.45406</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.45406</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description>该预印本把基于二阶矩的EPR型高斯纠缠检测扩展到非高斯GKP态，并利用特征函数的高阶不确定性关系给出通用检测框架。
-为什么重要：为容错量子计算中GKP资源态的纠缠验证提供更一般的方法，有望减少对高斯假设的依赖。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[时空任意子系统条件熵新定义] 预印本提出时空任意子系统条件熵新定义</title>
-      <link>https://arxiv.org/abs/2612.45413</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.45413</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description>论文将条件熵从传统空间样分离推广到可任意排列、包括时间样分离的时空子系统，并称该定义具有操作意义且在通常空间样情形下退化为平滑最小熵或最大熵。
-为什么重要：为研究时间样分离及一般时空构型下的量子信息任务提供更通用工具，可能影响量子信息与时空理论交叉研究。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[表面码量子比特恢复的通信代价] 表面码量子比特恢复的通信代价与渗流关联</title>
-      <link>https://arxiv.org/abs/2612.45418</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.45418</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description>论文考察与参考量子比特纠缠的平面表面码：Alice获得一轮随机位置上破坏性X测量的结果，Bob保留未测量比特，并假设噪声独立且完整记录可可靠相位解码、而Bob的比特单独不可解码，据此分析恢复量子比特的经典通信开销与渗流行为的关联。
-为什么重要：为容错量子计算中测量与经典通信之间的资源权衡提供理论工具，有助于理解分布式测量架构下量子纠错的可扩展性边界。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[费米混合态纠缠关联判据] arXiv预印本提出仅凭两点关联判定费米混合态纠缠</title>
-      <link>https://arxiv.org/abs/2612.45422</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.45422</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description>该预印本提出从两点关联出发的费米子混合态纠缠判据，目标是在不重构完整多体密度矩阵的情况下量化纠缠；其强调两点关联可由标准多体方法和量子模拟器高效获得。
-为什么重要：若方法成立，可借助量子模拟器常规可测的两点关联更高效评估费米多体混合态纠缠，降低完整密度矩阵重构需求。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[色码晶格手术编译] arXiv提出色码晶格手术辅助比特编译方案</title>
-      <link>https://arxiv.org/abs/2612.45424</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.45424</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description>该预印本指出，现有晶格手术编译几乎只聚焦表面码，并提出面向色码的编译方案，利用辅助量子比特的灵活位置来适应近邻连接约束。
-为什么重要：若方法经后续验证，可提升色码在容错量子计算中的可编译性与架构适配性。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[量子纠错解码最优性审计工具] 开源工具QEDO量化解码器距最优还有多远</title>
-      <link>https://arxiv.org/abs/2612.45429</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.45429</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description>arXiv量子物理论文发布QEDO开源软件包，在模拟逻辑失败样本上估计陪集最大似然解码的表现，从而给出固定解码器逻辑失败中其他解码器可避免比例的上界。
-为什么重要：使量子纠错解码器评估从相互比较转向可认证的最优性标尺，有助于开发者判断继续优化解码器的实际空间。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[对称性约束非马尔可夫主方程] 对称性约束非马尔可夫时间局域主方程结构</title>
-      <link>https://arxiv.org/abs/2612.45436</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.45436</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description>该预印本分析了对称群协变条件下非马尔可夫、时间局域主方程的结构与微观起源，指出哈密顿量部分和耗散部分分别满足协变性，并讨论其对重整化哈密顿量、Lindblad算符集合及相关速率的限制。
-为什么重要：为开放量子系统建模提供对称性约束视角，可能帮助减少有效主方程参数并指导量子控制与误差缓解模型构建。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[相干合束自参考相位校正] 抽头光实现相干合束自参考相位校正</title>
-      <link>https://arxiv.org/abs/2612.45458</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.45458</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description>研究用傅里叶变换干涉仪将每个输入光的相位映射为强度信号，从而测量其相对集体阵列的偏差，并评估仅靠抽头光可校正的漂移范围。
-为什么重要：若方法在实验噪声与规模化阵列中成立，可降低高功率激光合束及可编程光子芯片对额外参考光的依赖。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[量子纠错码自适应新错误] arXiv提出可适配新错误的量子纠错码改造算法</title>
-      <link>https://arxiv.org/abs/2612.45463</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.45463</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description>论文指出，传统量子纠错码按纠正任意t个量子比特错误设计，因而码率受量子Singleton界限制；现实中只有少数特定多比特错误足够频发，且随器件表征与改进会不断出现新的重要错误。作者给出一种算法，将现有量子纠错码适配到这些新出现的错误模式上。
-为什么重要：若方法成立，可让纠错码随硬件错误谱持续演化而非重新设计，有望在同等物理比特开销下提升编码效率，对量子处理器纠错路线从“通用纠错”转向“面向器件纠错”有参考意义。（来源：[SCI] arXiv Quantum Physics）</description>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,15 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:16:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:15:41 +0000</lastBuildDate>
+    <item>
+      <title>[CAFC适用1498条政府豁免] CAFC裁定1498条豁免Moderna诱导侵权责任</title>
+      <link>https://patentlyo.com/patent/2026/12/patent-exhaustion-by-eminent-domain-section-1498-and-induced-infringement-in-arbutus-v-moderna.html</link>
+      <guid isPermaLink="false">https://patentlyo.com/patent/2026/12/patent-exhaustion-by-eminent-domain-section-1498-and-induced-infringement-in-arbutus-v-moderna.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:20:44 +0000</pubDate>
+      <description>CAFC确认：Moderna依据政府采购合同向政府提供新冠疫苗，属于第1498条政府使用（eminent domain）豁免范围，可据此抗辩，包括针对诱导侵权的抗辩。Arbutus原在地区法院提起的专利诉讼被发回联邦索赔法院，改按第1498条要求政府赔偿。
+为什么重要：该判决明确了政府采购合同下供应商的专利责任豁免范围，强化了第1498条在政府代购项目中的保护作用；因此，专利权人须转向向政府索赔，而不能继续起诉供应商。（来源：[US] Patently-O）</description>
+    </item>
     <item>
       <title>[最大AI会议聚焦自动化研究] AI论文审计暴露模糊错误核查瓶颈</title>
       <link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link>
@@ -237,14 +245,6 @@
       <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
       <description>该预印本指出设备记忆会使抗集体攻击的DI-QKD协议失效，而熵积累定理仅在公开公告对既往轮次泄露很少时适用；作者为此引入补充分析以扩展协议对记忆效应的安全性。
 为什么重要：若安全性证明成立，将有助于弥补DI-QKD从理论协议走向实际部署时对设备记忆攻击的关键安全缺口。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[凌星系外彗星系统数量翻倍] 天文学家将已知凌星系外彗星系统数量翻倍</title>
-      <link>https://phys.org/news/2026-12-astronomers-transiting-exocomet.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-astronomers-transiting-exocomet.html</guid>
-      <pubDate>Wed, 30 Dec 2026 03:20:01 +0000</pubDate>
-      <description>Phys.org报道，天文学家把已确认存在凌星系外彗星信号的行星系统数量增加到此前两倍，表明围绕其他恒星运行的彗星也可通过凌星方式探测。
-为什么重要：扩大可用于研究系外行星系统形成与演化的样本，凸显凌星巡天对小型天体探测的能力。（来源：[SCI] Phys.org）</description>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,31 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:15:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:16:05 +0000</lastBuildDate>
+    <item>
+      <title>[细菌碎片重置细胞生物钟] 细菌碎片可重置细胞内部时钟，机制未明</title>
+      <link>https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/</link>
+      <guid isPermaLink="false">https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/</guid>
+      <pubDate>Fri, 01 Jan 2027 17:01:02 +0000</pubDate>
+      <description>报道指出，细菌碎片会重置细胞的内部生物钟，不同细胞对同一刺激的反应并不相同，目前尚不清楚何种因素介导这种差异效应。
+为什么重要：若机制得到确认，可能为理解微生物产物如何干扰宿主细胞昼夜节律及相关炎症或代谢过程提供新线索。（来源：[SCI] Ars Technica Science）</description>
+    </item>
+    <item>
+      <title>[西班牙史前加热石料制刃] 西班牙早期农民约7400年前加热石料制刃</title>
+      <link>https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html</guid>
+      <pubDate>Fri, 01 Jan 2027 15:00:01 +0000</pubDate>
+      <description>西班牙东北部早期农民虽拥有充足石料，却难以使石料按预定位置断裂；约7400年前，他们已在加工中途对石料进行加热处理，以改善剥片控制。
+为什么重要：为伊比利亚半岛新石器时代的热处理石料工艺补充早期证据，显示受控加热已是石器生产链中的技术环节。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[交直流电合成选择性重估] 研究重估交流电合成：直流电同样高选择性且更高效</title>
+      <link>https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html</guid>
+      <pubDate>Fri, 01 Jan 2027 13:20:01 +0000</pubDate>
+      <description>Phys.org报道指出，化学界一个多世纪以来主要依赖直流电驱动反应，因每个电极角色固定；而交流电因电流周期性反向，被认为可更精细地调控反应。新观点认为直流电在选择性上可与交流电相当，并具备更高能效。
+为什么重要：若结论成立，电合成工艺路线可能无需转向复杂的交流电解设备，有望降低电化学制造的设备与能耗成本。（来源：[SCI] Phys.org）</description>
+    </item>
     <item>
       <title>[史前粗壮鱿鱼化石发现] 史前鱿鱼家系孑遗分支体型显著粗壮</title>
       <link>https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/</link>
@@ -221,30 +245,6 @@
       <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
       <description>论文在锯齿链模型中证明，能带衰减率交叉形成的虚狄拉克点负责驱动纠缠熵随子系统尺寸对数增长；两点合并湮灭后该系数不连续跳变为零，而有限尺寸下的纠缠熵呈现渡越行为。
 为什么重要：为耗散与后选择条件下的自由费米子纠缠标度提供了可解析的机制和判据，有助于判断非平衡开放量子体系中对数纠缠能否被观测及如何随参数消失。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[巨原子无退相干相互作用] 腔阵列巨原子无退相干相互作用超越马尔可夫近似</title>
-      <link>https://arxiv.org/abs/2612.47289</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.47289</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
-      <description>研究将编织巨原子在波导中无损耗交换激发的机制，从忽略传播时间的马尔可夫近似推广到有限光传播时间情形，并借助精确单激发动力学进行分析。
-为什么重要：为设计抗耗散的量子互联与波导量子电动力学装置提供理论依据。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[分布式量子计算共享内存模型] arXiv提出分布式量子计算共享内存编程模型</title>
-      <link>https://arxiv.org/abs/2612.47306</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.47306</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
-      <description>论文指出，现有分布式量子计算编译器在执行之前就固定放置与通信方案，但纠缠生成具有概率性，且可用资源会随程序到达与结束而变化。为此，作者提出一种共享内存式编程模型，让程序以命名量子对象的方式表达，由系统动态处理资源与通信。
-为什么重要：若该模型落地，有望把分布式量子计算中的通信代价与资源调度从程序员手工规划转为系统自动决策，降低跨QPU量子程序的开发门槛。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[迹速度计量与量子纠缠] 新论文给出噪声量子探针量子Fisher信息的迹速度统一公式</title>
-      <link>https://arxiv.org/abs/2612.47319</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.47319</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
-      <description>作者证明任何有限维探针（单系统、二体或多体），只要参与相位编码的两个孤立能级的相对相位变化而其余参数与相位无关，其量子Fisher信息就满足一个仅与迹速度和携带相干性的子空间布局数相关的闭式表达式，并由此界定噪声双量子比特探针中测量不可分离性与计量学纠缠的判定。
-为什么重要：为噪声环境下量子相位估计的探针设计提供统一且可解析计算的判据，可用于判断纠缠是否真正带来计量增益，对量子传感与精密测量实验方案筛选有实际参考价值。（来源：[SCI] arXiv Quantum Physics）</description>
     </item>
   </channel>
 </rss>

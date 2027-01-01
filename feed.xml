@@ -5,7 +5,79 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:15:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:16:33 +0000</lastBuildDate>
+    <item>
+      <title>[关联量子态在自旋链上的功提取] 预印本研究一维自旋链关联量子态普适功提取</title>
+      <link>https://arxiv.org/abs/2612.49181</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49181</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <description>论文针对非平衡量子态最大功提取通常以亥姆霍兹自由能刻画、但依赖实验者精确掌握状态且状态无关联的假设，讨论一维自旋链上关联量子态的普适功提取。其关注更贴近真实实验条件的状态不确定性与相互作用影响，但当前公开摘要未给出具体协议与定量结果。
+为什么重要：若该框架成立，可为关联量子多体态的量子热力学资源评估与功提取协议设计提供更贴近实际的基准。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[高斯测量估计精度界限] 新框架为高斯测量校准建立精度界限</title>
+      <link>https://arxiv.org/abs/2612.49197</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49197</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <description>该预印本针对连续变量系统能量无界导致精度界限难以建立的问题，提出通用框架以确定高斯测量估计的精度界限。摘要未给出具体界限形式或实验验证。
+为什么重要：若框架经受检验，将为连续变量量子通信、计算与计量中的量子增强校准提供可操作的理论基准。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[任意子分类二维拓扑相] 预印本论证二维拓扑相由任意子分类至可逆态等价</title>
+      <link>https://arxiv.org/abs/2612.49215</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49215</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <description>作者在电路不变的纠缠自举（entanglement bootstrap）形式体系中给出证明，关键技术是引入用常深度局域量子信道做粗粒化的程序，将拓扑相的一般点映射到混合态类型对象上。结论是任意子内容相同的二维拓扑态彼此电路等价，差别只在于可叠加一个可逆态。
+为什么重要：若成立，将为拓扑物态分类提供更物理、对局域电路与噪声稳健的判据，并对拓扑量子计算中把拓扑相视为量子存储与任意子操作资源的做法给出严格依据。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[涨落目标偏振量子雷达探测] 相干态照明下涨落目标偏振量子探测框架</title>
+      <link>https://arxiv.org/abs/2612.49244</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49244</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <description>该文指出既有量子雷达分析多假设标量反射率，进而把偏振分集与偏振-时间编码纳入量子极限探测问题，并针对各向同性热背景中的零均值高斯散射矩阵展开分析。
+为什么重要：为量子雷达在复杂涨落目标和极化复用场景下的探测极限与波形设计提供统一分析框架，可能推动量子传感从理想点目标建模走向更实用的目标散射建模。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[相干自由能刻画量子同步资源] 相干自由能刻画量子同步的热力学资源价值</title>
+      <link>https://arxiv.org/abs/2612.49301</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49301</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <description>该文指出，传统上用相空间准概率或对极限环流形取最小化的相对熵距离来度量量子同步，会掩盖相干性的物理成本与实用价值；作者转而用相干自由能这一与平均能量对齐的比较量来定义同步的相干部分，从而把量子同步纳入热力学资源框架。
+为什么重要：为有限维量子系统（如自旋系综、量子振荡器）的同步研究提供可操作、可比较的热力学度量，可能推动量子同步从现象描述走向资源化的量子热力学与量子计量应用。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[超导量子比特约束坍缩模型] 超导量子比特实验约束不可逆性触发波函数坍缩</title>
+      <link>https://arxiv.org/abs/2612.49323</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49323</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <description>该预印本指出，已有提案把测量确定结果与热力学不可逆性相联系，但此前缺乏定量数据检验；作者构建仅含一个自由常数的模型，并以叠加分支可区分度及吸收时产生的热熵为记录权重，利用超导量子比特实验数据进行约束。
+为什么重要：首次以实验数据定量检验不可逆性触发坍缩类提案，为量子测量与热力学关联模型提供可复用约束框架。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[双体关联可自检Dicke态] 两体关联足以自检任意规模纠缠Dicke态</title>
+      <link>https://arxiv.org/abs/2612.49339</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49339</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <description>论文显示，固定激发数下任意两个构型可通过成对交换序列相连，关键是在不信任测量设备时认证这些交换路径上的相干性；作者证明两体关联对任意量子比特数的纠缠对称Dicke态均足够。
+为什么重要：若结果成立，可降低多体量子态认证对高维测量与设备信任的依赖，对量子网络和量子计算验证具有实质意义。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[含噪隐移位量子加速] 带噪隐移位问题实现超多项式量子加速</title>
+      <link>https://arxiv.org/abs/2612.49354</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49354</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <description>一篇arXiv量子物理论文声称，在恒定噪声率下求解带噪隐移位问题可获得超多项式量子加速，从而回应Montanaro在2017年提出的开放问题。
+为什么重要：若结论成立，将为容错量子计算到来前的含噪量子算法优势提供重要理论支撑。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
+    <item>
+      <title>[VQLS时间步误差传播] VQLS时间步进误差传播基准研究</title>
+      <link>https://arxiv.org/abs/2612.49369</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49369</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <description>该工作针对将量子线性求解器反复用作微分方程时间步进子程序的情形，在线性与非线性摆基准上分析局部求解误差随数值更新的传播。
+为什么重要：有助于评估量子线性求解器在非线性微分方程时间演化中的误差累积与可用性。（来源：[SCI] arXiv Quantum Physics）</description>
+    </item>
     <item>
       <title>[中国人工智能法草案征求意见] 中国人工智能法草案公开征求意见，涉训练数据与AI输出</title>
       <link>https://chinaiplawupdate.com/2026/12/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open-questions/</link>
@@ -173,78 +245,6 @@
       <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
       <description>研究对若干解析可解二态模型计算复时间相位积分，并显示DDP近似不只给出主导渐近行为，而是能重现精确跃迁概率。该结果把复时间贡献的组合方式与精确结果对应起来。
 为什么重要：为强场和非绝热跃迁提供可解析校验基准，并有助于界定DDP近似何时能超出传统渐近误差范围。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[线性约束系统的算子可满足性] arXiv论文提出约束版算子Lin-Sat，研究其复杂度与语境性</title>
-      <link>https://arxiv.org/abs/2612.47354</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.47354</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
-      <description>论文针对非局域博弈中自然出现的算子可满足性（operator satisfiability）问题，提出要求算子额外满足对易条件的受限变体Lin-Sat(μ)，并分析其与经典线性方程可满足性在复杂度上的显著差异。
-为什么重要：算子可满足性是非局域博弈与量子优势论证的核心工具，对其受限版本的复杂度刻画有助于判断语境性/量子关联验证问题的计算难度，也关系到约束求解类量子算法的边界。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[高斯探针最优选择NP难] 高斯探针最优选择被证明为NP难问题</title>
-      <link>https://arxiv.org/abs/2612.47362</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.47362</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
-      <description>论文研究校准阶段具有均匀损耗的干涉仪，指出在零或单位透射率时单模即可最大化点态量子Fisher信息，但在任意固定中间透射率下，将该最大值计算到足够小的固定相对误差是NP难的，并通过编码Max-Cut等问题建立归约。
-为什么重要：这为量子计量中探针态优化划定了计算复杂性边界，提示实际设计高斯探针时可能需要在最优性与可计算性之间取舍。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[量子算法表征水分子锥形交叉] 量子算法用11项条件识别水分子锥形交叉</title>
-      <link>https://arxiv.org/abs/2612.47369</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.47369</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
-      <description>研究将水分子CAS(8,6)/6-31G**模型映射至12量子比特，在无噪声态矢量模拟中检验经典SA-CASSCF扫描得到的候选点，并以11项条件刻画双态锥形交叉。
-为什么重要：若方法在含噪声硬件上成立，可为光化学与激发态动力学中的锥形交叉识别提供比能隙更可靠的量子计算判据。（来源：[SCI] arXiv Quantum Physics）</description>
-    </item>
-    <item>
-      <title>[智利入侵植物加剧野火风险] 研究识别智利境内加剧野火的入侵植物</title>
-      <link>https://phys.org/news/2026-12-invasive-wildfires-chile.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-invasive-wildfires-chile.html</guid>
-      <pubDate>Thu, 31 Dec 2026 01:20:01 +0000</pubDate>
-      <description>该研究指出，除气候变化、长期干旱和高温夏季外，入侵非本土植物会改变火行为并提高生态系统可燃性，是智利野火风险中常被忽视的一类因素。
-为什么重要：为智利及类似地中海气候区的火险评估与入侵物种管理提供新的干预切入点，可能影响植被管理与防火规划。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[CAFC适用1498条政府豁免] CAFC裁定1498条豁免Moderna诱导侵权责任</title>
-      <link>https://patentlyo.com/patent/2026/12/patent-exhaustion-by-eminent-domain-section-1498-and-induced-infringement-in-arbutus-v-moderna.html</link>
-      <guid isPermaLink="false">https://patentlyo.com/patent/2026/12/patent-exhaustion-by-eminent-domain-section-1498-and-induced-infringement-in-arbutus-v-moderna.html</guid>
-      <pubDate>Thu, 31 Dec 2026 00:20:44 +0000</pubDate>
-      <description>CAFC确认：Moderna依据政府采购合同向政府提供新冠疫苗，属于第1498条政府使用（eminent domain）豁免范围，可据此抗辩，包括针对诱导侵权的抗辩。Arbutus原在地区法院提起的专利诉讼被发回联邦索赔法院，改按第1498条要求政府赔偿。
-为什么重要：该判决明确了政府采购合同下供应商的专利责任豁免范围，强化了第1498条在政府代购项目中的保护作用；因此，专利权人须转向向政府索赔，而不能继续起诉供应商。（来源：[US] Patently-O）</description>
-    </item>
-    <item>
-      <title>[最大AI会议聚焦自动化研究] AI论文审计暴露模糊错误核查瓶颈</title>
-      <link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link>
-      <guid isPermaLink="false">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</guid>
-      <pubDate>Wed, 30 Dec 2026 21:15:27 +0000</pubDate>
-      <description>Science News报道称，AI对科学论文的审计发现大量含义模糊的研究错误，其规模可能让人类难以逐一跟进核查。
-为什么重要：若AI审计工具广泛用于科研诚信筛查，期刊与机构需建立分级复核机制，否则可能造成误判或核查资源过载。（来源：[SCI] Science News）</description>
-    </item>
-    <item>
-      <title>[美法官叫停NSF裁撤社科部门] 联邦法官下令NSF暂停关闭社会科学部门</title>
-      <link>https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders</link>
-      <guid isPermaLink="false">https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders</guid>
-      <pubDate>Wed, 30 Dec 2026 21:15:27 +0000</pubDate>
-      <description>法官发出命令，要求NSF暂停推进关闭社会、行为与经济科学部的行动；该部门是美国社会科学研究的主要资助方，此前因白宫预算提案而被大幅削减人员与项目。
-为什么重要：裁定暂时阻止美国最大社科研究资助渠道被撤销，影响相关高校与科研团队的经费可得性，并为后续关于行政机构裁撤权限的诉讼定下程序节点。（来源：[SCI] Science News）</description>
-    </item>
-    <item>
-      <title>[美科学政策碎片化遭批评] 评论指特朗普政府科学政策分裂为四套取向</title>
-      <link>https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/</link>
-      <guid isPermaLink="false">https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/</guid>
-      <pubDate>Wed, 30 Dec 2026 20:12:33 +0000</pubDate>
-      <description>Ars Technica 发表评论文章，称美国行政当局在科学议题上并非执行单一政策，而是同时存在四套互不一致的取向，导致科研界难以判断政策方向；文章认为这种混乱程度超出必要范围。
-为什么重要：对高校、科研机构与依赖联邦资助的企业而言，政策可预测性下降，预算与合规预期更难规划。（来源：[SCI] Ars Technica Science）</description>
-    </item>
-    <item>
-      <title>[南非灭绝山羊近亲食性] 牙齿微痕显示南非灭绝山羊近亲为混合食性</title>
-      <link>https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html</guid>
-      <pubDate>Wed, 30 Dec 2026 20:00:02 +0000</pubDate>
-      <description>研究通过分析牙齿表面的微观凹坑与划痕，发现这种已灭绝的山羊近亲并非以禾草为主食，而是常取食叶片和灌木。
-为什么重要：为重建灭绝草食动物的生态位与古环境适应提供更直接的食性证据。（来源：[SCI] Phys.org）</description>
     </item>
   </channel>
 </rss>

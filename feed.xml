@@ -5,7 +5,15 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:15:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:15:56 +0000</lastBuildDate>
+    <item>
+      <title>[可降解糖基防晒霜达SPF76] 糖基聚合物防晒霜实现SPF76并停留数天</title>
+      <link>https://www.newscientist.com/article/2606225-biodegradable-sunscreen-achieves-spf-of-76-and-stays-on-skin-for-days/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</link>
+      <guid isPermaLink="false">https://www.newscientist.com/article/2606225-biodegradable-sunscreen-achieves-spf-of-76-and-stays-on-skin-for-days/?utm_campaign=RSS|NSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
+      <description>该防晒霜以糖基聚合物为基体，主打皮肤附着持久与可降解、低环境残留；媒体报道强调其兼顾高 SPF 防护和减少对水环境造成的污染。
+为什么重要：若经同行评审确认，可为耐水耐汗且环境友好的防晒产品提供新材料路线，降低传统有机防晒剂对水体生态系统的污染风险。（来源：[SCI] New Scientist）</description>
+    </item>
     <item>
       <title>[肥皂膜模拟量子涡旋] 肥皂液流动数学可模拟奇异量子涡旋</title>
       <link>https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/</link>
@@ -237,14 +245,6 @@
       <pubDate>Thu, 31 Dec 2026 13:20:02 +0000</pubDate>
       <description>针对透明合金实验中固液界面分裂成指状结构并形成极深液沟的现象，研究者提出模型追踪沟槽形貌，尝试解释“无底”沟槽如何形成。
 为什么重要：有助理解合金凝固组织演化与缺陷形成，可能为铸造和增材制造中的凝固界面控制提供理论依据。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[亚马逊原住民面包遗存确认] 亚马逊原住民面包遗存被重新确认为面包</title>
-      <link>https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/</link>
-      <guid isPermaLink="false">https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/</guid>
-      <pubDate>Thu, 31 Dec 2026 13:00:55 +0000</pubDate>
-      <description>研究称，此前被归为真菌的亚马逊“原住民面包”样本实际由人类制作，并被储存在土壤中，这一重新鉴定改写了对其性质的理解。
-为什么重要：为亚马逊古代人群的食物加工、储存与考古遗存鉴定提供新证据，并提示相关标本需重新审视。（来源：[SCI] Ars Technica Science）</description>
     </item>
   </channel>
 </rss>

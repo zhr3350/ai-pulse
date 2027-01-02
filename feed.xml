@@ -5,7 +5,7 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:15:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:15:36 +0000</lastBuildDate>
     <item>
       <title>[肥皂膜模拟量子涡旋] 肥皂液流动数学可模拟奇异量子涡旋</title>
       <link>https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/</link>
@@ -37,6 +37,14 @@
       <pubDate>Fri, 01 Jan 2027 17:20:01 +0000</pubDate>
       <description>化石收藏者Klaus Weiß于2008年在安特卫普丘吉尔码头疏浚沉积物中发现一枚大型帝企鹅颈椎骨；研究人员认为其可能追溯至1890年代的比利时南极探险。
 为什么重要：为早期南极探险活动与港口沉积物来源研究提供实物线索，但对科技产业和开发者无直接实质影响。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[2026年美国IP年度盘点] 2027美国IP前瞻：PTAB与USPTO政策走向</title>
+      <link>https://ipwatchdog.com/2027/01/01/whats-ahead-everything-ip-well-be-watching-in-2027/</link>
+      <guid isPermaLink="false">https://ipwatchdog.com/2027/01/01/whats-ahead-everything-ip-well-be-watching-in-2027/</guid>
+      <pubDate>Fri, 01 Jan 2027 17:15:23 +0000</pubDate>
+      <description>IPWatchdog社区在2027年首日发布年度前瞻，预测新一年将由“谁掌控专利政策方向”的不确定性主导，并聚焦USPTO近期人事与程序调整能否延续；对PTAB的预测包括IPR申请量上升、授权后挑战形成新均衡，以及业界继续依赖单方复审（ex parte reexamination）。
+为什么重要：提示美国专利政策与PTAB程序取向存在变数，企业需对授权后挑战路径（IPR/单方复审）与组合布局保留策略弹性。（来源：[US] IPWatchdog）</description>
     </item>
     <item>
       <title>[细菌碎片重置细胞生物钟] 细菌碎片可重置细胞内部时钟，机制未明</title>
@@ -237,14 +245,6 @@
       <pubDate>Thu, 31 Dec 2026 12:20:01 +0000</pubDate>
       <description>詹姆斯·韦布空间望远镜观测显示，RUBIES-166691（宇宙约15亿年时）虽质量高度集中于核心，却有一个延展的外围环状结构，近半数正在进行的恒星形成发生在此环中。该成果于12月18日发布在arXiv预印本平台。
 为什么重要：为早期大质量星系如何在尘埃遮蔽下成长提供新证据，对星系并合、冷气体吸积与反馈等模型构成直接约束。（来源：[SCI] Phys.org）</description>
-    </item>
-    <item>
-      <title>[澳洲史前鳄类多样性消亡] 澳洲史前鳄类称霸五千万年后可能因人类灭绝</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261222065132.htm</link>
-      <guid isPermaLink="false">https://www.sciencedaily.com/releases/2026/12/261222065132.htm</guid>
-      <pubDate>Thu, 31 Dec 2026 09:07:41 +0000</pubDate>
-      <description>研究综合化石与考古证据指出，澳洲曾拥有巨型水生、岛屿矮化及陆生捕食等奇异鳄类；部分最后幸存者可能因人类活动而消失。
-为什么重要：为理解澳洲大型动物群灭绝与早期人类扩散的生态影响提供新线索。（来源：[SCI] ScienceDaily Top Science）</description>
     </item>
   </channel>
 </rss>

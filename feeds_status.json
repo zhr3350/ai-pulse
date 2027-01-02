@@ -10,9 +10,9 @@
     "error": ""
   },
   "https://feeds.feedburner.com/Ipwatchdog": {
-    "ok": false,
-    "count": 0,
-    "error": "无条目或解析失败"
+    "ok": true,
+    "count": 15,
+    "error": ""
   },
   "https://www.epo.org/en/news-events/news/feed": {
     "ok": true,
@@ -41,17 +41,17 @@
   },
   "https://news.google.com/rss/search?q=CNIPA+OR+%22China+National+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en": {
     "ok": true,
-    "count": 61,
+    "count": 62,
     "error": ""
   },
   "https://news.google.com/rss/search?q=JPO+OR+%22Japan+Patent+Office%22+patent&hl=en-US&gl=US&ceid=US:en": {
     "ok": true,
-    "count": 100,
+    "count": 99,
     "error": ""
   },
   "https://news.google.com/rss/search?q=KIPO+OR+MOIP+%22Korean+Intellectual+Property%22+patent&hl=en-US&gl=US&ceid=US:en": {
     "ok": true,
-    "count": 30,
+    "count": 29,
     "error": ""
   },
   "https://www.nature.com/nature.rss": {

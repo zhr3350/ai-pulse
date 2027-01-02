@@ -5,7 +5,7 @@
     <link>https://zhr3350.github.io/ai-pulse</link>
     <description>由 AI 自动归类与汇总的 AI 行业事件时间线</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 01:15:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:15:39 +0000</lastBuildDate>
     <item>
       <title>[肥皂膜模拟量子涡旋] 肥皂液流动数学可模拟奇异量子涡旋</title>
       <link>https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/</link>
@@ -61,6 +61,14 @@
       <pubDate>Fri, 01 Jan 2027 15:00:01 +0000</pubDate>
       <description>西班牙东北部早期农民虽拥有充足石料，却难以使石料按预定位置断裂；约7400年前，他们已在加工中途对石料进行加热处理，以改善剥片控制。
 为什么重要：为伊比利亚半岛新石器时代的热处理石料工艺补充早期证据，显示受控加热已是石器生产链中的技术环节。（来源：[SCI] Phys.org）</description>
+    </item>
+    <item>
+      <title>[中美研发投入平价持平] 中美2024年研发支出按购买力平价基本持平</title>
+      <link>https://spectrum.ieee.org/rd-spending</link>
+      <guid isPermaLink="false">https://spectrum.ieee.org/rd-spending</guid>
+      <pubDate>Fri, 01 Jan 2027 14:00:02 +0000</pubDate>
+      <description>该分析显示，经购买力平价调整后，2024年中国研发投入8590亿美元，美国8480亿美元，差距不到2%；如果按实际美元汇率计算，美国仍明显领先。
+为什么重要：研发投入总量进入胶着状态，意味着竞争焦点转向投入结构、基础研究占比与单位投入产出效率，可能影响后续专利产出和关键技术突破节奏。（来源：[SCI] IEEE Spectrum）</description>
     </item>
     <item>
       <title>[交直流电合成选择性重估] 研究重估交流电合成：直流电同样高选择性且更高效</title>
@@ -237,14 +245,6 @@
       <pubDate>Thu, 31 Dec 2026 13:00:55 +0000</pubDate>
       <description>研究称，此前被归为真菌的亚马逊“原住民面包”样本实际由人类制作，并被储存在土壤中，这一重新鉴定改写了对其性质的理解。
 为什么重要：为亚马逊古代人群的食物加工、储存与考古遗存鉴定提供新证据，并提示相关标本需重新审视。（来源：[SCI] Ars Technica Science）</description>
-    </item>
-    <item>
-      <title>[宇宙黎明巨星系外环恒星形成] JWST发现宇宙黎明巨星系近半恒星形成位于外围环</title>
-      <link>https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html</guid>
-      <pubDate>Thu, 31 Dec 2026 12:20:01 +0000</pubDate>
-      <description>詹姆斯·韦布空间望远镜观测显示，RUBIES-166691（宇宙约15亿年时）虽质量高度集中于核心，却有一个延展的外围环状结构，近半数正在进行的恒星形成发生在此环中。该成果于12月18日发布在arXiv预印本平台。
-为什么重要：为早期大质量星系如何在尘埃遮蔽下成长提供新证据，对星系并合、冷气体吸积与反馈等模型构成直接约束。（来源：[SCI] Phys.org）</description>
     </item>
   </channel>
 </rss>
